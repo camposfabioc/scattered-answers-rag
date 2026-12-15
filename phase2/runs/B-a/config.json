@@ -1,0 +1,73 @@
+{
+ "row": "B-a",
+ "rung": 6,
+ "default": true,
+ "second_round": [
+  "refs"
+ ],
+ "first_round": "runs/R-b",
+ "cap": "ceil(0.25 x first-round main windows)",
+ "insert": "just before the last k first-round main windows in R-b's main order; S-25 fill rerun",
+ "candidate_order": "Qwen3-Reranker-4B score against the original question (default instruction)",
+ "reranker": {
+  "repo": "Qwen/Qwen3-Reranker-4B",
+  "revision": "22e683669bc0f0bd69640a1354a6d0aebcfeede5",
+  "dtype": "float16",
+  "max_length": 8192,
+  "batch_size": 8
+ },
+ "section_ref": "\\b(\\d\\.\\d{1,2}) [A-Z][^.\\n]{2,80}? on page \\d+|\\bSection (\\d\\.\\d{1,2})\\b",
+ "table_ref": "\\bTable (\\d+)\\b(?!:)",
+ "tables": {
+  "1": [
+   5608,
+   6914
+  ],
+  "2": [
+   15382,
+   15740
+  ],
+  "3": [
+   52343,
+   52721
+  ],
+  "4": [
+   59205,
+   59677
+  ]
+ },
+ "gap_cache": null,
+ "gap_settings_sha256": null,
+ "share": 0.25,
+ "rrf_k": 60,
+ "candidates": 30,
+ "budgets": [
+  900,
+  1500,
+  3000,
+  4500,
+  6000,
+  9000
+ ],
+ "token_ruler": {
+  "repo": "Qwen/Qwen3.5-9B",
+  "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a"
+ },
+ "timing": {
+  "nvidia_smi_peak_mib": 9997,
+  "longest_reranker_input": 414
+ },
+ "date": "2026-11-09T19:23:59",
+ "provenance": {
+  "git_commit": "936b4c0e511251022f8e549acdce83b659192740",
+  "git_dirty": true,
+  "parsed_manual_sha256": "edfc919089e0c71379a952ffb72fb13b9c3fd15234e5e673e6d65040f256bc06",
+  "packages": {
+   "torch": "2.14.1+cu130",
+   "transformers": "5.19.0",
+   "sentence-transformers": "6.1.0",
+   "rank-bm25": "0.2.2",
+   "numpy": "2.5.3"
+  }
+ }
+}

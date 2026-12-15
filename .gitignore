@@ -1,0 +1,13 @@
+# The manual and everything parsed from it: obtain your own copy (see README)
+*.pdf
+phase1/data/goulds-3755.parsed.md
+phase1/data/goulds-3755.pages.json
+phase1/data/goulds-3755.toc.json
+
+# Secrets
+.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/

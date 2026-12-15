@@ -1,0 +1,184 @@
+{
+ "frozen": "2026-11-15T16:27:22",
+ "settings": {
+  "final": {
+   "retrieval": "B-c at 3,000: R-b first round (flat 300/45 windows, BGE-M3 dense + BM25 -> RRF -> top 30 -> Qwen3-Reranker-4B; 50-unit safety channel, reranked in full; fill main to 75%, safety to 100%, main-rest) + second round (up to 2 gap queries by qwen3.5:9b, their top windows replace at most ceil(25%) of the main windows)",
+   "budget": 3000,
+   "share": 0.25,
+   "cap_share": 0.25,
+   "max_gap_queries": 2,
+   "candidates": 30,
+   "reranker": {
+    "repo": "Qwen/Qwen3-Reranker-4B",
+    "revision": "22e683669bc0f0bd69640a1354a6d0aebcfeede5",
+    "dtype": "float16",
+    "max_length": 8192,
+    "batch_size": 8
+   },
+   "reranker_instruction": "Given a web search query, retrieve relevant passages that answer the query",
+   "embedder": {
+    "repo": "BAAI/bge-m3",
+    "revision": "9a0624b896d81da7492a910ffa53731274b6cf3d",
+    "query_prompt": null
+   },
+   "gap_llm": {
+    "model": "qwen3.5:9b",
+    "digest": "6488c96fa5fa",
+    "think": false,
+    "options": {
+     "temperature": 0.0,
+     "top_k": 1,
+     "top_p": 1.0,
+     "presence_penalty": 0.0,
+     "seed": 42,
+     "num_ctx": 16384,
+     "num_predict": 4096
+    }
+   },
+   "gap_settings_sha256": "ddf8be3f069e3690c945f52894ca759864f95a3bc4da774e9f4f40f6d45e6aeb",
+   "generator": {
+    "model": "qwen3.5:9b",
+    "think": false,
+    "options": {
+     "temperature": 0.0,
+     "top_k": 1,
+     "top_p": 1.0,
+     "presence_penalty": 0.0,
+     "seed": 42,
+     "num_ctx": 16384,
+     "num_predict": 4096
+    },
+    "keep_alive": "10m"
+   },
+   "prompt_template": "You are assisting a maintenance technician working on a Goulds Model 3755 pump.\nAnswer using only the manual excerpts below. Include every safety warning, required tool,\nspecification and step that the excerpts give for this task. If the excerpts do not contain\nthe answer, say so instead of guessing.\n\nManual excerpts:\n{context}\n\nQuestion: {question}\n\nAnswer:"
+  },
+  "R2": {
+   "retrieval": "A1 R2: flat windows, BGE-M3 + BM25 -> RRF -> top 30 -> bge-reranker-v2-m3, tail in fused order",
+   "budget": 3000,
+   "embedder": {
+    "repo": "BAAI/bge-m3",
+    "revision": "9a0624b896d81da7492a910ffa53731274b6cf3d",
+    "query_prompt": null
+   },
+   "reranker": {
+    "repo": "BAAI/bge-reranker-v2-m3",
+    "revision": "953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e"
+   },
+   "generator": {
+    "model": "qwen3.5:9b",
+    "think": false,
+    "options": {
+     "temperature": 0.0,
+     "top_k": 1,
+     "top_p": 1.0,
+     "presence_penalty": 0.0,
+     "seed": 42,
+     "num_ctx": 16384,
+     "num_predict": 4096
+    },
+    "keep_alive": "10m"
+   },
+   "prompt_template": "You are assisting a maintenance technician working on a Goulds Model 3755 pump.\nAnswer using only the manual excerpts below. Include every safety warning, required tool,\nspecification and step that the excerpts give for this task. If the excerpts do not contain\nthe answer, say so instead of guessing.\n\nManual excerpts:\n{context}\n\nQuestion: {question}\n\nAnswer:"
+  },
+  "R4": {
+   "retrieval": "oracle: first span of every gold fragment (pipeline.oracle_ranges)",
+   "generator": {
+    "model": "qwen3.5:9b",
+    "think": false,
+    "options": {
+     "temperature": 0.0,
+     "top_k": 1,
+     "top_p": 1.0,
+     "presence_penalty": 0.0,
+     "seed": 42,
+     "num_ctx": 16384,
+     "num_predict": 4096
+    },
+    "keep_alive": "10m"
+   },
+   "prompt_template": "You are assisting a maintenance technician working on a Goulds Model 3755 pump.\nAnswer using only the manual excerpts below. Include every safety warning, required tool,\nspecification and step that the excerpts give for this task. If the excerpts do not contain\nthe answer, say so instead of guessing.\n\nManual excerpts:\n{context}\n\nQuestion: {question}\n\nAnswer:"
+  },
+  "LC": {
+   "retrieval": "the whole parsed manual",
+   "generator": {
+    "model": "qwen3.5-64k:latest",
+    "think": false,
+    "options": {
+     "temperature": 0.0,
+     "top_k": 1,
+     "top_p": 1.0,
+     "presence_penalty": 0.0,
+     "seed": 42,
+     "num_ctx": 20480,
+     "num_predict": 4096
+    },
+    "keep_alive": "10m"
+   },
+   "prompt_template": "You are assisting a maintenance technician working on a Goulds Model 3755 pump.\nAnswer using only the manual excerpts below. Include every safety warning, required tool,\nspecification and step that the excerpts give for this task. If the excerpts do not contain\nthe answer, say so instead of guessing.\n\nManual excerpts:\n{context}\n\nQuestion: {question}\n\nAnswer:"
+  }
+ },
+ "model_digests": {
+  "qwen3.5:9b": "6488c96fa5faab64bb65cbd30d4289e20e6130ef535a93ef9a49f42eda893ea7",
+  "qwen3.5-64k:latest": "b7b9afeaf023a549a9e6fc7960694f3c32fc490d415bbdf1751e2f390cf4ae48"
+ },
+ "code_sha256": {
+  "phase2/src/run_step5.py": "b23c1e52dc2de718ff9c2dc5315bef8cf7ccecddbc15def0364a7354a9b4db80",
+  "phase2/src/generate.py": "30077abac79de7923e2a54bcc6a8d8a0ce118e120b6ef62c9109830ad26404d4",
+  "phase2/src/latency.py": "d5196fe23e615fce407af7c50dcc430915359c6c6c01769ccf18751d3c9b363f",
+  "phase2/src/common.py": "3be3b229333eb2bd083cc3fbb5936453e1af24aa9d30119d6d64cdd76ba1827f",
+  "phase2/src/run_rung2.py": "5ebfcbb106b6e7a7c0ea814e28919e4b723e12e27119a330569ddd78be9b81ff",
+  "phase2/src/run_rung4.py": "c21e5294a91cb9a6d63297d1a38f86e107693201da18aba64a0b71ee36abd92d",
+  "phase2/src/run_rung5.py": "a2404c37e6244cce70d76800242a7c2f7524faa1e08a8d6a15211de5ad6ec0b1",
+  "phase2/src/run_rung6.py": "427e5ac0aa5def10f32f98d20a2675b65de0918b188b5c670a777a0e5ece9c61",
+  "phase2/src/units.py": "fa1b71e7fbbb9fda9626da0a5133b4a258ae85b2b85e4a1a538362ac98acf8ff",
+  "phase1/official_run/src/pipeline.py": "ff73c1fed64e50fdb28be2c6aa52d9732feade5958066d4ebb8dcb25b71e8500",
+  "phase1/official_run/src/run_generation.py": "71b6e89cea0aba030a79128ee31fffd35a25a657bed2c274c38717714d17ac58",
+  "phase1/official_run/src/run_retrieval.py": "3d8e0f14ecfdcebcee9e672e7b7e35cb9c0f2cd9ab1b852f30f40f055ab7258b",
+  "phase1/official_run/src/evidence.py": "4531ec7fc683abae2832e1cd76f4fa44d039e86e903edb82954a7e5e894249b3",
+  "phase1/src/config.py": "49e1b1424b50fac47a644618dc1bf28e3fddb61f165dd827ca4a1f18032315cb",
+  "phase1/src/r3_ceiling.py": "c70404a2503f26756a19ccaa349e1141ea59fea137721455905af2304d2af945",
+  "phase1/src/gold_tools.py": "3e0bd728d53632a8d45437602a914eb87aee6a5169a5493d4394f841040a84df"
+ },
+ "parsed_manual_sha256": "edfc919089e0c71379a952ffb72fb13b9c3fd15234e5e673e6d65040f256bc06",
+ "sealed_sha256": {
+  "test-gold-set.jsonl": "6ad1803d404c5f7eaad0b8eed8018b9424c4d5c0ed122a1ba62ca4a641081eaa",
+  "test-gold-set.manual-wording.jsonl": "d0cebe28077941c197800275fe72dee2d514f00aec308576dda194f4c6eb7af7",
+  "test-gold-draft.yaml": "e16e06f8463a4ef7e8a0da4fbab98167c8a5d33c0955f21044f24719fee80e80"
+ },
+ "dev_verification": {
+  "final": {
+   "identical": 18,
+   "of": 18,
+   "differ": [],
+   "seconds": 213.5,
+   "gap_queries_equal_cache": 18
+  },
+  "R2": {
+   "identical": 18,
+   "of": 18,
+   "differ": [],
+   "seconds": 7.5
+  },
+  "R4": {
+   "identical": 15,
+   "of": 15,
+   "differ": [],
+   "seconds": 0.0
+  },
+  "LC": {
+   "identical": 18,
+   "of": 18,
+   "differ": [],
+   "seconds": 0.0
+  }
+ },
+ "packages": {
+  "torch": "2.14.1+cu130",
+  "transformers": "5.19.0",
+  "sentence-transformers": "6.1.0",
+  "rank-bm25": "0.2.2",
+  "numpy": "2.5.3"
+ },
+ "ollama": "ollama version is 0.18.2",
+ "settings_sha256": "3fb2bb6ab72cde1ed3a1fd26cc3d326bb454e5385d06a40cf936ab20de33912e"
+}

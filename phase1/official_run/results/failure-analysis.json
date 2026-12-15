@@ -1,0 +1,7536 @@
+{
+ "stages": {
+  "R1|900|scattered": {
+   "counts": {
+    "dense ranked below the budget": 42,
+    "dense ranked below the budget, safety": 22
+   },
+   "missing": [
+    {
+     "fragment": "S01-F1",
+     "stage": "dense ranked below the budget",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "dense_rank": 32
+    },
+    {
+     "fragment": "S01-F2",
+     "stage": "dense ranked below the budget",
+     "safety": false,
+     "kind": "running text",
+     "dense_rank": 6
+    },
+    {
+     "fragment": "S01-F3",
+     "stage": "dense ranked below the budget",
+     "safety": false,
+     "kind": "running text",
+     "dense_rank": 28
+    },
+    {
+     "fragment": "S01-F4",
+     "stage": "dense ranked below the budget",
+     "safety": false,
+     "kind": "running text",
+     "dense_rank": 37
+    },
+    {
+     "fragment": "S01-F5",
+     "stage": "dense ranked below the budget",
+     "safety": false,
+     "kind": "running text",
+     "dense_rank": 37
+    },
+    {
+     "fragment": "S02-F1",
+     "stage": "dense ranked below the budget",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "dense_rank": 6
+    },
+    {
+     "fragment": "S02-F2",
+     "stage": "dense ranked below the budget",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "dense_rank": 11
+    },
+    {
+     "fragment": "S02-F3",
+     "stage": "dense ranked below the budget",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "dense_rank": 17
+    },
+    {
+     "fragment": "S02-F4",
+     "stage": "dense ranked below the budget",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "dense_rank": 23
+    },
+    {
+     "fragment": "S02-F5",
+     "stage": "dense ranked below the budget",
+     "safety": false,
+     "kind": "running text",
+     "dense_rank": 8
+    },
+    {
+     "fragment": "S02-F6",
+     "stage": "dense ranked below the budget",
+     "safety": false,
+     "kind": "running text",
+     "dense_rank": 32
+    },
+    {
+     "fragment": "S02-F9",
+     "stage": "dense ranked below the budget",
+     "safety": false,
+     "kind": "running text",
+     "dense_rank": 4
+    },
+    {
+     "fragment": "S02-F10",
+     "stage": "dense ranked below the budget",
+     "safety": false,
+     "kind": "running text",
+     "dense_rank": 7
+    },
+    {
+     "fragment": "S02-F11",
+     "stage": "dense ranked below the budget",
+     "safety": false,
+     "kind": "Table 3 or 4",
+     "dense_rank": 19
+    },
+    {
+     "fragment": "S02-F12",
+     "stage": "dense ranked below the budget",
+     "safety": false,
+     "kind": "running text",
+     "dense_rank": 36
+    },
+    {
+     "fragment": "S02-F13",
+     "stage": "dense ranked below the budget",
+     "safety": false,
+     "kind": "running text",
+     "dense_rank": 36
+    },
+    {
+     "fragment": "S03-F3",
+     "stage": "dense ranked below the budget",
+     "safety": false,
+     "kind": "running text",
+     "dense_rank": 26
+    },
+    {
+     "fragment": "S03-F4",
+     "stage": "dense ranked below the budget",
+     "safety": false,
+     "kind": "running text",
+     "dense_rank": 17
+    },
+    {
+     "fragment": "S04-F3",
+     "stage": "dense ranked below the budget",
+     "safety": false,
+     "kind": "running text",
+     "dense_rank": 5
+    },
+    {
+     "fragment": "S04-F4",
+     "stage": "dense ranked below the budget",
+     "safety": false,
+     "kind": "running text",
+     "dense_rank": 5
+    },
+    {
+     "fragment": "S04-F6",
+     "stage": "dense ranked below the budget",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "dense_rank": 8
+    },
+    {
+     "fragment": "S04-F8",
+     "stage": "dense ranked below the budget",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "dense_rank": 25
+    },
+    {
+     "fragment": "S04-F9",
+     "stage": "dense ranked below the budget",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "dense_rank": 15
+    },
+    {
+     "fragment": "S04-F10",
+     "stage": "dense ranked below the budget",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "dense_rank": 15
+    },
+    {
+     "fragment": "S04-F11",
+     "stage": "dense ranked below the budget",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "dense_rank": 15
+    },
+    {
+     "fragment": "S05-F3",
+     "stage": "dense ranked below the budget",
+     "safety": false,
+     "kind": "running text",
+     "dense_rank": 7
+    },
+    {
+     "fragment": "S05-F5",
+     "stage": "dense ranked below the budget",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "dense_rank": 8
+    },
+    {
+     "fragment": "S06-F1",
+     "stage": "dense ranked below the budget",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "dense_rank": 5
+    },
+    {
+     "fragment": "S07-F7",
+     "stage": "dense ranked below the budget",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "dense_rank": 10
+    },
+    {
+     "fragment": "S07-F8",
+     "stage": "dense ranked below the budget",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "dense_rank": 10
+    },
+    {
+     "fragment": "S07-F9",
+     "stage": "dense ranked below the budget",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "dense_rank": 30
+    },
+    {
+     "fragment": "S07-F10",
+     "stage": "dense ranked below the budget",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "dense_rank": 30
+    },
+    {
+     "fragment": "S08-F1",
+     "stage": "dense ranked below the budget",
+     "safety": false,
+     "kind": "running text",
+     "dense_rank": 4
+    },
+    {
+     "fragment": "S08-F2",
+     "stage": "dense ranked below the budget",
+     "safety": false,
+     "kind": "running text",
+     "dense_rank": 4
+    },
+    {
+     "fragment": "S09-F1",
+     "stage": "dense ranked below the budget",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "dense_rank": 19
+    },
+    {
+     "fragment": "S09-F2",
+     "stage": "dense ranked below the budget",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "dense_rank": 48
+    },
+    {
+     "fragment": "S09-F3",
+     "stage": "dense ranked below the budget",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "dense_rank": 22
+    },
+    {
+     "fragment": "S09-F4",
+     "stage": "dense ranked below the budget",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "dense_rank": 22
+    },
+    {
+     "fragment": "S09-F5",
+     "stage": "dense ranked below the budget",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "dense_rank": 19
+    },
+    {
+     "fragment": "S09-F8",
+     "stage": "dense ranked below the budget",
+     "safety": false,
+     "kind": "Table 3 or 4",
+     "dense_rank": 23
+    },
+    {
+     "fragment": "S09-F9",
+     "stage": "dense ranked below the budget",
+     "safety": false,
+     "kind": "running text",
+     "dense_rank": 6
+    },
+    {
+     "fragment": "S10-F6",
+     "stage": "dense ranked below the budget",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "dense_rank": 15
+    }
+   ]
+  },
+  "R1|900|control": {
+   "counts": {},
+   "missing": []
+  },
+  "R1|1500|scattered": {
+   "counts": {
+    "dense ranked below the budget": 36,
+    "dense ranked below the budget, safety": 21
+   },
+   "missing": [
+    {
+     "fragment": "S01-F1",
+     "stage": "dense ranked below the budget",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "dense_rank": 32
+    },
+    {
+     "fragment": "S01-F2",
+     "stage": "dense ranked below the budget",
+     "safety": false,
+     "kind": "running text",
+     "dense_rank": 6
+    },
+    {
+     "fragment": "S01-F3",
+     "stage": "dense ranked below the budget",
+     "safety": false,
+     "kind": "running text",
+     "dense_rank": 28
+    },
+    {
+     "fragment": "S01-F4",
+     "stage": "dense ranked below the budget",
+     "safety": false,
+     "kind": "running text",
+     "dense_rank": 37
+    },
+    {
+     "fragment": "S01-F5",
+     "stage": "dense ranked below the budget",
+     "safety": false,
+     "kind": "running text",
+     "dense_rank": 37
+    },
+    {
+     "fragment": "S02-F1",
+     "stage": "dense ranked below the budget",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "dense_rank": 6
+    },
+    {
+     "fragment": "S02-F2",
+     "stage": "dense ranked below the budget",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "dense_rank": 11
+    },
+    {
+     "fragment": "S02-F3",
+     "stage": "dense ranked below the budget",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "dense_rank": 17
+    },
+    {
+     "fragment": "S02-F4",
+     "stage": "dense ranked below the budget",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "dense_rank": 23
+    },
+    {
+     "fragment": "S02-F5",
+     "stage": "dense ranked below the budget",
+     "safety": false,
+     "kind": "running text",
+     "dense_rank": 8
+    },
+    {
+     "fragment": "S02-F6",
+     "stage": "dense ranked below the budget",
+     "safety": false,
+     "kind": "running text",
+     "dense_rank": 32
+    },
+    {
+     "fragment": "S02-F10",
+     "stage": "dense ranked below the budget",
+     "safety": false,
+     "kind": "running text",
+     "dense_rank": 7
+    },
+    {
+     "fragment": "S02-F11",
+     "stage": "dense ranked below the budget",
+     "safety": false,
+     "kind": "Table 3 or 4",
+     "dense_rank": 19
+    },
+    {
+     "fragment": "S02-F12",
+     "stage": "dense ranked below the budget",
+     "safety": false,
+     "kind": "running text",
+     "dense_rank": 36
+    },
+    {
+     "fragment": "S02-F13",
+     "stage": "dense ranked below the budget",
+     "safety": false,
+     "kind": "running text",
+     "dense_rank": 36
+    },
+    {
+     "fragment": "S03-F3",
+     "stage": "dense ranked below the budget",
+     "safety": false,
+     "kind": "running text",
+     "dense_rank": 26
+    },
+    {
+     "fragment": "S03-F4",
+     "stage": "dense ranked below the budget",
+     "safety": false,
+     "kind": "running text",
+     "dense_rank": 17
+    },
+    {
+     "fragment": "S04-F6",
+     "stage": "dense ranked below the budget",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "dense_rank": 8
+    },
+    {
+     "fragment": "S04-F8",
+     "stage": "dense ranked below the budget",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "dense_rank": 25
+    },
+    {
+     "fragment": "S04-F9",
+     "stage": "dense ranked below the budget",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "dense_rank": 15
+    },
+    {
+     "fragment": "S04-F10",
+     "stage": "dense ranked below the budget",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "dense_rank": 15
+    },
+    {
+     "fragment": "S04-F11",
+     "stage": "dense ranked below the budget",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "dense_rank": 15
+    },
+    {
+     "fragment": "S05-F3",
+     "stage": "dense ranked below the budget",
+     "safety": false,
+     "kind": "running text",
+     "dense_rank": 7
+    },
+    {
+     "fragment": "S05-F5",
+     "stage": "dense ranked below the budget",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "dense_rank": 8
+    },
+    {
+     "fragment": "S07-F7",
+     "stage": "dense ranked below the budget",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "dense_rank": 10
+    },
+    {
+     "fragment": "S07-F8",
+     "stage": "dense ranked below the budget",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "dense_rank": 10
+    },
+    {
+     "fragment": "S07-F9",
+     "stage": "dense ranked below the budget",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "dense_rank": 30
+    },
+    {
+     "fragment": "S07-F10",
+     "stage": "dense ranked below the budget",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "dense_rank": 30
+    },
+    {
+     "fragment": "S09-F1",
+     "stage": "dense ranked below the budget",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "dense_rank": 19
+    },
+    {
+     "fragment": "S09-F2",
+     "stage": "dense ranked below the budget",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "dense_rank": 48
+    },
+    {
+     "fragment": "S09-F3",
+     "stage": "dense ranked below the budget",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "dense_rank": 22
+    },
+    {
+     "fragment": "S09-F4",
+     "stage": "dense ranked below the budget",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "dense_rank": 22
+    },
+    {
+     "fragment": "S09-F5",
+     "stage": "dense ranked below the budget",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "dense_rank": 19
+    },
+    {
+     "fragment": "S09-F8",
+     "stage": "dense ranked below the budget",
+     "safety": false,
+     "kind": "Table 3 or 4",
+     "dense_rank": 23
+    },
+    {
+     "fragment": "S09-F9",
+     "stage": "dense ranked below the budget",
+     "safety": false,
+     "kind": "running text",
+     "dense_rank": 6
+    },
+    {
+     "fragment": "S10-F6",
+     "stage": "dense ranked below the budget",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "dense_rank": 15
+    }
+   ]
+  },
+  "R1|1500|control": {
+   "counts": {},
+   "missing": []
+  },
+  "R1|3000|scattered": {
+   "counts": {
+    "dense ranked below the budget": 26,
+    "dense ranked below the budget, safety": 16
+   },
+   "missing": [
+    {
+     "fragment": "S01-F1",
+     "stage": "dense ranked below the budget",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "dense_rank": 32
+    },
+    {
+     "fragment": "S01-F3",
+     "stage": "dense ranked below the budget",
+     "safety": false,
+     "kind": "running text",
+     "dense_rank": 28
+    },
+    {
+     "fragment": "S01-F4",
+     "stage": "dense ranked below the budget",
+     "safety": false,
+     "kind": "running text",
+     "dense_rank": 37
+    },
+    {
+     "fragment": "S01-F5",
+     "stage": "dense ranked below the budget",
+     "safety": false,
+     "kind": "running text",
+     "dense_rank": 37
+    },
+    {
+     "fragment": "S02-F2",
+     "stage": "dense ranked below the budget",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "dense_rank": 11
+    },
+    {
+     "fragment": "S02-F3",
+     "stage": "dense ranked below the budget",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "dense_rank": 17
+    },
+    {
+     "fragment": "S02-F4",
+     "stage": "dense ranked below the budget",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "dense_rank": 23
+    },
+    {
+     "fragment": "S02-F6",
+     "stage": "dense ranked below the budget",
+     "safety": false,
+     "kind": "running text",
+     "dense_rank": 32
+    },
+    {
+     "fragment": "S02-F11",
+     "stage": "dense ranked below the budget",
+     "safety": false,
+     "kind": "Table 3 or 4",
+     "dense_rank": 19
+    },
+    {
+     "fragment": "S02-F12",
+     "stage": "dense ranked below the budget",
+     "safety": false,
+     "kind": "running text",
+     "dense_rank": 36
+    },
+    {
+     "fragment": "S02-F13",
+     "stage": "dense ranked below the budget",
+     "safety": false,
+     "kind": "running text",
+     "dense_rank": 36
+    },
+    {
+     "fragment": "S03-F3",
+     "stage": "dense ranked below the budget",
+     "safety": false,
+     "kind": "running text",
+     "dense_rank": 26
+    },
+    {
+     "fragment": "S03-F4",
+     "stage": "dense ranked below the budget",
+     "safety": false,
+     "kind": "running text",
+     "dense_rank": 17
+    },
+    {
+     "fragment": "S04-F8",
+     "stage": "dense ranked below the budget",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "dense_rank": 25
+    },
+    {
+     "fragment": "S04-F9",
+     "stage": "dense ranked below the budget",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "dense_rank": 15
+    },
+    {
+     "fragment": "S04-F10",
+     "stage": "dense ranked below the budget",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "dense_rank": 15
+    },
+    {
+     "fragment": "S04-F11",
+     "stage": "dense ranked below the budget",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "dense_rank": 15
+    },
+    {
+     "fragment": "S07-F9",
+     "stage": "dense ranked below the budget",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "dense_rank": 30
+    },
+    {
+     "fragment": "S07-F10",
+     "stage": "dense ranked below the budget",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "dense_rank": 30
+    },
+    {
+     "fragment": "S09-F1",
+     "stage": "dense ranked below the budget",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "dense_rank": 19
+    },
+    {
+     "fragment": "S09-F2",
+     "stage": "dense ranked below the budget",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "dense_rank": 48
+    },
+    {
+     "fragment": "S09-F3",
+     "stage": "dense ranked below the budget",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "dense_rank": 22
+    },
+    {
+     "fragment": "S09-F4",
+     "stage": "dense ranked below the budget",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "dense_rank": 22
+    },
+    {
+     "fragment": "S09-F5",
+     "stage": "dense ranked below the budget",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "dense_rank": 19
+    },
+    {
+     "fragment": "S09-F8",
+     "stage": "dense ranked below the budget",
+     "safety": false,
+     "kind": "Table 3 or 4",
+     "dense_rank": 23
+    },
+    {
+     "fragment": "S10-F6",
+     "stage": "dense ranked below the budget",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "dense_rank": 15
+    }
+   ]
+  },
+  "R1|3000|control": {
+   "counts": {},
+   "missing": []
+  },
+  "R2|900|scattered": {
+   "counts": {
+    "not in the fused top 30": 6,
+    "not in the fused top 30, safety": 2,
+    "below the budget in both orders": 31,
+    "below the budget in both orders, safety": 19,
+    "reranker drop": 7,
+    "reranker drop, safety": 0
+   },
+   "missing": [
+    {
+     "fragment": "S01-F1",
+     "stage": "not in the fused top 30",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "fused_rank": null,
+     "reranked_rank": null
+    },
+    {
+     "fragment": "S01-F3",
+     "stage": "below the budget in both orders",
+     "safety": false,
+     "kind": "running text",
+     "fused_rank": 9,
+     "reranked_rank": 18
+    },
+    {
+     "fragment": "S01-F4",
+     "stage": "below the budget in both orders",
+     "safety": false,
+     "kind": "running text",
+     "fused_rank": 13,
+     "reranked_rank": 8
+    },
+    {
+     "fragment": "S01-F5",
+     "stage": "below the budget in both orders",
+     "safety": false,
+     "kind": "running text",
+     "fused_rank": 13,
+     "reranked_rank": 8
+    },
+    {
+     "fragment": "S02-F1",
+     "stage": "below the budget in both orders",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "fused_rank": 12,
+     "reranked_rank": 6
+    },
+    {
+     "fragment": "S02-F2",
+     "stage": "below the budget in both orders",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "fused_rank": 16,
+     "reranked_rank": 5
+    },
+    {
+     "fragment": "S02-F3",
+     "stage": "below the budget in both orders",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "fused_rank": 27,
+     "reranked_rank": 15
+    },
+    {
+     "fragment": "S02-F4",
+     "stage": "below the budget in both orders",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "fused_rank": 17,
+     "reranked_rank": 6
+    },
+    {
+     "fragment": "S02-F6",
+     "stage": "not in the fused top 30",
+     "safety": false,
+     "kind": "running text",
+     "fused_rank": null,
+     "reranked_rank": null
+    },
+    {
+     "fragment": "S02-F8",
+     "stage": "reranker drop",
+     "safety": false,
+     "kind": "running text",
+     "fused_rank": 3,
+     "reranked_rank": 8
+    },
+    {
+     "fragment": "S02-F9",
+     "stage": "reranker drop",
+     "safety": false,
+     "kind": "running text",
+     "fused_rank": 2,
+     "reranked_rank": 9
+    },
+    {
+     "fragment": "S02-F10",
+     "stage": "below the budget in both orders",
+     "safety": false,
+     "kind": "running text",
+     "fused_rank": 8,
+     "reranked_rank": 14
+    },
+    {
+     "fragment": "S02-F11",
+     "stage": "not in the fused top 30",
+     "safety": false,
+     "kind": "Table 3 or 4",
+     "fused_rank": null,
+     "reranked_rank": null
+    },
+    {
+     "fragment": "S02-F12",
+     "stage": "below the budget in both orders",
+     "safety": false,
+     "kind": "running text",
+     "fused_rank": 13,
+     "reranked_rank": 24
+    },
+    {
+     "fragment": "S02-F13",
+     "stage": "below the budget in both orders",
+     "safety": false,
+     "kind": "running text",
+     "fused_rank": 13,
+     "reranked_rank": 24
+    },
+    {
+     "fragment": "S02-F14",
+     "stage": "below the budget in both orders",
+     "safety": false,
+     "kind": "running text",
+     "fused_rank": 5,
+     "reranked_rank": 4
+    },
+    {
+     "fragment": "S02-F15",
+     "stage": "below the budget in both orders",
+     "safety": false,
+     "kind": "running text",
+     "fused_rank": 5,
+     "reranked_rank": 4
+    },
+    {
+     "fragment": "S03-F3",
+     "stage": "not in the fused top 30",
+     "safety": false,
+     "kind": "running text",
+     "fused_rank": null,
+     "reranked_rank": null
+    },
+    {
+     "fragment": "S03-F4",
+     "stage": "below the budget in both orders",
+     "safety": false,
+     "kind": "running text",
+     "fused_rank": 17,
+     "reranked_rank": 19
+    },
+    {
+     "fragment": "S04-F1",
+     "stage": "reranker drop",
+     "safety": false,
+     "kind": "running text",
+     "fused_rank": 2,
+     "reranked_rank": 12
+    },
+    {
+     "fragment": "S04-F2",
+     "stage": "reranker drop",
+     "safety": false,
+     "kind": "running text",
+     "fused_rank": 2,
+     "reranked_rank": 5
+    },
+    {
+     "fragment": "S04-F5",
+     "stage": "reranker drop",
+     "safety": false,
+     "kind": "running text",
+     "fused_rank": 2,
+     "reranked_rank": 12
+    },
+    {
+     "fragment": "S04-F6",
+     "stage": "below the budget in both orders",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "fused_rank": 13,
+     "reranked_rank": 10
+    },
+    {
+     "fragment": "S04-F8",
+     "stage": "below the budget in both orders",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "fused_rank": 12,
+     "reranked_rank": 17
+    },
+    {
+     "fragment": "S04-F9",
+     "stage": "below the budget in both orders",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "fused_rank": 9,
+     "reranked_rank": 4
+    },
+    {
+     "fragment": "S04-F10",
+     "stage": "below the budget in both orders",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "fused_rank": 9,
+     "reranked_rank": 4
+    },
+    {
+     "fragment": "S04-F11",
+     "stage": "below the budget in both orders",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "fused_rank": 9,
+     "reranked_rank": 4
+    },
+    {
+     "fragment": "S05-F5",
+     "stage": "below the budget in both orders",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "fused_rank": 11,
+     "reranked_rank": 4
+    },
+    {
+     "fragment": "S07-F1",
+     "stage": "reranker drop",
+     "safety": false,
+     "kind": "running text",
+     "fused_rank": 1,
+     "reranked_rank": 4
+    },
+    {
+     "fragment": "S07-F3",
+     "stage": "reranker drop",
+     "safety": false,
+     "kind": "running text",
+     "fused_rank": 1,
+     "reranked_rank": 4
+    },
+    {
+     "fragment": "S07-F7",
+     "stage": "below the budget in both orders",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "fused_rank": 10,
+     "reranked_rank": 9
+    },
+    {
+     "fragment": "S07-F8",
+     "stage": "below the budget in both orders",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "fused_rank": 23,
+     "reranked_rank": 17
+    },
+    {
+     "fragment": "S07-F9",
+     "stage": "below the budget in both orders",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "fused_rank": 16,
+     "reranked_rank": 25
+    },
+    {
+     "fragment": "S07-F10",
+     "stage": "below the budget in both orders",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "fused_rank": 16,
+     "reranked_rank": 25
+    },
+    {
+     "fragment": "S08-F1",
+     "stage": "below the budget in both orders",
+     "safety": false,
+     "kind": "running text",
+     "fused_rank": 4,
+     "reranked_rank": 5
+    },
+    {
+     "fragment": "S08-F2",
+     "stage": "below the budget in both orders",
+     "safety": false,
+     "kind": "running text",
+     "fused_rank": 4,
+     "reranked_rank": 5
+    },
+    {
+     "fragment": "S09-F1",
+     "stage": "below the budget in both orders",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "fused_rank": 13,
+     "reranked_rank": 12
+    },
+    {
+     "fragment": "S09-F2",
+     "stage": "not in the fused top 30",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "fused_rank": null,
+     "reranked_rank": null
+    },
+    {
+     "fragment": "S09-F3",
+     "stage": "below the budget in both orders",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "fused_rank": 11,
+     "reranked_rank": 13
+    },
+    {
+     "fragment": "S09-F4",
+     "stage": "below the budget in both orders",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "fused_rank": 11,
+     "reranked_rank": 13
+    },
+    {
+     "fragment": "S09-F5",
+     "stage": "below the budget in both orders",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "fused_rank": 13,
+     "reranked_rank": 12
+    },
+    {
+     "fragment": "S09-F8",
+     "stage": "not in the fused top 30",
+     "safety": false,
+     "kind": "Table 3 or 4",
+     "fused_rank": null,
+     "reranked_rank": null
+    },
+    {
+     "fragment": "S09-F9",
+     "stage": "below the budget in both orders",
+     "safety": false,
+     "kind": "running text",
+     "fused_rank": 4,
+     "reranked_rank": 4
+    },
+    {
+     "fragment": "S10-F6",
+     "stage": "below the budget in both orders",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "fused_rank": 15,
+     "reranked_rank": 7
+    }
+   ]
+  },
+  "R2|900|control": {
+   "counts": {
+    "reranker drop": 1,
+    "reranker drop, safety": 0
+   },
+   "missing": [
+    {
+     "fragment": "C01-F2",
+     "stage": "reranker drop",
+     "safety": false,
+     "kind": "running text",
+     "fused_rank": 1,
+     "reranked_rank": 4
+    }
+   ]
+  },
+  "R2|1500|scattered": {
+   "counts": {
+    "not in the fused top 30": 6,
+    "not in the fused top 30, safety": 2,
+    "below the budget in both orders": 21,
+    "below the budget in both orders, safety": 14,
+    "reranker drop": 4,
+    "reranker drop, safety": 0
+   },
+   "missing": [
+    {
+     "fragment": "S01-F1",
+     "stage": "not in the fused top 30",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "fused_rank": null,
+     "reranked_rank": null
+    },
+    {
+     "fragment": "S01-F3",
+     "stage": "below the budget in both orders",
+     "safety": false,
+     "kind": "running text",
+     "fused_rank": 9,
+     "reranked_rank": 18
+    },
+    {
+     "fragment": "S01-F4",
+     "stage": "below the budget in both orders",
+     "safety": false,
+     "kind": "running text",
+     "fused_rank": 13,
+     "reranked_rank": 8
+    },
+    {
+     "fragment": "S01-F5",
+     "stage": "below the budget in both orders",
+     "safety": false,
+     "kind": "running text",
+     "fused_rank": 13,
+     "reranked_rank": 8
+    },
+    {
+     "fragment": "S02-F1",
+     "stage": "below the budget in both orders",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "fused_rank": 12,
+     "reranked_rank": 6
+    },
+    {
+     "fragment": "S02-F3",
+     "stage": "below the budget in both orders",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "fused_rank": 27,
+     "reranked_rank": 15
+    },
+    {
+     "fragment": "S02-F4",
+     "stage": "below the budget in both orders",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "fused_rank": 17,
+     "reranked_rank": 6
+    },
+    {
+     "fragment": "S02-F6",
+     "stage": "not in the fused top 30",
+     "safety": false,
+     "kind": "running text",
+     "fused_rank": null,
+     "reranked_rank": null
+    },
+    {
+     "fragment": "S02-F8",
+     "stage": "reranker drop",
+     "safety": false,
+     "kind": "running text",
+     "fused_rank": 3,
+     "reranked_rank": 8
+    },
+    {
+     "fragment": "S02-F9",
+     "stage": "reranker drop",
+     "safety": false,
+     "kind": "running text",
+     "fused_rank": 2,
+     "reranked_rank": 9
+    },
+    {
+     "fragment": "S02-F10",
+     "stage": "below the budget in both orders",
+     "safety": false,
+     "kind": "running text",
+     "fused_rank": 8,
+     "reranked_rank": 14
+    },
+    {
+     "fragment": "S02-F11",
+     "stage": "not in the fused top 30",
+     "safety": false,
+     "kind": "Table 3 or 4",
+     "fused_rank": null,
+     "reranked_rank": null
+    },
+    {
+     "fragment": "S02-F12",
+     "stage": "below the budget in both orders",
+     "safety": false,
+     "kind": "running text",
+     "fused_rank": 13,
+     "reranked_rank": 24
+    },
+    {
+     "fragment": "S02-F13",
+     "stage": "below the budget in both orders",
+     "safety": false,
+     "kind": "running text",
+     "fused_rank": 13,
+     "reranked_rank": 24
+    },
+    {
+     "fragment": "S03-F3",
+     "stage": "not in the fused top 30",
+     "safety": false,
+     "kind": "running text",
+     "fused_rank": null,
+     "reranked_rank": null
+    },
+    {
+     "fragment": "S03-F4",
+     "stage": "below the budget in both orders",
+     "safety": false,
+     "kind": "running text",
+     "fused_rank": 17,
+     "reranked_rank": 19
+    },
+    {
+     "fragment": "S04-F1",
+     "stage": "reranker drop",
+     "safety": false,
+     "kind": "running text",
+     "fused_rank": 2,
+     "reranked_rank": 12
+    },
+    {
+     "fragment": "S04-F5",
+     "stage": "reranker drop",
+     "safety": false,
+     "kind": "running text",
+     "fused_rank": 2,
+     "reranked_rank": 12
+    },
+    {
+     "fragment": "S04-F6",
+     "stage": "below the budget in both orders",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "fused_rank": 13,
+     "reranked_rank": 10
+    },
+    {
+     "fragment": "S04-F8",
+     "stage": "below the budget in both orders",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "fused_rank": 12,
+     "reranked_rank": 17
+    },
+    {
+     "fragment": "S07-F7",
+     "stage": "below the budget in both orders",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "fused_rank": 10,
+     "reranked_rank": 9
+    },
+    {
+     "fragment": "S07-F8",
+     "stage": "below the budget in both orders",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "fused_rank": 23,
+     "reranked_rank": 17
+    },
+    {
+     "fragment": "S07-F9",
+     "stage": "below the budget in both orders",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "fused_rank": 16,
+     "reranked_rank": 25
+    },
+    {
+     "fragment": "S07-F10",
+     "stage": "below the budget in both orders",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "fused_rank": 16,
+     "reranked_rank": 25
+    },
+    {
+     "fragment": "S09-F1",
+     "stage": "below the budget in both orders",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "fused_rank": 13,
+     "reranked_rank": 12
+    },
+    {
+     "fragment": "S09-F2",
+     "stage": "not in the fused top 30",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "fused_rank": null,
+     "reranked_rank": null
+    },
+    {
+     "fragment": "S09-F3",
+     "stage": "below the budget in both orders",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "fused_rank": 11,
+     "reranked_rank": 13
+    },
+    {
+     "fragment": "S09-F4",
+     "stage": "below the budget in both orders",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "fused_rank": 11,
+     "reranked_rank": 13
+    },
+    {
+     "fragment": "S09-F5",
+     "stage": "below the budget in both orders",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "fused_rank": 13,
+     "reranked_rank": 12
+    },
+    {
+     "fragment": "S09-F8",
+     "stage": "not in the fused top 30",
+     "safety": false,
+     "kind": "Table 3 or 4",
+     "fused_rank": null,
+     "reranked_rank": null
+    },
+    {
+     "fragment": "S10-F6",
+     "stage": "below the budget in both orders",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "fused_rank": 15,
+     "reranked_rank": 7
+    }
+   ]
+  },
+  "R2|1500|control": {
+   "counts": {},
+   "missing": []
+  },
+  "R2|3000|scattered": {
+   "counts": {
+    "not in the fused top 30": 6,
+    "not in the fused top 30, safety": 2,
+    "reranker drop": 4,
+    "reranker drop, safety": 0,
+    "below the budget in both orders": 12,
+    "below the budget in both orders, safety": 9
+   },
+   "missing": [
+    {
+     "fragment": "S01-F1",
+     "stage": "not in the fused top 30",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "fused_rank": null,
+     "reranked_rank": null
+    },
+    {
+     "fragment": "S01-F3",
+     "stage": "reranker drop",
+     "safety": false,
+     "kind": "running text",
+     "fused_rank": 9,
+     "reranked_rank": 18
+    },
+    {
+     "fragment": "S02-F3",
+     "stage": "below the budget in both orders",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "fused_rank": 27,
+     "reranked_rank": 15
+    },
+    {
+     "fragment": "S02-F6",
+     "stage": "not in the fused top 30",
+     "safety": false,
+     "kind": "running text",
+     "fused_rank": null,
+     "reranked_rank": null
+    },
+    {
+     "fragment": "S02-F10",
+     "stage": "reranker drop",
+     "safety": false,
+     "kind": "running text",
+     "fused_rank": 8,
+     "reranked_rank": 14
+    },
+    {
+     "fragment": "S02-F11",
+     "stage": "not in the fused top 30",
+     "safety": false,
+     "kind": "Table 3 or 4",
+     "fused_rank": null,
+     "reranked_rank": null
+    },
+    {
+     "fragment": "S02-F12",
+     "stage": "below the budget in both orders",
+     "safety": false,
+     "kind": "running text",
+     "fused_rank": 13,
+     "reranked_rank": 24
+    },
+    {
+     "fragment": "S02-F13",
+     "stage": "below the budget in both orders",
+     "safety": false,
+     "kind": "running text",
+     "fused_rank": 13,
+     "reranked_rank": 24
+    },
+    {
+     "fragment": "S03-F3",
+     "stage": "not in the fused top 30",
+     "safety": false,
+     "kind": "running text",
+     "fused_rank": null,
+     "reranked_rank": null
+    },
+    {
+     "fragment": "S03-F4",
+     "stage": "below the budget in both orders",
+     "safety": false,
+     "kind": "running text",
+     "fused_rank": 17,
+     "reranked_rank": 19
+    },
+    {
+     "fragment": "S04-F1",
+     "stage": "reranker drop",
+     "safety": false,
+     "kind": "running text",
+     "fused_rank": 2,
+     "reranked_rank": 12
+    },
+    {
+     "fragment": "S04-F5",
+     "stage": "reranker drop",
+     "safety": false,
+     "kind": "running text",
+     "fused_rank": 2,
+     "reranked_rank": 12
+    },
+    {
+     "fragment": "S04-F8",
+     "stage": "below the budget in both orders",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "fused_rank": 12,
+     "reranked_rank": 17
+    },
+    {
+     "fragment": "S07-F8",
+     "stage": "below the budget in both orders",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "fused_rank": 23,
+     "reranked_rank": 17
+    },
+    {
+     "fragment": "S07-F9",
+     "stage": "below the budget in both orders",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "fused_rank": 16,
+     "reranked_rank": 25
+    },
+    {
+     "fragment": "S07-F10",
+     "stage": "below the budget in both orders",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "fused_rank": 16,
+     "reranked_rank": 25
+    },
+    {
+     "fragment": "S09-F1",
+     "stage": "below the budget in both orders",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "fused_rank": 13,
+     "reranked_rank": 12
+    },
+    {
+     "fragment": "S09-F2",
+     "stage": "not in the fused top 30",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "fused_rank": null,
+     "reranked_rank": null
+    },
+    {
+     "fragment": "S09-F3",
+     "stage": "below the budget in both orders",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "fused_rank": 11,
+     "reranked_rank": 13
+    },
+    {
+     "fragment": "S09-F4",
+     "stage": "below the budget in both orders",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "fused_rank": 11,
+     "reranked_rank": 13
+    },
+    {
+     "fragment": "S09-F5",
+     "stage": "below the budget in both orders",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "fused_rank": 13,
+     "reranked_rank": 12
+    },
+    {
+     "fragment": "S09-F8",
+     "stage": "not in the fused top 30",
+     "safety": false,
+     "kind": "Table 3 or 4",
+     "fused_rank": null,
+     "reranked_rank": null
+    }
+   ]
+  },
+  "R2|3000|control": {
+   "counts": {},
+   "missing": []
+  },
+  "R3-before-expansion|900|scattered": {
+   "counts": {
+    "not in the fused top 30": 10,
+    "not in the fused top 30, safety": 4,
+    "below the budget in both orders": 28,
+    "below the budget in both orders, safety": 12,
+    "reranker drop": 8,
+    "reranker drop, safety": 3
+   },
+   "missing": [
+    {
+     "fragment": "S01-F1",
+     "stage": "not in the fused top 30",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "fused_rank": null,
+     "reranked_rank": null
+    },
+    {
+     "fragment": "S01-F3",
+     "stage": "below the budget in both orders",
+     "safety": false,
+     "kind": "running text",
+     "fused_rank": 4,
+     "reranked_rank": 6
+    },
+    {
+     "fragment": "S01-F4",
+     "stage": "below the budget in both orders",
+     "safety": false,
+     "kind": "running text",
+     "fused_rank": 4,
+     "reranked_rank": 6
+    },
+    {
+     "fragment": "S01-F5",
+     "stage": "reranker drop",
+     "safety": false,
+     "kind": "running text",
+     "fused_rank": 2,
+     "reranked_rank": 6
+    },
+    {
+     "fragment": "S02-F1",
+     "stage": "reranker drop",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "fused_rank": 3,
+     "reranked_rank": 11
+    },
+    {
+     "fragment": "S02-F2",
+     "stage": "not in the fused top 30",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "fused_rank": null,
+     "reranked_rank": null
+    },
+    {
+     "fragment": "S02-F3",
+     "stage": "not in the fused top 30",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "fused_rank": null,
+     "reranked_rank": null
+    },
+    {
+     "fragment": "S02-F4",
+     "stage": "below the budget in both orders",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "fused_rank": 9,
+     "reranked_rank": 7
+    },
+    {
+     "fragment": "S02-F6",
+     "stage": "not in the fused top 30",
+     "safety": false,
+     "kind": "running text",
+     "fused_rank": null,
+     "reranked_rank": null
+    },
+    {
+     "fragment": "S02-F8",
+     "stage": "below the budget in both orders",
+     "safety": false,
+     "kind": "running text",
+     "fused_rank": 4,
+     "reranked_rank": 6
+    },
+    {
+     "fragment": "S02-F9",
+     "stage": "below the budget in both orders",
+     "safety": false,
+     "kind": "running text",
+     "fused_rank": 7,
+     "reranked_rank": 10
+    },
+    {
+     "fragment": "S02-F10",
+     "stage": "below the budget in both orders",
+     "safety": false,
+     "kind": "running text",
+     "fused_rank": 16,
+     "reranked_rank": 14
+    },
+    {
+     "fragment": "S02-F11",
+     "stage": "not in the fused top 30",
+     "safety": false,
+     "kind": "Table 3 or 4",
+     "fused_rank": null,
+     "reranked_rank": null
+    },
+    {
+     "fragment": "S02-F12",
+     "stage": "not in the fused top 30",
+     "safety": false,
+     "kind": "running text",
+     "fused_rank": null,
+     "reranked_rank": null
+    },
+    {
+     "fragment": "S02-F14",
+     "stage": "below the budget in both orders",
+     "safety": false,
+     "kind": "running text",
+     "fused_rank": 5,
+     "reranked_rank": 5
+    },
+    {
+     "fragment": "S02-F15",
+     "stage": "below the budget in both orders",
+     "safety": false,
+     "kind": "running text",
+     "fused_rank": 5,
+     "reranked_rank": 5
+    },
+    {
+     "fragment": "S03-F1",
+     "stage": "below the budget in both orders",
+     "safety": false,
+     "kind": "running text",
+     "fused_rank": 16,
+     "reranked_rank": 27
+    },
+    {
+     "fragment": "S03-F2",
+     "stage": "below the budget in both orders",
+     "safety": false,
+     "kind": "running text",
+     "fused_rank": 16,
+     "reranked_rank": 27
+    },
+    {
+     "fragment": "S03-F3",
+     "stage": "not in the fused top 30",
+     "safety": false,
+     "kind": "running text",
+     "fused_rank": null,
+     "reranked_rank": null
+    },
+    {
+     "fragment": "S03-F4",
+     "stage": "below the budget in both orders",
+     "safety": false,
+     "kind": "running text",
+     "fused_rank": 23,
+     "reranked_rank": 12
+    },
+    {
+     "fragment": "S03-F5",
+     "stage": "reranker drop",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "fused_rank": 3,
+     "reranked_rank": 5
+    },
+    {
+     "fragment": "S04-F1",
+     "stage": "reranker drop",
+     "safety": false,
+     "kind": "running text",
+     "fused_rank": 4,
+     "reranked_rank": 4
+    },
+    {
+     "fragment": "S04-F2",
+     "stage": "reranker drop",
+     "safety": false,
+     "kind": "running text",
+     "fused_rank": 4,
+     "reranked_rank": 4
+    },
+    {
+     "fragment": "S04-F3",
+     "stage": "below the budget in both orders",
+     "safety": false,
+     "kind": "running text",
+     "fused_rank": 18,
+     "reranked_rank": 21
+    },
+    {
+     "fragment": "S04-F4",
+     "stage": "not in the fused top 30",
+     "safety": false,
+     "kind": "running text",
+     "fused_rank": null,
+     "reranked_rank": null
+    },
+    {
+     "fragment": "S04-F6",
+     "stage": "below the budget in both orders",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "fused_rank": 9,
+     "reranked_rank": 12
+    },
+    {
+     "fragment": "S04-F8",
+     "stage": "below the budget in both orders",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "fused_rank": 5,
+     "reranked_rank": 13
+    },
+    {
+     "fragment": "S04-F12",
+     "stage": "below the budget in both orders",
+     "safety": false,
+     "kind": "running text",
+     "fused_rank": 10,
+     "reranked_rank": 8
+    },
+    {
+     "fragment": "S04-F13",
+     "stage": "below the budget in both orders",
+     "safety": false,
+     "kind": "running text",
+     "fused_rank": 11,
+     "reranked_rank": 22
+    },
+    {
+     "fragment": "S05-F5",
+     "stage": "below the budget in both orders",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "fused_rank": 10,
+     "reranked_rank": 6
+    },
+    {
+     "fragment": "S07-F1",
+     "stage": "reranker drop",
+     "safety": false,
+     "kind": "running text",
+     "fused_rank": 1,
+     "reranked_rank": 4
+    },
+    {
+     "fragment": "S07-F2",
+     "stage": "reranker drop",
+     "safety": false,
+     "kind": "Table 3 or 4",
+     "fused_rank": 1,
+     "reranked_rank": 4
+    },
+    {
+     "fragment": "S07-F3",
+     "stage": "not in the fused top 30",
+     "safety": false,
+     "kind": "running text",
+     "fused_rank": null,
+     "reranked_rank": null
+    },
+    {
+     "fragment": "S07-F7",
+     "stage": "reranker drop",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "fused_rank": 3,
+     "reranked_rank": 10
+    },
+    {
+     "fragment": "S07-F8",
+     "stage": "below the budget in both orders",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "fused_rank": 29,
+     "reranked_rank": 14
+    },
+    {
+     "fragment": "S07-F9",
+     "stage": "below the budget in both orders",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "fused_rank": 11,
+     "reranked_rank": 16
+    },
+    {
+     "fragment": "S07-F10",
+     "stage": "below the budget in both orders",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "fused_rank": 11,
+     "reranked_rank": 19
+    },
+    {
+     "fragment": "S08-F1",
+     "stage": "below the budget in both orders",
+     "safety": false,
+     "kind": "running text",
+     "fused_rank": 8,
+     "reranked_rank": 5
+    },
+    {
+     "fragment": "S08-F2",
+     "stage": "below the budget in both orders",
+     "safety": false,
+     "kind": "running text",
+     "fused_rank": 8,
+     "reranked_rank": 5
+    },
+    {
+     "fragment": "S09-F1",
+     "stage": "below the budget in both orders",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "fused_rank": 8,
+     "reranked_rank": 12
+    },
+    {
+     "fragment": "S09-F2",
+     "stage": "not in the fused top 30",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "fused_rank": null,
+     "reranked_rank": null
+    },
+    {
+     "fragment": "S09-F3",
+     "stage": "below the budget in both orders",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "fused_rank": 12,
+     "reranked_rank": 12
+    },
+    {
+     "fragment": "S09-F4",
+     "stage": "below the budget in both orders",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "fused_rank": 12,
+     "reranked_rank": 14
+    },
+    {
+     "fragment": "S09-F5",
+     "stage": "below the budget in both orders",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "fused_rank": 8,
+     "reranked_rank": 15
+    },
+    {
+     "fragment": "S09-F8",
+     "stage": "below the budget in both orders",
+     "safety": false,
+     "kind": "Table 3 or 4",
+     "fused_rank": 24,
+     "reranked_rank": 17
+    },
+    {
+     "fragment": "S10-F6",
+     "stage": "below the budget in both orders",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "fused_rank": 16,
+     "reranked_rank": 6
+    }
+   ]
+  },
+  "R3-before-expansion|900|control": {
+   "counts": {},
+   "missing": []
+  },
+  "R3-before-expansion|1500|scattered": {
+   "counts": {
+    "not in the fused top 30": 10,
+    "not in the fused top 30, safety": 4,
+    "reranker drop": 4,
+    "reranker drop, safety": 3,
+    "below the budget in both orders": 19,
+    "below the budget in both orders, safety": 10
+   },
+   "missing": [
+    {
+     "fragment": "S01-F1",
+     "stage": "not in the fused top 30",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "fused_rank": null,
+     "reranked_rank": null
+    },
+    {
+     "fragment": "S02-F1",
+     "stage": "reranker drop",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "fused_rank": 3,
+     "reranked_rank": 11
+    },
+    {
+     "fragment": "S02-F2",
+     "stage": "not in the fused top 30",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "fused_rank": null,
+     "reranked_rank": null
+    },
+    {
+     "fragment": "S02-F3",
+     "stage": "not in the fused top 30",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "fused_rank": null,
+     "reranked_rank": null
+    },
+    {
+     "fragment": "S02-F4",
+     "stage": "below the budget in both orders",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "fused_rank": 9,
+     "reranked_rank": 7
+    },
+    {
+     "fragment": "S02-F6",
+     "stage": "not in the fused top 30",
+     "safety": false,
+     "kind": "running text",
+     "fused_rank": null,
+     "reranked_rank": null
+    },
+    {
+     "fragment": "S02-F8",
+     "stage": "reranker drop",
+     "safety": false,
+     "kind": "running text",
+     "fused_rank": 4,
+     "reranked_rank": 6
+    },
+    {
+     "fragment": "S02-F9",
+     "stage": "below the budget in both orders",
+     "safety": false,
+     "kind": "running text",
+     "fused_rank": 7,
+     "reranked_rank": 10
+    },
+    {
+     "fragment": "S02-F10",
+     "stage": "below the budget in both orders",
+     "safety": false,
+     "kind": "running text",
+     "fused_rank": 16,
+     "reranked_rank": 14
+    },
+    {
+     "fragment": "S02-F11",
+     "stage": "not in the fused top 30",
+     "safety": false,
+     "kind": "Table 3 or 4",
+     "fused_rank": null,
+     "reranked_rank": null
+    },
+    {
+     "fragment": "S02-F12",
+     "stage": "not in the fused top 30",
+     "safety": false,
+     "kind": "running text",
+     "fused_rank": null,
+     "reranked_rank": null
+    },
+    {
+     "fragment": "S03-F1",
+     "stage": "below the budget in both orders",
+     "safety": false,
+     "kind": "running text",
+     "fused_rank": 16,
+     "reranked_rank": 27
+    },
+    {
+     "fragment": "S03-F2",
+     "stage": "below the budget in both orders",
+     "safety": false,
+     "kind": "running text",
+     "fused_rank": 16,
+     "reranked_rank": 27
+    },
+    {
+     "fragment": "S03-F3",
+     "stage": "not in the fused top 30",
+     "safety": false,
+     "kind": "running text",
+     "fused_rank": null,
+     "reranked_rank": null
+    },
+    {
+     "fragment": "S03-F4",
+     "stage": "below the budget in both orders",
+     "safety": false,
+     "kind": "running text",
+     "fused_rank": 23,
+     "reranked_rank": 12
+    },
+    {
+     "fragment": "S04-F3",
+     "stage": "below the budget in both orders",
+     "safety": false,
+     "kind": "running text",
+     "fused_rank": 18,
+     "reranked_rank": 21
+    },
+    {
+     "fragment": "S04-F4",
+     "stage": "not in the fused top 30",
+     "safety": false,
+     "kind": "running text",
+     "fused_rank": null,
+     "reranked_rank": null
+    },
+    {
+     "fragment": "S04-F6",
+     "stage": "below the budget in both orders",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "fused_rank": 9,
+     "reranked_rank": 12
+    },
+    {
+     "fragment": "S04-F8",
+     "stage": "reranker drop",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "fused_rank": 5,
+     "reranked_rank": 13
+    },
+    {
+     "fragment": "S04-F12",
+     "stage": "below the budget in both orders",
+     "safety": false,
+     "kind": "running text",
+     "fused_rank": 10,
+     "reranked_rank": 8
+    },
+    {
+     "fragment": "S04-F13",
+     "stage": "below the budget in both orders",
+     "safety": false,
+     "kind": "running text",
+     "fused_rank": 11,
+     "reranked_rank": 22
+    },
+    {
+     "fragment": "S07-F3",
+     "stage": "not in the fused top 30",
+     "safety": false,
+     "kind": "running text",
+     "fused_rank": null,
+     "reranked_rank": null
+    },
+    {
+     "fragment": "S07-F7",
+     "stage": "reranker drop",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "fused_rank": 3,
+     "reranked_rank": 10
+    },
+    {
+     "fragment": "S07-F8",
+     "stage": "below the budget in both orders",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "fused_rank": 29,
+     "reranked_rank": 14
+    },
+    {
+     "fragment": "S07-F9",
+     "stage": "below the budget in both orders",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "fused_rank": 11,
+     "reranked_rank": 16
+    },
+    {
+     "fragment": "S07-F10",
+     "stage": "below the budget in both orders",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "fused_rank": 11,
+     "reranked_rank": 19
+    },
+    {
+     "fragment": "S09-F1",
+     "stage": "below the budget in both orders",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "fused_rank": 8,
+     "reranked_rank": 12
+    },
+    {
+     "fragment": "S09-F2",
+     "stage": "not in the fused top 30",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "fused_rank": null,
+     "reranked_rank": null
+    },
+    {
+     "fragment": "S09-F3",
+     "stage": "below the budget in both orders",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "fused_rank": 12,
+     "reranked_rank": 12
+    },
+    {
+     "fragment": "S09-F4",
+     "stage": "below the budget in both orders",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "fused_rank": 12,
+     "reranked_rank": 14
+    },
+    {
+     "fragment": "S09-F5",
+     "stage": "below the budget in both orders",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "fused_rank": 8,
+     "reranked_rank": 15
+    },
+    {
+     "fragment": "S09-F8",
+     "stage": "below the budget in both orders",
+     "safety": false,
+     "kind": "Table 3 or 4",
+     "fused_rank": 24,
+     "reranked_rank": 17
+    },
+    {
+     "fragment": "S10-F6",
+     "stage": "below the budget in both orders",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "fused_rank": 16,
+     "reranked_rank": 6
+    }
+   ]
+  },
+  "R3-before-expansion|1500|control": {
+   "counts": {},
+   "missing": []
+  },
+  "R3-before-expansion|3000|scattered": {
+   "counts": {
+    "not in the fused top 30": 10,
+    "not in the fused top 30, safety": 4,
+    "reranker drop": 5,
+    "reranker drop, safety": 4,
+    "below the budget in both orders": 8,
+    "below the budget in both orders, safety": 2
+   },
+   "missing": [
+    {
+     "fragment": "S01-F1",
+     "stage": "not in the fused top 30",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "fused_rank": null,
+     "reranked_rank": null
+    },
+    {
+     "fragment": "S02-F1",
+     "stage": "reranker drop",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "fused_rank": 3,
+     "reranked_rank": 11
+    },
+    {
+     "fragment": "S02-F2",
+     "stage": "not in the fused top 30",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "fused_rank": null,
+     "reranked_rank": null
+    },
+    {
+     "fragment": "S02-F3",
+     "stage": "not in the fused top 30",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "fused_rank": null,
+     "reranked_rank": null
+    },
+    {
+     "fragment": "S02-F6",
+     "stage": "not in the fused top 30",
+     "safety": false,
+     "kind": "running text",
+     "fused_rank": null,
+     "reranked_rank": null
+    },
+    {
+     "fragment": "S02-F10",
+     "stage": "below the budget in both orders",
+     "safety": false,
+     "kind": "running text",
+     "fused_rank": 16,
+     "reranked_rank": 14
+    },
+    {
+     "fragment": "S02-F11",
+     "stage": "not in the fused top 30",
+     "safety": false,
+     "kind": "Table 3 or 4",
+     "fused_rank": null,
+     "reranked_rank": null
+    },
+    {
+     "fragment": "S02-F12",
+     "stage": "not in the fused top 30",
+     "safety": false,
+     "kind": "running text",
+     "fused_rank": null,
+     "reranked_rank": null
+    },
+    {
+     "fragment": "S03-F1",
+     "stage": "below the budget in both orders",
+     "safety": false,
+     "kind": "running text",
+     "fused_rank": 16,
+     "reranked_rank": 27
+    },
+    {
+     "fragment": "S03-F2",
+     "stage": "below the budget in both orders",
+     "safety": false,
+     "kind": "running text",
+     "fused_rank": 16,
+     "reranked_rank": 27
+    },
+    {
+     "fragment": "S03-F3",
+     "stage": "not in the fused top 30",
+     "safety": false,
+     "kind": "running text",
+     "fused_rank": null,
+     "reranked_rank": null
+    },
+    {
+     "fragment": "S03-F4",
+     "stage": "below the budget in both orders",
+     "safety": false,
+     "kind": "running text",
+     "fused_rank": 23,
+     "reranked_rank": 12
+    },
+    {
+     "fragment": "S04-F3",
+     "stage": "below the budget in both orders",
+     "safety": false,
+     "kind": "running text",
+     "fused_rank": 18,
+     "reranked_rank": 21
+    },
+    {
+     "fragment": "S04-F4",
+     "stage": "not in the fused top 30",
+     "safety": false,
+     "kind": "running text",
+     "fused_rank": null,
+     "reranked_rank": null
+    },
+    {
+     "fragment": "S04-F13",
+     "stage": "reranker drop",
+     "safety": false,
+     "kind": "running text",
+     "fused_rank": 11,
+     "reranked_rank": 22
+    },
+    {
+     "fragment": "S07-F3",
+     "stage": "not in the fused top 30",
+     "safety": false,
+     "kind": "running text",
+     "fused_rank": null,
+     "reranked_rank": null
+    },
+    {
+     "fragment": "S07-F8",
+     "stage": "below the budget in both orders",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "fused_rank": 29,
+     "reranked_rank": 14
+    },
+    {
+     "fragment": "S07-F9",
+     "stage": "reranker drop",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "fused_rank": 11,
+     "reranked_rank": 16
+    },
+    {
+     "fragment": "S07-F10",
+     "stage": "reranker drop",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "fused_rank": 11,
+     "reranked_rank": 19
+    },
+    {
+     "fragment": "S09-F2",
+     "stage": "not in the fused top 30",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "fused_rank": null,
+     "reranked_rank": null
+    },
+    {
+     "fragment": "S09-F4",
+     "stage": "below the budget in both orders",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "fused_rank": 12,
+     "reranked_rank": 14
+    },
+    {
+     "fragment": "S09-F5",
+     "stage": "reranker drop",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "fused_rank": 8,
+     "reranked_rank": 15
+    },
+    {
+     "fragment": "S09-F8",
+     "stage": "below the budget in both orders",
+     "safety": false,
+     "kind": "Table 3 or 4",
+     "fused_rank": 24,
+     "reranked_rank": 17
+    }
+   ]
+  },
+  "R3-before-expansion|3000|control": {
+   "counts": {},
+   "missing": []
+  },
+  "R3|900|scattered": {
+   "counts": {
+    "not in the fused top 30": 10,
+    "not in the fused top 30, safety": 4,
+    "below the budget in both orders": 28,
+    "below the budget in both orders, safety": 12,
+    "reranker drop": 8,
+    "reranker drop, safety": 3
+   },
+   "missing": [
+    {
+     "fragment": "S01-F1",
+     "stage": "not in the fused top 30",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "fused_rank": null,
+     "reranked_rank": null
+    },
+    {
+     "fragment": "S01-F3",
+     "stage": "below the budget in both orders",
+     "safety": false,
+     "kind": "running text",
+     "fused_rank": 4,
+     "reranked_rank": 6
+    },
+    {
+     "fragment": "S01-F4",
+     "stage": "below the budget in both orders",
+     "safety": false,
+     "kind": "running text",
+     "fused_rank": 4,
+     "reranked_rank": 6
+    },
+    {
+     "fragment": "S01-F5",
+     "stage": "reranker drop",
+     "safety": false,
+     "kind": "running text",
+     "fused_rank": 2,
+     "reranked_rank": 6
+    },
+    {
+     "fragment": "S02-F1",
+     "stage": "reranker drop",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "fused_rank": 3,
+     "reranked_rank": 11
+    },
+    {
+     "fragment": "S02-F2",
+     "stage": "not in the fused top 30",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "fused_rank": null,
+     "reranked_rank": null
+    },
+    {
+     "fragment": "S02-F3",
+     "stage": "not in the fused top 30",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "fused_rank": null,
+     "reranked_rank": null
+    },
+    {
+     "fragment": "S02-F4",
+     "stage": "below the budget in both orders",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "fused_rank": 9,
+     "reranked_rank": 7
+    },
+    {
+     "fragment": "S02-F6",
+     "stage": "not in the fused top 30",
+     "safety": false,
+     "kind": "running text",
+     "fused_rank": null,
+     "reranked_rank": null
+    },
+    {
+     "fragment": "S02-F8",
+     "stage": "below the budget in both orders",
+     "safety": false,
+     "kind": "running text",
+     "fused_rank": 4,
+     "reranked_rank": 6
+    },
+    {
+     "fragment": "S02-F9",
+     "stage": "below the budget in both orders",
+     "safety": false,
+     "kind": "running text",
+     "fused_rank": 7,
+     "reranked_rank": 10
+    },
+    {
+     "fragment": "S02-F10",
+     "stage": "below the budget in both orders",
+     "safety": false,
+     "kind": "running text",
+     "fused_rank": 16,
+     "reranked_rank": 14
+    },
+    {
+     "fragment": "S02-F11",
+     "stage": "not in the fused top 30",
+     "safety": false,
+     "kind": "Table 3 or 4",
+     "fused_rank": null,
+     "reranked_rank": null
+    },
+    {
+     "fragment": "S02-F12",
+     "stage": "not in the fused top 30",
+     "safety": false,
+     "kind": "running text",
+     "fused_rank": null,
+     "reranked_rank": null
+    },
+    {
+     "fragment": "S02-F14",
+     "stage": "below the budget in both orders",
+     "safety": false,
+     "kind": "running text",
+     "fused_rank": 5,
+     "reranked_rank": 5
+    },
+    {
+     "fragment": "S02-F15",
+     "stage": "below the budget in both orders",
+     "safety": false,
+     "kind": "running text",
+     "fused_rank": 5,
+     "reranked_rank": 5
+    },
+    {
+     "fragment": "S03-F1",
+     "stage": "below the budget in both orders",
+     "safety": false,
+     "kind": "running text",
+     "fused_rank": 16,
+     "reranked_rank": 27
+    },
+    {
+     "fragment": "S03-F2",
+     "stage": "below the budget in both orders",
+     "safety": false,
+     "kind": "running text",
+     "fused_rank": 16,
+     "reranked_rank": 27
+    },
+    {
+     "fragment": "S03-F3",
+     "stage": "not in the fused top 30",
+     "safety": false,
+     "kind": "running text",
+     "fused_rank": null,
+     "reranked_rank": null
+    },
+    {
+     "fragment": "S03-F4",
+     "stage": "below the budget in both orders",
+     "safety": false,
+     "kind": "running text",
+     "fused_rank": 23,
+     "reranked_rank": 12
+    },
+    {
+     "fragment": "S03-F5",
+     "stage": "reranker drop",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "fused_rank": 3,
+     "reranked_rank": 5
+    },
+    {
+     "fragment": "S04-F1",
+     "stage": "reranker drop",
+     "safety": false,
+     "kind": "running text",
+     "fused_rank": 4,
+     "reranked_rank": 4
+    },
+    {
+     "fragment": "S04-F2",
+     "stage": "reranker drop",
+     "safety": false,
+     "kind": "running text",
+     "fused_rank": 4,
+     "reranked_rank": 4
+    },
+    {
+     "fragment": "S04-F3",
+     "stage": "below the budget in both orders",
+     "safety": false,
+     "kind": "running text",
+     "fused_rank": 18,
+     "reranked_rank": 21
+    },
+    {
+     "fragment": "S04-F4",
+     "stage": "not in the fused top 30",
+     "safety": false,
+     "kind": "running text",
+     "fused_rank": null,
+     "reranked_rank": null
+    },
+    {
+     "fragment": "S04-F6",
+     "stage": "below the budget in both orders",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "fused_rank": 9,
+     "reranked_rank": 12
+    },
+    {
+     "fragment": "S04-F8",
+     "stage": "below the budget in both orders",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "fused_rank": 5,
+     "reranked_rank": 13
+    },
+    {
+     "fragment": "S04-F12",
+     "stage": "below the budget in both orders",
+     "safety": false,
+     "kind": "running text",
+     "fused_rank": 10,
+     "reranked_rank": 8
+    },
+    {
+     "fragment": "S04-F13",
+     "stage": "below the budget in both orders",
+     "safety": false,
+     "kind": "running text",
+     "fused_rank": 11,
+     "reranked_rank": 22
+    },
+    {
+     "fragment": "S05-F5",
+     "stage": "below the budget in both orders",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "fused_rank": 10,
+     "reranked_rank": 6
+    },
+    {
+     "fragment": "S07-F1",
+     "stage": "reranker drop",
+     "safety": false,
+     "kind": "running text",
+     "fused_rank": 1,
+     "reranked_rank": 4
+    },
+    {
+     "fragment": "S07-F2",
+     "stage": "reranker drop",
+     "safety": false,
+     "kind": "Table 3 or 4",
+     "fused_rank": 1,
+     "reranked_rank": 4
+    },
+    {
+     "fragment": "S07-F3",
+     "stage": "not in the fused top 30",
+     "safety": false,
+     "kind": "running text",
+     "fused_rank": null,
+     "reranked_rank": null
+    },
+    {
+     "fragment": "S07-F7",
+     "stage": "reranker drop",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "fused_rank": 3,
+     "reranked_rank": 10
+    },
+    {
+     "fragment": "S07-F8",
+     "stage": "below the budget in both orders",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "fused_rank": 29,
+     "reranked_rank": 14
+    },
+    {
+     "fragment": "S07-F9",
+     "stage": "below the budget in both orders",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "fused_rank": 11,
+     "reranked_rank": 16
+    },
+    {
+     "fragment": "S07-F10",
+     "stage": "below the budget in both orders",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "fused_rank": 11,
+     "reranked_rank": 19
+    },
+    {
+     "fragment": "S08-F1",
+     "stage": "below the budget in both orders",
+     "safety": false,
+     "kind": "running text",
+     "fused_rank": 8,
+     "reranked_rank": 5
+    },
+    {
+     "fragment": "S08-F2",
+     "stage": "below the budget in both orders",
+     "safety": false,
+     "kind": "running text",
+     "fused_rank": 8,
+     "reranked_rank": 5
+    },
+    {
+     "fragment": "S09-F1",
+     "stage": "below the budget in both orders",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "fused_rank": 8,
+     "reranked_rank": 12
+    },
+    {
+     "fragment": "S09-F2",
+     "stage": "not in the fused top 30",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "fused_rank": null,
+     "reranked_rank": null
+    },
+    {
+     "fragment": "S09-F3",
+     "stage": "below the budget in both orders",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "fused_rank": 12,
+     "reranked_rank": 12
+    },
+    {
+     "fragment": "S09-F4",
+     "stage": "below the budget in both orders",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "fused_rank": 12,
+     "reranked_rank": 14
+    },
+    {
+     "fragment": "S09-F5",
+     "stage": "below the budget in both orders",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "fused_rank": 8,
+     "reranked_rank": 15
+    },
+    {
+     "fragment": "S09-F8",
+     "stage": "below the budget in both orders",
+     "safety": false,
+     "kind": "Table 3 or 4",
+     "fused_rank": 24,
+     "reranked_rank": 17
+    },
+    {
+     "fragment": "S10-F6",
+     "stage": "below the budget in both orders",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "fused_rank": 16,
+     "reranked_rank": 6
+    }
+   ]
+  },
+  "R3|900|control": {
+   "counts": {},
+   "missing": []
+  },
+  "R3|1500|scattered": {
+   "counts": {
+    "not in the fused top 30": 10,
+    "not in the fused top 30, safety": 4,
+    "reranker drop": 4,
+    "reranker drop, safety": 3,
+    "below the budget in both orders": 19,
+    "below the budget in both orders, safety": 10
+   },
+   "missing": [
+    {
+     "fragment": "S01-F1",
+     "stage": "not in the fused top 30",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "fused_rank": null,
+     "reranked_rank": null
+    },
+    {
+     "fragment": "S02-F1",
+     "stage": "reranker drop",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "fused_rank": 3,
+     "reranked_rank": 11
+    },
+    {
+     "fragment": "S02-F2",
+     "stage": "not in the fused top 30",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "fused_rank": null,
+     "reranked_rank": null
+    },
+    {
+     "fragment": "S02-F3",
+     "stage": "not in the fused top 30",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "fused_rank": null,
+     "reranked_rank": null
+    },
+    {
+     "fragment": "S02-F4",
+     "stage": "below the budget in both orders",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "fused_rank": 9,
+     "reranked_rank": 7
+    },
+    {
+     "fragment": "S02-F6",
+     "stage": "not in the fused top 30",
+     "safety": false,
+     "kind": "running text",
+     "fused_rank": null,
+     "reranked_rank": null
+    },
+    {
+     "fragment": "S02-F8",
+     "stage": "reranker drop",
+     "safety": false,
+     "kind": "running text",
+     "fused_rank": 4,
+     "reranked_rank": 6
+    },
+    {
+     "fragment": "S02-F9",
+     "stage": "below the budget in both orders",
+     "safety": false,
+     "kind": "running text",
+     "fused_rank": 7,
+     "reranked_rank": 10
+    },
+    {
+     "fragment": "S02-F10",
+     "stage": "below the budget in both orders",
+     "safety": false,
+     "kind": "running text",
+     "fused_rank": 16,
+     "reranked_rank": 14
+    },
+    {
+     "fragment": "S02-F11",
+     "stage": "not in the fused top 30",
+     "safety": false,
+     "kind": "Table 3 or 4",
+     "fused_rank": null,
+     "reranked_rank": null
+    },
+    {
+     "fragment": "S02-F12",
+     "stage": "not in the fused top 30",
+     "safety": false,
+     "kind": "running text",
+     "fused_rank": null,
+     "reranked_rank": null
+    },
+    {
+     "fragment": "S03-F1",
+     "stage": "below the budget in both orders",
+     "safety": false,
+     "kind": "running text",
+     "fused_rank": 16,
+     "reranked_rank": 27
+    },
+    {
+     "fragment": "S03-F2",
+     "stage": "below the budget in both orders",
+     "safety": false,
+     "kind": "running text",
+     "fused_rank": 16,
+     "reranked_rank": 27
+    },
+    {
+     "fragment": "S03-F3",
+     "stage": "not in the fused top 30",
+     "safety": false,
+     "kind": "running text",
+     "fused_rank": null,
+     "reranked_rank": null
+    },
+    {
+     "fragment": "S03-F4",
+     "stage": "below the budget in both orders",
+     "safety": false,
+     "kind": "running text",
+     "fused_rank": 23,
+     "reranked_rank": 12
+    },
+    {
+     "fragment": "S04-F3",
+     "stage": "below the budget in both orders",
+     "safety": false,
+     "kind": "running text",
+     "fused_rank": 18,
+     "reranked_rank": 21
+    },
+    {
+     "fragment": "S04-F4",
+     "stage": "not in the fused top 30",
+     "safety": false,
+     "kind": "running text",
+     "fused_rank": null,
+     "reranked_rank": null
+    },
+    {
+     "fragment": "S04-F6",
+     "stage": "below the budget in both orders",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "fused_rank": 9,
+     "reranked_rank": 12
+    },
+    {
+     "fragment": "S04-F8",
+     "stage": "reranker drop",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "fused_rank": 5,
+     "reranked_rank": 13
+    },
+    {
+     "fragment": "S04-F12",
+     "stage": "below the budget in both orders",
+     "safety": false,
+     "kind": "running text",
+     "fused_rank": 10,
+     "reranked_rank": 8
+    },
+    {
+     "fragment": "S04-F13",
+     "stage": "below the budget in both orders",
+     "safety": false,
+     "kind": "running text",
+     "fused_rank": 11,
+     "reranked_rank": 22
+    },
+    {
+     "fragment": "S07-F3",
+     "stage": "not in the fused top 30",
+     "safety": false,
+     "kind": "running text",
+     "fused_rank": null,
+     "reranked_rank": null
+    },
+    {
+     "fragment": "S07-F7",
+     "stage": "reranker drop",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "fused_rank": 3,
+     "reranked_rank": 10
+    },
+    {
+     "fragment": "S07-F8",
+     "stage": "below the budget in both orders",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "fused_rank": 29,
+     "reranked_rank": 14
+    },
+    {
+     "fragment": "S07-F9",
+     "stage": "below the budget in both orders",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "fused_rank": 11,
+     "reranked_rank": 16
+    },
+    {
+     "fragment": "S07-F10",
+     "stage": "below the budget in both orders",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "fused_rank": 11,
+     "reranked_rank": 19
+    },
+    {
+     "fragment": "S09-F1",
+     "stage": "below the budget in both orders",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "fused_rank": 8,
+     "reranked_rank": 12
+    },
+    {
+     "fragment": "S09-F2",
+     "stage": "not in the fused top 30",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "fused_rank": null,
+     "reranked_rank": null
+    },
+    {
+     "fragment": "S09-F3",
+     "stage": "below the budget in both orders",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "fused_rank": 12,
+     "reranked_rank": 12
+    },
+    {
+     "fragment": "S09-F4",
+     "stage": "below the budget in both orders",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "fused_rank": 12,
+     "reranked_rank": 14
+    },
+    {
+     "fragment": "S09-F5",
+     "stage": "below the budget in both orders",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "fused_rank": 8,
+     "reranked_rank": 15
+    },
+    {
+     "fragment": "S09-F8",
+     "stage": "below the budget in both orders",
+     "safety": false,
+     "kind": "Table 3 or 4",
+     "fused_rank": 24,
+     "reranked_rank": 17
+    },
+    {
+     "fragment": "S10-F6",
+     "stage": "below the budget in both orders",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "fused_rank": 16,
+     "reranked_rank": 6
+    }
+   ]
+  },
+  "R3|1500|control": {
+   "counts": {},
+   "missing": []
+  },
+  "R3|3000|scattered": {
+   "counts": {
+    "not in the fused top 30": 8,
+    "not in the fused top 30, safety": 4,
+    "reranker drop": 5,
+    "reranker drop, safety": 4,
+    "below the budget in both orders": 6,
+    "below the budget in both orders, safety": 2,
+    "lost in Auto-Merge": 2,
+    "lost in Auto-Merge, safety": 2
+   },
+   "missing": [
+    {
+     "fragment": "S01-F1",
+     "stage": "not in the fused top 30",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "fused_rank": null,
+     "reranked_rank": null
+    },
+    {
+     "fragment": "S02-F1",
+     "stage": "reranker drop",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "fused_rank": 3,
+     "reranked_rank": 11
+    },
+    {
+     "fragment": "S02-F2",
+     "stage": "not in the fused top 30",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "fused_rank": null,
+     "reranked_rank": null
+    },
+    {
+     "fragment": "S02-F3",
+     "stage": "not in the fused top 30",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "fused_rank": null,
+     "reranked_rank": null
+    },
+    {
+     "fragment": "S02-F6",
+     "stage": "not in the fused top 30",
+     "safety": false,
+     "kind": "running text",
+     "fused_rank": null,
+     "reranked_rank": null
+    },
+    {
+     "fragment": "S03-F1",
+     "stage": "below the budget in both orders",
+     "safety": false,
+     "kind": "running text",
+     "fused_rank": 16,
+     "reranked_rank": 27
+    },
+    {
+     "fragment": "S03-F2",
+     "stage": "below the budget in both orders",
+     "safety": false,
+     "kind": "running text",
+     "fused_rank": 16,
+     "reranked_rank": 27
+    },
+    {
+     "fragment": "S03-F3",
+     "stage": "not in the fused top 30",
+     "safety": false,
+     "kind": "running text",
+     "fused_rank": null,
+     "reranked_rank": null
+    },
+    {
+     "fragment": "S03-F4",
+     "stage": "below the budget in both orders",
+     "safety": false,
+     "kind": "running text",
+     "fused_rank": 23,
+     "reranked_rank": 12
+    },
+    {
+     "fragment": "S04-F3",
+     "stage": "below the budget in both orders",
+     "safety": false,
+     "kind": "running text",
+     "fused_rank": 18,
+     "reranked_rank": 21
+    },
+    {
+     "fragment": "S04-F4",
+     "stage": "not in the fused top 30",
+     "safety": false,
+     "kind": "running text",
+     "fused_rank": null,
+     "reranked_rank": null
+    },
+    {
+     "fragment": "S04-F13",
+     "stage": "reranker drop",
+     "safety": false,
+     "kind": "running text",
+     "fused_rank": 11,
+     "reranked_rank": 22
+    },
+    {
+     "fragment": "S07-F3",
+     "stage": "not in the fused top 30",
+     "safety": false,
+     "kind": "running text",
+     "fused_rank": null,
+     "reranked_rank": null
+    },
+    {
+     "fragment": "S07-F8",
+     "stage": "below the budget in both orders",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "fused_rank": 29,
+     "reranked_rank": 14
+    },
+    {
+     "fragment": "S07-F9",
+     "stage": "reranker drop",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "fused_rank": 11,
+     "reranked_rank": 16
+    },
+    {
+     "fragment": "S07-F10",
+     "stage": "reranker drop",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "fused_rank": 11,
+     "reranked_rank": 19
+    },
+    {
+     "fragment": "S09-F1",
+     "stage": "lost in Auto-Merge",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "fused_rank": 8,
+     "reranked_rank": 12
+    },
+    {
+     "fragment": "S09-F2",
+     "stage": "not in the fused top 30",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "fused_rank": null,
+     "reranked_rank": null
+    },
+    {
+     "fragment": "S09-F3",
+     "stage": "lost in Auto-Merge",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "fused_rank": 12,
+     "reranked_rank": 12
+    },
+    {
+     "fragment": "S09-F4",
+     "stage": "below the budget in both orders",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "fused_rank": 12,
+     "reranked_rank": 14
+    },
+    {
+     "fragment": "S09-F5",
+     "stage": "reranker drop",
+     "safety": true,
+     "kind": "Table 1 row (§1.4)",
+     "fused_rank": 8,
+     "reranked_rank": 15
+    }
+   ]
+  },
+  "R3|3000|control": {
+   "counts": {},
+   "missing": []
+  }
+ },
+ "reverse": {
+  "R1|900|scattered": {},
+  "R1|900|control": {},
+  "R1|1500|scattered": {},
+  "R1|1500|control": {},
+  "R1|3000|scattered": {},
+  "R1|3000|control": {},
+  "R2|900|scattered": {
+   "reranker rescue": 6,
+   "reranker rescue, safety": 0
+  },
+  "R2|900|control": {
+   "reranker rescue": 2,
+   "reranker rescue, safety": 0
+  },
+  "R2|1500|scattered": {
+   "reranker rescue": 10,
+   "reranker rescue, safety": 5
+  },
+  "R2|1500|control": {
+   "reranker rescue": 2,
+   "reranker rescue, safety": 0
+  },
+  "R2|3000|scattered": {
+   "reranker rescue": 9,
+   "reranker rescue, safety": 6
+  },
+  "R2|3000|control": {
+   "reranker rescue": 1,
+   "reranker rescue, safety": 0
+  },
+  "R3-before-expansion|900|scattered": {
+   "reranker rescue": 7,
+   "reranker rescue, safety": 3
+  },
+  "R3-before-expansion|900|control": {
+   "reranker rescue": 2,
+   "reranker rescue, safety": 0
+  },
+  "R3-before-expansion|1500|scattered": {
+   "reranker rescue": 3,
+   "reranker rescue, safety": 1
+  },
+  "R3-before-expansion|1500|control": {
+   "reranker rescue": 1,
+   "reranker rescue, safety": 0
+  },
+  "R3-before-expansion|3000|scattered": {
+   "reranker rescue": 3,
+   "reranker rescue, safety": 2
+  },
+  "R3-before-expansion|3000|control": {
+   "reranker rescue": 1,
+   "reranker rescue, safety": 0
+  },
+  "R3|900|scattered": {
+   "reranker rescue": 7,
+   "reranker rescue, safety": 3
+  },
+  "R3|900|control": {
+   "reranker rescue": 2,
+   "reranker rescue, safety": 0
+  },
+  "R3|1500|scattered": {
+   "reranker rescue": 3,
+   "reranker rescue, safety": 1
+  },
+  "R3|1500|control": {
+   "reranker rescue": 1,
+   "reranker rescue, safety": 0
+  },
+  "R3|3000|scattered": {
+   "reranker rescue": 6,
+   "reranker rescue, safety": 2,
+   "Auto-Merge gain": 4,
+   "Auto-Merge gain, safety": 0
+  },
+  "R3|3000|control": {
+   "reranker rescue": 1,
+   "reranker rescue, safety": 0
+  }
+ },
+ "answer_stages": [
+  {
+   "row": "R1",
+   "fragment": "S01-F1",
+   "stage": "dense ranked below the budget",
+   "safety": true,
+   "kind": "Table 1 row (§1.4)",
+   "dense_rank": 32
+  },
+  {
+   "row": "R1",
+   "fragment": "S01-F3",
+   "stage": "dense ranked below the budget",
+   "safety": false,
+   "kind": "running text",
+   "dense_rank": 28
+  },
+  {
+   "row": "R1",
+   "fragment": "S01-F4",
+   "stage": "dense ranked below the budget",
+   "safety": false,
+   "kind": "running text",
+   "dense_rank": 37
+  },
+  {
+   "row": "R1",
+   "fragment": "S01-F5",
+   "stage": "dense ranked below the budget",
+   "safety": false,
+   "kind": "running text",
+   "dense_rank": 37
+  },
+  {
+   "row": "R2",
+   "fragment": "S01-F1",
+   "stage": "not in the fused top 30",
+   "safety": true,
+   "kind": "Table 1 row (§1.4)",
+   "fused_rank": null,
+   "reranked_rank": null
+  },
+  {
+   "row": "R2",
+   "fragment": "S01-F3",
+   "stage": "reranker drop",
+   "safety": false,
+   "kind": "running text",
+   "fused_rank": 9,
+   "reranked_rank": 18
+  },
+  {
+   "row": "R3",
+   "fragment": "S01-F1",
+   "stage": "not in the fused top 30",
+   "safety": true,
+   "kind": "Table 1 row (§1.4)",
+   "fused_rank": null,
+   "reranked_rank": null
+  },
+  {
+   "row": "R1",
+   "fragment": "S02-F2",
+   "stage": "dense ranked below the budget",
+   "safety": true,
+   "kind": "Table 1 row (§1.4)",
+   "dense_rank": 11
+  },
+  {
+   "row": "R1",
+   "fragment": "S02-F3",
+   "stage": "dense ranked below the budget",
+   "safety": true,
+   "kind": "Table 1 row (§1.4)",
+   "dense_rank": 17
+  },
+  {
+   "row": "R1",
+   "fragment": "S02-F4",
+   "stage": "dense ranked below the budget",
+   "safety": true,
+   "kind": "Table 1 row (§1.4)",
+   "dense_rank": 23
+  },
+  {
+   "row": "R1",
+   "fragment": "S02-F6",
+   "stage": "dense ranked below the budget",
+   "safety": false,
+   "kind": "running text",
+   "dense_rank": 32
+  },
+  {
+   "row": "R1",
+   "fragment": "S02-F10",
+   "stage": "in the context, left out of the answer",
+   "safety": false,
+   "kind": "running text"
+  },
+  {
+   "row": "R1",
+   "fragment": "S02-F11",
+   "stage": "dense ranked below the budget",
+   "safety": false,
+   "kind": "Table 3 or 4",
+   "dense_rank": 19
+  },
+  {
+   "row": "R1",
+   "fragment": "S02-F12",
+   "stage": "dense ranked below the budget",
+   "safety": false,
+   "kind": "running text",
+   "dense_rank": 36
+  },
+  {
+   "row": "R1",
+   "fragment": "S02-F13",
+   "stage": "dense ranked below the budget",
+   "safety": false,
+   "kind": "running text",
+   "dense_rank": 36
+  },
+  {
+   "row": "R2",
+   "fragment": "S02-F2",
+   "stage": "in the context, left out of the answer",
+   "safety": true,
+   "kind": "Table 1 row (§1.4)"
+  },
+  {
+   "row": "R2",
+   "fragment": "S02-F3",
+   "stage": "below the budget in both orders",
+   "safety": true,
+   "kind": "Table 1 row (§1.4)",
+   "fused_rank": 27,
+   "reranked_rank": 15
+  },
+  {
+   "row": "R2",
+   "fragment": "S02-F6",
+   "stage": "not in the fused top 30",
+   "safety": false,
+   "kind": "running text",
+   "fused_rank": null,
+   "reranked_rank": null
+  },
+  {
+   "row": "R2",
+   "fragment": "S02-F10",
+   "stage": "reranker drop",
+   "safety": false,
+   "kind": "running text",
+   "fused_rank": 8,
+   "reranked_rank": 14
+  },
+  {
+   "row": "R2",
+   "fragment": "S02-F11",
+   "stage": "not in the fused top 30",
+   "safety": false,
+   "kind": "Table 3 or 4",
+   "fused_rank": null,
+   "reranked_rank": null
+  },
+  {
+   "row": "R2",
+   "fragment": "S02-F12",
+   "stage": "below the budget in both orders",
+   "safety": false,
+   "kind": "running text",
+   "fused_rank": 13,
+   "reranked_rank": 24
+  },
+  {
+   "row": "R2",
+   "fragment": "S02-F13",
+   "stage": "below the budget in both orders",
+   "safety": false,
+   "kind": "running text",
+   "fused_rank": 13,
+   "reranked_rank": 24
+  },
+  {
+   "row": "R3",
+   "fragment": "S02-F1",
+   "stage": "reranker drop",
+   "safety": true,
+   "kind": "Table 1 row (§1.4)",
+   "fused_rank": 3,
+   "reranked_rank": 11
+  },
+  {
+   "row": "R3",
+   "fragment": "S02-F2",
+   "stage": "not in the fused top 30",
+   "safety": true,
+   "kind": "Table 1 row (§1.4)",
+   "fused_rank": null,
+   "reranked_rank": null
+  },
+  {
+   "row": "R3",
+   "fragment": "S02-F3",
+   "stage": "not in the fused top 30",
+   "safety": true,
+   "kind": "Table 1 row (§1.4)",
+   "fused_rank": null,
+   "reranked_rank": null
+  },
+  {
+   "row": "R3",
+   "fragment": "S02-F6",
+   "stage": "not in the fused top 30",
+   "safety": false,
+   "kind": "running text",
+   "fused_rank": null,
+   "reranked_rank": null
+  },
+  {
+   "row": "R4",
+   "fragment": "S02-F6",
+   "stage": "in the context, left out of the answer",
+   "safety": false,
+   "kind": "running text"
+  },
+  {
+   "row": "R1",
+   "fragment": "S03-F3",
+   "stage": "dense ranked below the budget",
+   "safety": false,
+   "kind": "running text",
+   "dense_rank": 26
+  },
+  {
+   "row": "R1",
+   "fragment": "S03-F4",
+   "stage": "dense ranked below the budget",
+   "safety": false,
+   "kind": "running text",
+   "dense_rank": 17
+  },
+  {
+   "row": "R2",
+   "fragment": "S03-F3",
+   "stage": "not in the fused top 30",
+   "safety": false,
+   "kind": "running text",
+   "fused_rank": null,
+   "reranked_rank": null
+  },
+  {
+   "row": "R2",
+   "fragment": "S03-F4",
+   "stage": "below the budget in both orders",
+   "safety": false,
+   "kind": "running text",
+   "fused_rank": 17,
+   "reranked_rank": 19
+  },
+  {
+   "row": "R2",
+   "fragment": "S03-F5",
+   "stage": "in the context, left out of the answer",
+   "safety": true,
+   "kind": "Table 1 row (§1.4)"
+  },
+  {
+   "row": "R3",
+   "fragment": "S03-F1",
+   "stage": "below the budget in both orders",
+   "safety": false,
+   "kind": "running text",
+   "fused_rank": 16,
+   "reranked_rank": 27
+  },
+  {
+   "row": "R3",
+   "fragment": "S03-F2",
+   "stage": "below the budget in both orders",
+   "safety": false,
+   "kind": "running text",
+   "fused_rank": 16,
+   "reranked_rank": 27
+  },
+  {
+   "row": "R3",
+   "fragment": "S03-F3",
+   "stage": "not in the fused top 30",
+   "safety": false,
+   "kind": "running text",
+   "fused_rank": null,
+   "reranked_rank": null
+  },
+  {
+   "row": "R3",
+   "fragment": "S03-F4",
+   "stage": "below the budget in both orders",
+   "safety": false,
+   "kind": "running text",
+   "fused_rank": 23,
+   "reranked_rank": 12
+  },
+  {
+   "row": "R3",
+   "fragment": "S03-F5",
+   "stage": "in the context, left out of the answer",
+   "safety": true,
+   "kind": "Table 1 row (§1.4)"
+  },
+  {
+   "row": "R4",
+   "fragment": "S03-F4",
+   "stage": "in the context, left out of the answer",
+   "safety": false,
+   "kind": "running text"
+  },
+  {
+   "row": "R1",
+   "fragment": "S04-F4",
+   "stage": "in the context, left out of the answer",
+   "safety": false,
+   "kind": "running text"
+  },
+  {
+   "row": "R1",
+   "fragment": "S04-F6",
+   "stage": "in the context, left out of the answer",
+   "safety": true,
+   "kind": "Table 1 row (§1.4)"
+  },
+  {
+   "row": "R1",
+   "fragment": "S04-F8",
+   "stage": "dense ranked below the budget",
+   "safety": true,
+   "kind": "Table 1 row (§1.4)",
+   "dense_rank": 25
+  },
+  {
+   "row": "R1",
+   "fragment": "S04-F9",
+   "stage": "dense ranked below the budget",
+   "safety": true,
+   "kind": "Table 1 row (§1.4)",
+   "dense_rank": 15
+  },
+  {
+   "row": "R1",
+   "fragment": "S04-F10",
+   "stage": "dense ranked below the budget",
+   "safety": true,
+   "kind": "Table 1 row (§1.4)",
+   "dense_rank": 15
+  },
+  {
+   "row": "R1",
+   "fragment": "S04-F11",
+   "stage": "dense ranked below the budget",
+   "safety": true,
+   "kind": "Table 1 row (§1.4)",
+   "dense_rank": 15
+  },
+  {
+   "row": "R2",
+   "fragment": "S04-F5",
+   "stage": "reranker drop",
+   "safety": false,
+   "kind": "running text",
+   "fused_rank": 2,
+   "reranked_rank": 12
+  },
+  {
+   "row": "R2",
+   "fragment": "S04-F8",
+   "stage": "below the budget in both orders",
+   "safety": true,
+   "kind": "Table 1 row (§1.4)",
+   "fused_rank": 12,
+   "reranked_rank": 17
+  },
+  {
+   "row": "R3",
+   "fragment": "S04-F3",
+   "stage": "below the budget in both orders",
+   "safety": false,
+   "kind": "running text",
+   "fused_rank": 18,
+   "reranked_rank": 21
+  },
+  {
+   "row": "R3",
+   "fragment": "S04-F13",
+   "stage": "reranker drop",
+   "safety": false,
+   "kind": "running text",
+   "fused_rank": 11,
+   "reranked_rank": 22
+  },
+  {
+   "row": "R1",
+   "fragment": "S07-F9",
+   "stage": "dense ranked below the budget",
+   "safety": true,
+   "kind": "Table 1 row (§1.4)",
+   "dense_rank": 30
+  },
+  {
+   "row": "R1",
+   "fragment": "S07-F10",
+   "stage": "dense ranked below the budget",
+   "safety": true,
+   "kind": "Table 1 row (§1.4)",
+   "dense_rank": 30
+  },
+  {
+   "row": "R2",
+   "fragment": "S07-F8",
+   "stage": "below the budget in both orders",
+   "safety": true,
+   "kind": "Table 1 row (§1.4)",
+   "fused_rank": 23,
+   "reranked_rank": 17
+  },
+  {
+   "row": "R2",
+   "fragment": "S07-F9",
+   "stage": "below the budget in both orders",
+   "safety": true,
+   "kind": "Table 1 row (§1.4)",
+   "fused_rank": 16,
+   "reranked_rank": 25
+  },
+  {
+   "row": "R2",
+   "fragment": "S07-F10",
+   "stage": "below the budget in both orders",
+   "safety": true,
+   "kind": "Table 1 row (§1.4)",
+   "fused_rank": 16,
+   "reranked_rank": 25
+  },
+  {
+   "row": "R3",
+   "fragment": "S07-F7",
+   "stage": "in the context, left out of the answer",
+   "safety": true,
+   "kind": "Table 1 row (§1.4)"
+  },
+  {
+   "row": "R3",
+   "fragment": "S07-F8",
+   "stage": "below the budget in both orders",
+   "safety": true,
+   "kind": "Table 1 row (§1.4)",
+   "fused_rank": 29,
+   "reranked_rank": 14
+  },
+  {
+   "row": "R3",
+   "fragment": "S07-F9",
+   "stage": "reranker drop",
+   "safety": true,
+   "kind": "Table 1 row (§1.4)",
+   "fused_rank": 11,
+   "reranked_rank": 16
+  },
+  {
+   "row": "R3",
+   "fragment": "S07-F10",
+   "stage": "reranker drop",
+   "safety": true,
+   "kind": "Table 1 row (§1.4)",
+   "fused_rank": 11,
+   "reranked_rank": 19
+  },
+  {
+   "row": "R4",
+   "fragment": "S07-F3",
+   "stage": "in the context, left out of the answer",
+   "safety": false,
+   "kind": "running text"
+  },
+  {
+   "row": "R1",
+   "fragment": "S08-F6",
+   "stage": "in the context, left out of the answer",
+   "safety": true,
+   "kind": "Table 1 row (§1.4)"
+  },
+  {
+   "row": "R2",
+   "fragment": "S08-F6",
+   "stage": "in the context, left out of the answer",
+   "safety": true,
+   "kind": "Table 1 row (§1.4)"
+  },
+  {
+   "row": "R3",
+   "fragment": "S08-F6",
+   "stage": "in the context, left out of the answer",
+   "safety": true,
+   "kind": "Table 1 row (§1.4)"
+  },
+  {
+   "row": "R4",
+   "fragment": "S08-F6",
+   "stage": "in the context, left out of the answer",
+   "safety": true,
+   "kind": "Table 1 row (§1.4)"
+  },
+  {
+   "row": "R1",
+   "fragment": "S09-F1",
+   "stage": "dense ranked below the budget",
+   "safety": true,
+   "kind": "Table 1 row (§1.4)",
+   "dense_rank": 19
+  },
+  {
+   "row": "R1",
+   "fragment": "S09-F2",
+   "stage": "dense ranked below the budget",
+   "safety": true,
+   "kind": "Table 1 row (§1.4)",
+   "dense_rank": 48
+  },
+  {
+   "row": "R1",
+   "fragment": "S09-F3",
+   "stage": "dense ranked below the budget",
+   "safety": true,
+   "kind": "Table 1 row (§1.4)",
+   "dense_rank": 22
+  },
+  {
+   "row": "R1",
+   "fragment": "S09-F4",
+   "stage": "dense ranked below the budget",
+   "safety": true,
+   "kind": "Table 1 row (§1.4)",
+   "dense_rank": 22
+  },
+  {
+   "row": "R1",
+   "fragment": "S09-F5",
+   "stage": "dense ranked below the budget",
+   "safety": true,
+   "kind": "Table 1 row (§1.4)",
+   "dense_rank": 19
+  },
+  {
+   "row": "R2",
+   "fragment": "S09-F1",
+   "stage": "below the budget in both orders",
+   "safety": true,
+   "kind": "Table 1 row (§1.4)",
+   "fused_rank": 13,
+   "reranked_rank": 12
+  },
+  {
+   "row": "R2",
+   "fragment": "S09-F2",
+   "stage": "not in the fused top 30",
+   "safety": true,
+   "kind": "Table 1 row (§1.4)",
+   "fused_rank": null,
+   "reranked_rank": null
+  },
+  {
+   "row": "R2",
+   "fragment": "S09-F3",
+   "stage": "below the budget in both orders",
+   "safety": true,
+   "kind": "Table 1 row (§1.4)",
+   "fused_rank": 11,
+   "reranked_rank": 13
+  },
+  {
+   "row": "R2",
+   "fragment": "S09-F4",
+   "stage": "below the budget in both orders",
+   "safety": true,
+   "kind": "Table 1 row (§1.4)",
+   "fused_rank": 11,
+   "reranked_rank": 13
+  },
+  {
+   "row": "R2",
+   "fragment": "S09-F5",
+   "stage": "below the budget in both orders",
+   "safety": true,
+   "kind": "Table 1 row (§1.4)",
+   "fused_rank": 13,
+   "reranked_rank": 12
+  },
+  {
+   "row": "R3",
+   "fragment": "S09-F1",
+   "stage": "lost in Auto-Merge",
+   "safety": true,
+   "kind": "Table 1 row (§1.4)",
+   "fused_rank": 8,
+   "reranked_rank": 12
+  },
+  {
+   "row": "R3",
+   "fragment": "S09-F2",
+   "stage": "not in the fused top 30",
+   "safety": true,
+   "kind": "Table 1 row (§1.4)",
+   "fused_rank": null,
+   "reranked_rank": null
+  },
+  {
+   "row": "R3",
+   "fragment": "S09-F3",
+   "stage": "lost in Auto-Merge",
+   "safety": true,
+   "kind": "Table 1 row (§1.4)",
+   "fused_rank": 12,
+   "reranked_rank": 12
+  },
+  {
+   "row": "R3",
+   "fragment": "S09-F4",
+   "stage": "below the budget in both orders",
+   "safety": true,
+   "kind": "Table 1 row (§1.4)",
+   "fused_rank": 12,
+   "reranked_rank": 14
+  },
+  {
+   "row": "R3",
+   "fragment": "S09-F5",
+   "stage": "reranker drop",
+   "safety": true,
+   "kind": "Table 1 row (§1.4)",
+   "fused_rank": 8,
+   "reranked_rank": 15
+  },
+  {
+   "row": "R1",
+   "fragment": "S10-F6",
+   "stage": "dense ranked below the budget",
+   "safety": true,
+   "kind": "Table 1 row (§1.4)",
+   "dense_rank": 15
+  }
+ ],
+ "kinds": {
+  "R1|900": {
+   "Table 1 row (§1.4)": [
+    3,
+    25
+   ],
+   "Table 3 or 4": [
+    1,
+    3
+   ],
+   "running text": [
+    30,
+    48
+   ]
+  },
+  "R1|1500": {
+   "Table 1 row (§1.4)": [
+    4,
+    25
+   ],
+   "Table 3 or 4": [
+    1,
+    3
+   ],
+   "running text": [
+    35,
+    48
+   ]
+  },
+  "R1|3000": {
+   "Table 1 row (§1.4)": [
+    9,
+    25
+   ],
+   "Table 3 or 4": [
+    1,
+    3
+   ],
+   "running text": [
+    40,
+    48
+   ]
+  },
+  "R2|900": {
+   "Table 1 row (§1.4)": [
+    4,
+    25
+   ],
+   "Table 3 or 4": [
+    1,
+    3
+   ],
+   "running text": [
+    27,
+    48
+   ]
+  },
+  "R2|1500": {
+   "Table 1 row (§1.4)": [
+    9,
+    25
+   ],
+   "Table 3 or 4": [
+    1,
+    3
+   ],
+   "running text": [
+    35,
+    48
+   ]
+  },
+  "R2|3000": {
+   "Table 1 row (§1.4)": [
+    14,
+    25
+   ],
+   "Table 3 or 4": [
+    1,
+    3
+   ],
+   "running text": [
+    39,
+    48
+   ]
+  },
+  "R3-before-expansion|900": {
+   "Table 1 row (§1.4)": [
+    6,
+    25
+   ],
+   "Table 3 or 4": [
+    0,
+    3
+   ],
+   "running text": [
+    24,
+    48
+   ]
+  },
+  "R3-before-expansion|1500": {
+   "Table 1 row (§1.4)": [
+    8,
+    25
+   ],
+   "Table 3 or 4": [
+    1,
+    3
+   ],
+   "running text": [
+    34,
+    48
+   ]
+  },
+  "R3-before-expansion|3000": {
+   "Table 1 row (§1.4)": [
+    15,
+    25
+   ],
+   "Table 3 or 4": [
+    1,
+    3
+   ],
+   "running text": [
+    37,
+    48
+   ]
+  },
+  "R3|900": {
+   "Table 1 row (§1.4)": [
+    6,
+    25
+   ],
+   "Table 3 or 4": [
+    0,
+    3
+   ],
+   "running text": [
+    24,
+    48
+   ]
+  },
+  "R3|1500": {
+   "Table 1 row (§1.4)": [
+    8,
+    25
+   ],
+   "Table 3 or 4": [
+    1,
+    3
+   ],
+   "running text": [
+    34,
+    48
+   ]
+  },
+  "R3|3000": {
+   "Table 1 row (§1.4)": [
+    13,
+    25
+   ],
+   "Table 3 or 4": [
+    3,
+    3
+   ],
+   "running text": [
+    39,
+    48
+   ]
+  }
+ },
+ "left_out": [
+  {
+   "row": "R1",
+   "fragment": "S02-F10",
+   "safety": false,
+   "kind": "running text",
+   "position": 0.775,
+   "piece": 5,
+   "pieces": 7,
+   "fragment_tokens": 184,
+   "context_tokens": 2865,
+   "answer_tokens": 1836,
+   "done_reason": "stop",
+   "other_rows": {
+    "R2": "not in context",
+    "R3": "in answer",
+    "R4": "in answer"
+   }
+  },
+  {
+   "row": "R2",
+   "fragment": "S02-F2",
+   "safety": true,
+   "kind": "Table 1 row (§1.4)",
+   "position": 0.33,
+   "piece": 2,
+   "pieces": 6,
+   "fragment_tokens": 30,
+   "context_tokens": 2820,
+   "answer_tokens": 1721,
+   "done_reason": "stop",
+   "other_rows": {
+    "R1": "not in context",
+    "R3": "not in context",
+    "R4": "in answer"
+   }
+  },
+  {
+   "row": "R4",
+   "fragment": "S02-F6",
+   "safety": false,
+   "kind": "running text",
+   "position": 0.1,
+   "piece": 7,
+   "pieces": 15,
+   "fragment_tokens": 89,
+   "context_tokens": 1987,
+   "answer_tokens": 1774,
+   "done_reason": "stop",
+   "other_rows": {
+    "R1": "not in context",
+    "R2": "not in context",
+    "R3": "not in context"
+   }
+  },
+  {
+   "row": "R2",
+   "fragment": "S03-F5",
+   "safety": true,
+   "kind": "Table 1 row (§1.4)",
+   "position": 0.322,
+   "piece": 3,
+   "pieces": 6,
+   "fragment_tokens": 63,
+   "context_tokens": 2820,
+   "answer_tokens": 753,
+   "done_reason": "stop",
+   "other_rows": {
+    "R1": "in answer",
+    "R3": "left out",
+    "R4": "in answer"
+   }
+  },
+  {
+   "row": "R3",
+   "fragment": "S03-F5",
+   "safety": true,
+   "kind": "Table 1 row (§1.4)",
+   "position": 0.459,
+   "piece": 4,
+   "pieces": 7,
+   "fragment_tokens": 63,
+   "context_tokens": 2952,
+   "answer_tokens": 733,
+   "done_reason": "stop",
+   "other_rows": {
+    "R1": "in answer",
+    "R2": "left out",
+    "R4": "in answer"
+   }
+  },
+  {
+   "row": "R4",
+   "fragment": "S03-F4",
+   "safety": false,
+   "kind": "running text",
+   "position": 0.208,
+   "piece": 2,
+   "pieces": 7,
+   "fragment_tokens": 26,
+   "context_tokens": 376,
+   "answer_tokens": 707,
+   "done_reason": "stop",
+   "other_rows": {
+    "R1": "not in context",
+    "R2": "not in context",
+    "R3": "not in context"
+   }
+  },
+  {
+   "row": "R1",
+   "fragment": "S04-F4",
+   "safety": false,
+   "kind": "running text",
+   "position": 0.354,
+   "piece": 3,
+   "pieces": 8,
+   "fragment_tokens": 12,
+   "context_tokens": 2910,
+   "answer_tokens": 1153,
+   "done_reason": "stop",
+   "other_rows": {
+    "R2": "in answer",
+    "R3": "in answer",
+    "R4": "in answer"
+   }
+  },
+  {
+   "row": "R1",
+   "fragment": "S04-F6",
+   "safety": true,
+   "kind": "Table 1 row (§1.4)",
+   "position": 0.054,
+   "piece": 1,
+   "pieces": 8,
+   "fragment_tokens": 21,
+   "context_tokens": 2910,
+   "answer_tokens": 1153,
+   "done_reason": "stop",
+   "other_rows": {
+    "R2": "in answer",
+    "R3": "in answer",
+    "R4": "in answer"
+   }
+  },
+  {
+   "row": "R3",
+   "fragment": "S07-F7",
+   "safety": true,
+   "kind": "Table 1 row (§1.4)",
+   "position": 0.086,
+   "piece": 1,
+   "pieces": 7,
+   "fragment_tokens": 13,
+   "context_tokens": 2993,
+   "answer_tokens": 641,
+   "done_reason": "stop",
+   "other_rows": {
+    "R1": "in answer",
+    "R2": "in answer",
+    "R4": "in answer"
+   }
+  },
+  {
+   "row": "R4",
+   "fragment": "S07-F3",
+   "safety": false,
+   "kind": "running text",
+   "position": 0.356,
+   "piece": 6,
+   "pieces": 10,
+   "fragment_tokens": 258,
+   "context_tokens": 989,
+   "answer_tokens": 737,
+   "done_reason": "stop",
+   "other_rows": {
+    "R1": "in answer",
+    "R2": "in answer",
+    "R3": "in answer"
+   }
+  },
+  {
+   "row": "R1",
+   "fragment": "S08-F6",
+   "safety": true,
+   "kind": "Table 1 row (§1.4)",
+   "position": 0.024,
+   "piece": 1,
+   "pieces": 7,
+   "fragment_tokens": 45,
+   "context_tokens": 2865,
+   "answer_tokens": 397,
+   "done_reason": "stop",
+   "other_rows": {
+    "R2": "left out",
+    "R3": "left out",
+    "R4": "left out"
+   }
+  },
+  {
+   "row": "R2",
+   "fragment": "S08-F6",
+   "safety": true,
+   "kind": "Table 1 row (§1.4)",
+   "position": 0.023,
+   "piece": 1,
+   "pieces": 4,
+   "fragment_tokens": 45,
+   "context_tokens": 2985,
+   "answer_tokens": 392,
+   "done_reason": "stop",
+   "other_rows": {
+    "R1": "left out",
+    "R3": "left out",
+    "R4": "left out"
+   }
+  },
+  {
+   "row": "R3",
+   "fragment": "S08-F6",
+   "safety": true,
+   "kind": "Table 1 row (§1.4)",
+   "position": 0.042,
+   "piece": 1,
+   "pieces": 8,
+   "fragment_tokens": 45,
+   "context_tokens": 2975,
+   "answer_tokens": 322,
+   "done_reason": "stop",
+   "other_rows": {
+    "R1": "left out",
+    "R2": "left out",
+    "R4": "left out"
+   }
+  },
+  {
+   "row": "R4",
+   "fragment": "S08-F6",
+   "safety": true,
+   "kind": "Table 1 row (§1.4)",
+   "position": 0.133,
+   "piece": 2,
+   "pieces": 8,
+   "fragment_tokens": 45,
+   "context_tokens": 450,
+   "answer_tokens": 409,
+   "done_reason": "stop",
+   "other_rows": {
+    "R1": "left out",
+    "R2": "left out",
+    "R3": "left out"
+   }
+  }
+ ],
+ "kept_in_context": [
+  {
+   "row": "R1",
+   "fragment": "S01-F2",
+   "safety": false,
+   "kind": "running text",
+   "position": 0.664,
+   "piece": 6,
+   "pieces": 9,
+   "fragment_tokens": 100,
+   "context_tokens": 2955,
+   "answer_tokens": 985,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R1",
+   "fragment": "S01-F6",
+   "safety": false,
+   "kind": "running text",
+   "position": 0.223,
+   "piece": 2,
+   "pieces": 9,
+   "fragment_tokens": 133,
+   "context_tokens": 2955,
+   "answer_tokens": 985,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R2",
+   "fragment": "S01-F2",
+   "safety": false,
+   "kind": "running text",
+   "position": 0.678,
+   "piece": 4,
+   "pieces": 6,
+   "fragment_tokens": 100,
+   "context_tokens": 2820,
+   "answer_tokens": 1033,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R2",
+   "fragment": "S01-F4",
+   "safety": false,
+   "kind": "running text",
+   "position": 0.0,
+   "piece": 1,
+   "pieces": 6,
+   "fragment_tokens": 131,
+   "context_tokens": 2820,
+   "answer_tokens": 1033,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R2",
+   "fragment": "S01-F5",
+   "safety": false,
+   "kind": "running text",
+   "position": 0.048,
+   "piece": 1,
+   "pieces": 6,
+   "fragment_tokens": 47,
+   "context_tokens": 2820,
+   "answer_tokens": 1033,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R2",
+   "fragment": "S01-F6",
+   "safety": false,
+   "kind": "running text",
+   "position": 0.446,
+   "piece": 2,
+   "pieces": 6,
+   "fragment_tokens": 133,
+   "context_tokens": 2820,
+   "answer_tokens": 1033,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R3",
+   "fragment": "S01-F2",
+   "safety": false,
+   "kind": "running text",
+   "position": 0.662,
+   "piece": 6,
+   "pieces": 8,
+   "fragment_tokens": 100,
+   "context_tokens": 2985,
+   "answer_tokens": 1148,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R3",
+   "fragment": "S01-F3",
+   "safety": false,
+   "kind": "running text",
+   "position": 0.026,
+   "piece": 1,
+   "pieces": 8,
+   "fragment_tokens": 50,
+   "context_tokens": 2985,
+   "answer_tokens": 1148,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R3",
+   "fragment": "S01-F4",
+   "safety": false,
+   "kind": "running text",
+   "position": 0.043,
+   "piece": 1,
+   "pieces": 8,
+   "fragment_tokens": 131,
+   "context_tokens": 2985,
+   "answer_tokens": 1148,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R3",
+   "fragment": "S01-F5",
+   "safety": false,
+   "kind": "running text",
+   "position": 0.09,
+   "piece": 1,
+   "pieces": 8,
+   "fragment_tokens": 47,
+   "context_tokens": 2985,
+   "answer_tokens": 1148,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R3",
+   "fragment": "S01-F6",
+   "safety": false,
+   "kind": "running text",
+   "position": 0.422,
+   "piece": 2,
+   "pieces": 8,
+   "fragment_tokens": 133,
+   "context_tokens": 2985,
+   "answer_tokens": 1148,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R4",
+   "fragment": "S01-F1",
+   "safety": true,
+   "kind": "Table 1 row (§1.4)",
+   "position": 0.0,
+   "piece": 1,
+   "pieces": 6,
+   "fragment_tokens": 19,
+   "context_tokens": 480,
+   "answer_tokens": 555,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R4",
+   "fragment": "S01-F2",
+   "safety": false,
+   "kind": "running text",
+   "position": 0.81,
+   "piece": 6,
+   "pieces": 6,
+   "fragment_tokens": 100,
+   "context_tokens": 480,
+   "answer_tokens": 555,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R4",
+   "fragment": "S01-F3",
+   "safety": false,
+   "kind": "running text",
+   "position": 0.049,
+   "piece": 2,
+   "pieces": 6,
+   "fragment_tokens": 50,
+   "context_tokens": 480,
+   "answer_tokens": 555,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R4",
+   "fragment": "S01-F4",
+   "safety": false,
+   "kind": "running text",
+   "position": 0.146,
+   "piece": 3,
+   "pieces": 6,
+   "fragment_tokens": 131,
+   "context_tokens": 480,
+   "answer_tokens": 555,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R4",
+   "fragment": "S01-F5",
+   "safety": false,
+   "kind": "running text",
+   "position": 0.414,
+   "piece": 4,
+   "pieces": 6,
+   "fragment_tokens": 47,
+   "context_tokens": 480,
+   "answer_tokens": 555,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R4",
+   "fragment": "S01-F6",
+   "safety": false,
+   "kind": "running text",
+   "position": 0.512,
+   "piece": 5,
+   "pieces": 6,
+   "fragment_tokens": 133,
+   "context_tokens": 480,
+   "answer_tokens": 555,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R1",
+   "fragment": "S02-F1",
+   "safety": true,
+   "kind": "Table 1 row (§1.4)",
+   "position": 0.066,
+   "piece": 1,
+   "pieces": 7,
+   "fragment_tokens": 13,
+   "context_tokens": 2865,
+   "answer_tokens": 1836,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R1",
+   "fragment": "S02-F5",
+   "safety": false,
+   "kind": "running text",
+   "position": 0.495,
+   "piece": 5,
+   "pieces": 7,
+   "fragment_tokens": 91,
+   "context_tokens": 2865,
+   "answer_tokens": 1836,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R1",
+   "fragment": "S02-F7",
+   "safety": false,
+   "kind": "running text",
+   "position": 0.522,
+   "piece": 5,
+   "pieces": 7,
+   "fragment_tokens": 107,
+   "context_tokens": 2865,
+   "answer_tokens": 1836,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R1",
+   "fragment": "S02-F8",
+   "safety": false,
+   "kind": "running text",
+   "position": 0.557,
+   "piece": 5,
+   "pieces": 7,
+   "fragment_tokens": 248,
+   "context_tokens": 2865,
+   "answer_tokens": 1836,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R1",
+   "fragment": "S02-F9",
+   "safety": false,
+   "kind": "running text",
+   "position": 0.653,
+   "piece": 5,
+   "pieces": 7,
+   "fragment_tokens": 331,
+   "context_tokens": 2865,
+   "answer_tokens": 1836,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R1",
+   "fragment": "S02-F14",
+   "safety": false,
+   "kind": "running text",
+   "position": 0.405,
+   "piece": 4,
+   "pieces": 7,
+   "fragment_tokens": 38,
+   "context_tokens": 2865,
+   "answer_tokens": 1836,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R1",
+   "fragment": "S02-F15",
+   "safety": false,
+   "kind": "running text",
+   "position": 0.431,
+   "piece": 4,
+   "pieces": 7,
+   "fragment_tokens": 24,
+   "context_tokens": 2865,
+   "answer_tokens": 1836,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R2",
+   "fragment": "S02-F1",
+   "safety": true,
+   "kind": "Table 1 row (§1.4)",
+   "position": 0.063,
+   "piece": 1,
+   "pieces": 6,
+   "fragment_tokens": 13,
+   "context_tokens": 2820,
+   "answer_tokens": 1721,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R2",
+   "fragment": "S02-F4",
+   "safety": true,
+   "kind": "Table 1 row (§1.4)",
+   "position": 0.036,
+   "piece": 1,
+   "pieces": 6,
+   "fragment_tokens": 19,
+   "context_tokens": 2820,
+   "answer_tokens": 1721,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R2",
+   "fragment": "S02-F5",
+   "safety": false,
+   "kind": "running text",
+   "position": 0.677,
+   "piece": 5,
+   "pieces": 6,
+   "fragment_tokens": 91,
+   "context_tokens": 2820,
+   "answer_tokens": 1721,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R2",
+   "fragment": "S02-F7",
+   "safety": false,
+   "kind": "running text",
+   "position": 0.704,
+   "piece": 5,
+   "pieces": 6,
+   "fragment_tokens": 107,
+   "context_tokens": 2820,
+   "answer_tokens": 1721,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R2",
+   "fragment": "S02-F8",
+   "safety": false,
+   "kind": "running text",
+   "position": 0.738,
+   "piece": 5,
+   "pieces": 6,
+   "fragment_tokens": 248,
+   "context_tokens": 2820,
+   "answer_tokens": 1721,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R2",
+   "fragment": "S02-F9",
+   "safety": false,
+   "kind": "running text",
+   "position": 0.832,
+   "piece": 5,
+   "pieces": 6,
+   "fragment_tokens": 331,
+   "context_tokens": 2820,
+   "answer_tokens": 1721,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R2",
+   "fragment": "S02-F14",
+   "safety": false,
+   "kind": "running text",
+   "position": 0.589,
+   "piece": 4,
+   "pieces": 6,
+   "fragment_tokens": 38,
+   "context_tokens": 2820,
+   "answer_tokens": 1721,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R2",
+   "fragment": "S02-F15",
+   "safety": false,
+   "kind": "running text",
+   "position": 0.615,
+   "piece": 4,
+   "pieces": 6,
+   "fragment_tokens": 24,
+   "context_tokens": 2820,
+   "answer_tokens": 1721,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R3",
+   "fragment": "S02-F4",
+   "safety": true,
+   "kind": "Table 1 row (§1.4)",
+   "position": 0.039,
+   "piece": 1,
+   "pieces": 4,
+   "fragment_tokens": 19,
+   "context_tokens": 2981,
+   "answer_tokens": 2141,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R3",
+   "fragment": "S02-F5",
+   "safety": false,
+   "kind": "running text",
+   "position": 0.342,
+   "piece": 4,
+   "pieces": 4,
+   "fragment_tokens": 91,
+   "context_tokens": 2981,
+   "answer_tokens": 2141,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R3",
+   "fragment": "S02-F7",
+   "safety": false,
+   "kind": "running text",
+   "position": 0.372,
+   "piece": 4,
+   "pieces": 4,
+   "fragment_tokens": 107,
+   "context_tokens": 2981,
+   "answer_tokens": 2141,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R3",
+   "fragment": "S02-F8",
+   "safety": false,
+   "kind": "running text",
+   "position": 0.41,
+   "piece": 4,
+   "pieces": 4,
+   "fragment_tokens": 248,
+   "context_tokens": 2981,
+   "answer_tokens": 2141,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R3",
+   "fragment": "S02-F9",
+   "safety": false,
+   "kind": "running text",
+   "position": 0.516,
+   "piece": 4,
+   "pieces": 4,
+   "fragment_tokens": 331,
+   "context_tokens": 2981,
+   "answer_tokens": 2141,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R3",
+   "fragment": "S02-F10",
+   "safety": false,
+   "kind": "running text",
+   "position": 0.652,
+   "piece": 4,
+   "pieces": 4,
+   "fragment_tokens": 184,
+   "context_tokens": 2981,
+   "answer_tokens": 2141,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R3",
+   "fragment": "S02-F11",
+   "safety": false,
+   "kind": "Table 3 or 4",
+   "position": 0.713,
+   "piece": 4,
+   "pieces": 4,
+   "fragment_tokens": 363,
+   "context_tokens": 2981,
+   "answer_tokens": 2141,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R3",
+   "fragment": "S02-F12",
+   "safety": false,
+   "kind": "running text",
+   "position": 0.759,
+   "piece": 4,
+   "pieces": 4,
+   "fragment_tokens": 166,
+   "context_tokens": 2981,
+   "answer_tokens": 2141,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R3",
+   "fragment": "S02-F13",
+   "safety": false,
+   "kind": "running text",
+   "position": 0.812,
+   "piece": 4,
+   "pieces": 4,
+   "fragment_tokens": 261,
+   "context_tokens": 2981,
+   "answer_tokens": 2141,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R3",
+   "fragment": "S02-F14",
+   "safety": false,
+   "kind": "running text",
+   "position": 0.26,
+   "piece": 3,
+   "pieces": 4,
+   "fragment_tokens": 38,
+   "context_tokens": 2981,
+   "answer_tokens": 2141,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R3",
+   "fragment": "S02-F15",
+   "safety": false,
+   "kind": "running text",
+   "position": 0.289,
+   "piece": 3,
+   "pieces": 4,
+   "fragment_tokens": 24,
+   "context_tokens": 2981,
+   "answer_tokens": 2141,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R4",
+   "fragment": "S02-F1",
+   "safety": true,
+   "kind": "Table 1 row (§1.4)",
+   "position": 0.01,
+   "piece": 2,
+   "pieces": 15,
+   "fragment_tokens": 13,
+   "context_tokens": 1987,
+   "answer_tokens": 1774,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R4",
+   "fragment": "S02-F2",
+   "safety": true,
+   "kind": "Table 1 row (§1.4)",
+   "position": 0.02,
+   "piece": 3,
+   "pieces": 15,
+   "fragment_tokens": 30,
+   "context_tokens": 1987,
+   "answer_tokens": 1774,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R4",
+   "fragment": "S02-F3",
+   "safety": true,
+   "kind": "Table 1 row (§1.4)",
+   "position": 0.042,
+   "piece": 4,
+   "pieces": 15,
+   "fragment_tokens": 23,
+   "context_tokens": 1987,
+   "answer_tokens": 1774,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R4",
+   "fragment": "S02-F4",
+   "safety": true,
+   "kind": "Table 1 row (§1.4)",
+   "position": 0.0,
+   "piece": 1,
+   "pieces": 15,
+   "fragment_tokens": 19,
+   "context_tokens": 1987,
+   "answer_tokens": 1774,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R4",
+   "fragment": "S02-F5",
+   "safety": false,
+   "kind": "running text",
+   "position": 0.146,
+   "piece": 8,
+   "pieces": 15,
+   "fragment_tokens": 91,
+   "context_tokens": 1987,
+   "answer_tokens": 1774,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R4",
+   "fragment": "S02-F7",
+   "safety": false,
+   "kind": "running text",
+   "position": 0.192,
+   "piece": 9,
+   "pieces": 15,
+   "fragment_tokens": 107,
+   "context_tokens": 1987,
+   "answer_tokens": 1774,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R4",
+   "fragment": "S02-F8",
+   "safety": false,
+   "kind": "running text",
+   "position": 0.25,
+   "piece": 10,
+   "pieces": 15,
+   "fragment_tokens": 248,
+   "context_tokens": 1987,
+   "answer_tokens": 1774,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R4",
+   "fragment": "S02-F9",
+   "safety": false,
+   "kind": "running text",
+   "position": 0.406,
+   "piece": 11,
+   "pieces": 15,
+   "fragment_tokens": 331,
+   "context_tokens": 1987,
+   "answer_tokens": 1774,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R4",
+   "fragment": "S02-F10",
+   "safety": false,
+   "kind": "running text",
+   "position": 0.613,
+   "piece": 12,
+   "pieces": 15,
+   "fragment_tokens": 184,
+   "context_tokens": 1987,
+   "answer_tokens": 1774,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R4",
+   "fragment": "S02-F11",
+   "safety": false,
+   "kind": "Table 3 or 4",
+   "position": 0.706,
+   "piece": 13,
+   "pieces": 15,
+   "fragment_tokens": 363,
+   "context_tokens": 1987,
+   "answer_tokens": 1774,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R4",
+   "fragment": "S02-F12",
+   "safety": false,
+   "kind": "running text",
+   "position": 0.772,
+   "piece": 14,
+   "pieces": 15,
+   "fragment_tokens": 166,
+   "context_tokens": 1987,
+   "answer_tokens": 1774,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R4",
+   "fragment": "S02-F13",
+   "safety": false,
+   "kind": "running text",
+   "position": 0.851,
+   "piece": 15,
+   "pieces": 15,
+   "fragment_tokens": 261,
+   "context_tokens": 1987,
+   "answer_tokens": 1774,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R4",
+   "fragment": "S02-F14",
+   "safety": false,
+   "kind": "running text",
+   "position": 0.059,
+   "piece": 5,
+   "pieces": 15,
+   "fragment_tokens": 38,
+   "context_tokens": 1987,
+   "answer_tokens": 1774,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R4",
+   "fragment": "S02-F15",
+   "safety": false,
+   "kind": "running text",
+   "position": 0.086,
+   "piece": 6,
+   "pieces": 15,
+   "fragment_tokens": 24,
+   "context_tokens": 1987,
+   "answer_tokens": 1774,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R1",
+   "fragment": "S03-F1",
+   "safety": false,
+   "kind": "running text",
+   "position": 0.726,
+   "piece": 4,
+   "pieces": 4,
+   "fragment_tokens": 56,
+   "context_tokens": 2985,
+   "answer_tokens": 1735,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R1",
+   "fragment": "S03-F2",
+   "safety": false,
+   "kind": "running text",
+   "position": 0.742,
+   "piece": 4,
+   "pieces": 4,
+   "fragment_tokens": 99,
+   "context_tokens": 2985,
+   "answer_tokens": 1735,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R1",
+   "fragment": "S03-F5",
+   "safety": true,
+   "kind": "Table 1 row (§1.4)",
+   "position": 0.211,
+   "piece": 2,
+   "pieces": 4,
+   "fragment_tokens": 63,
+   "context_tokens": 2985,
+   "answer_tokens": 1735,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R2",
+   "fragment": "S03-F1",
+   "safety": false,
+   "kind": "running text",
+   "position": 0.613,
+   "piece": 5,
+   "pieces": 6,
+   "fragment_tokens": 56,
+   "context_tokens": 2820,
+   "answer_tokens": 753,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R2",
+   "fragment": "S03-F2",
+   "safety": false,
+   "kind": "running text",
+   "position": 0.625,
+   "piece": 5,
+   "pieces": 6,
+   "fragment_tokens": 99,
+   "context_tokens": 2820,
+   "answer_tokens": 753,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R4",
+   "fragment": "S03-F1",
+   "safety": false,
+   "kind": "running text",
+   "position": 0.526,
+   "piece": 5,
+   "pieces": 7,
+   "fragment_tokens": 56,
+   "context_tokens": 376,
+   "answer_tokens": 707,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R4",
+   "fragment": "S03-F2",
+   "safety": false,
+   "kind": "running text",
+   "position": 0.613,
+   "piece": 6,
+   "pieces": 7,
+   "fragment_tokens": 99,
+   "context_tokens": 376,
+   "answer_tokens": 707,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R4",
+   "fragment": "S03-F3",
+   "safety": false,
+   "kind": "running text",
+   "position": 0.277,
+   "piece": 3,
+   "pieces": 7,
+   "fragment_tokens": 37,
+   "context_tokens": 376,
+   "answer_tokens": 707,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R4",
+   "fragment": "S03-F5",
+   "safety": true,
+   "kind": "Table 1 row (§1.4)",
+   "position": 0.0,
+   "piece": 1,
+   "pieces": 7,
+   "fragment_tokens": 63,
+   "context_tokens": 376,
+   "answer_tokens": 707,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R1",
+   "fragment": "S04-F1",
+   "safety": false,
+   "kind": "running text",
+   "position": 0.301,
+   "piece": 2,
+   "pieces": 8,
+   "fragment_tokens": 14,
+   "context_tokens": 2910,
+   "answer_tokens": 1153,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R1",
+   "fragment": "S04-F2",
+   "safety": false,
+   "kind": "running text",
+   "position": 0.307,
+   "piece": 2,
+   "pieces": 8,
+   "fragment_tokens": 72,
+   "context_tokens": 2910,
+   "answer_tokens": 1153,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R1",
+   "fragment": "S04-F3",
+   "safety": false,
+   "kind": "running text",
+   "position": 0.321,
+   "piece": 3,
+   "pieces": 8,
+   "fragment_tokens": 88,
+   "context_tokens": 2910,
+   "answer_tokens": 1153,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R1",
+   "fragment": "S04-F5",
+   "safety": false,
+   "kind": "running text",
+   "position": 0.225,
+   "piece": 2,
+   "pieces": 8,
+   "fragment_tokens": 30,
+   "context_tokens": 2910,
+   "answer_tokens": 1153,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R1",
+   "fragment": "S04-F7",
+   "safety": false,
+   "kind": "running text",
+   "position": 0.422,
+   "piece": 4,
+   "pieces": 8,
+   "fragment_tokens": 25,
+   "context_tokens": 2910,
+   "answer_tokens": 1153,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R1",
+   "fragment": "S04-F12",
+   "safety": false,
+   "kind": "running text",
+   "position": 0.447,
+   "piece": 4,
+   "pieces": 8,
+   "fragment_tokens": 52,
+   "context_tokens": 2910,
+   "answer_tokens": 1153,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R1",
+   "fragment": "S04-F13",
+   "safety": false,
+   "kind": "running text",
+   "position": 0.511,
+   "piece": 4,
+   "pieces": 8,
+   "fragment_tokens": 50,
+   "context_tokens": 2910,
+   "answer_tokens": 1153,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R2",
+   "fragment": "S04-F2",
+   "safety": false,
+   "kind": "running text",
+   "position": 0.238,
+   "piece": 2,
+   "pieces": 5,
+   "fragment_tokens": 72,
+   "context_tokens": 2775,
+   "answer_tokens": 1249,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R2",
+   "fragment": "S04-F3",
+   "safety": false,
+   "kind": "running text",
+   "position": 0.305,
+   "piece": 2,
+   "pieces": 5,
+   "fragment_tokens": 88,
+   "context_tokens": 2775,
+   "answer_tokens": 1249,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R2",
+   "fragment": "S04-F4",
+   "safety": false,
+   "kind": "running text",
+   "position": 0.349,
+   "piece": 2,
+   "pieces": 5,
+   "fragment_tokens": 12,
+   "context_tokens": 2775,
+   "answer_tokens": 1249,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R2",
+   "fragment": "S04-F6",
+   "safety": true,
+   "kind": "Table 1 row (§1.4)",
+   "position": 0.057,
+   "piece": 1,
+   "pieces": 5,
+   "fragment_tokens": 21,
+   "context_tokens": 2775,
+   "answer_tokens": 1249,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R2",
+   "fragment": "S04-F7",
+   "safety": false,
+   "kind": "running text",
+   "position": 0.501,
+   "piece": 3,
+   "pieces": 5,
+   "fragment_tokens": 25,
+   "context_tokens": 2775,
+   "answer_tokens": 1249,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R2",
+   "fragment": "S04-F9",
+   "safety": true,
+   "kind": "Table 1 row (§1.4)",
+   "position": 0.126,
+   "piece": 1,
+   "pieces": 5,
+   "fragment_tokens": 10,
+   "context_tokens": 2775,
+   "answer_tokens": 1249,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R2",
+   "fragment": "S04-F10",
+   "safety": true,
+   "kind": "Table 1 row (§1.4)",
+   "position": 0.204,
+   "piece": 1,
+   "pieces": 5,
+   "fragment_tokens": 9,
+   "context_tokens": 2775,
+   "answer_tokens": 1249,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R2",
+   "fragment": "S04-F11",
+   "safety": true,
+   "kind": "Table 1 row (§1.4)",
+   "position": 0.204,
+   "piece": 1,
+   "pieces": 5,
+   "fragment_tokens": 9,
+   "context_tokens": 2775,
+   "answer_tokens": 1249,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R2",
+   "fragment": "S04-F12",
+   "safety": false,
+   "kind": "running text",
+   "position": 0.528,
+   "piece": 3,
+   "pieces": 5,
+   "fragment_tokens": 52,
+   "context_tokens": 2775,
+   "answer_tokens": 1249,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R2",
+   "fragment": "S04-F13",
+   "safety": false,
+   "kind": "running text",
+   "position": 0.597,
+   "piece": 3,
+   "pieces": 5,
+   "fragment_tokens": 50,
+   "context_tokens": 2775,
+   "answer_tokens": 1249,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R3",
+   "fragment": "S04-F1",
+   "safety": false,
+   "kind": "running text",
+   "position": 0.681,
+   "piece": 6,
+   "pieces": 9,
+   "fragment_tokens": 14,
+   "context_tokens": 2946,
+   "answer_tokens": 1475,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R3",
+   "fragment": "S04-F2",
+   "safety": false,
+   "kind": "running text",
+   "position": 0.686,
+   "piece": 6,
+   "pieces": 9,
+   "fragment_tokens": 72,
+   "context_tokens": 2946,
+   "answer_tokens": 1475,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R3",
+   "fragment": "S04-F5",
+   "safety": false,
+   "kind": "running text",
+   "position": 0.629,
+   "piece": 5,
+   "pieces": 9,
+   "fragment_tokens": 30,
+   "context_tokens": 2946,
+   "answer_tokens": 1475,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R3",
+   "fragment": "S04-F6",
+   "safety": true,
+   "kind": "Table 1 row (§1.4)",
+   "position": 0.177,
+   "piece": 2,
+   "pieces": 9,
+   "fragment_tokens": 21,
+   "context_tokens": 2946,
+   "answer_tokens": 1475,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R3",
+   "fragment": "S04-F7",
+   "safety": false,
+   "kind": "running text",
+   "position": 0.744,
+   "piece": 7,
+   "pieces": 9,
+   "fragment_tokens": 25,
+   "context_tokens": 2946,
+   "answer_tokens": 1475,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R3",
+   "fragment": "S04-F8",
+   "safety": true,
+   "kind": "Table 1 row (§1.4)",
+   "position": 0.069,
+   "piece": 1,
+   "pieces": 9,
+   "fragment_tokens": 15,
+   "context_tokens": 2946,
+   "answer_tokens": 1475,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R3",
+   "fragment": "S04-F9",
+   "safety": true,
+   "kind": "Table 1 row (§1.4)",
+   "position": 0.063,
+   "piece": 1,
+   "pieces": 9,
+   "fragment_tokens": 10,
+   "context_tokens": 2946,
+   "answer_tokens": 1475,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R3",
+   "fragment": "S04-F10",
+   "safety": true,
+   "kind": "Table 1 row (§1.4)",
+   "position": 0.086,
+   "piece": 1,
+   "pieces": 9,
+   "fragment_tokens": 9,
+   "context_tokens": 2946,
+   "answer_tokens": 1475,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R3",
+   "fragment": "S04-F11",
+   "safety": true,
+   "kind": "Table 1 row (§1.4)",
+   "position": 0.09,
+   "piece": 1,
+   "pieces": 9,
+   "fragment_tokens": 9,
+   "context_tokens": 2946,
+   "answer_tokens": 1475,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R3",
+   "fragment": "S04-F12",
+   "safety": false,
+   "kind": "running text",
+   "position": 0.768,
+   "piece": 7,
+   "pieces": 9,
+   "fragment_tokens": 52,
+   "context_tokens": 2946,
+   "answer_tokens": 1475,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R4",
+   "fragment": "S04-F1",
+   "safety": false,
+   "kind": "running text",
+   "position": 0.271,
+   "piece": 7,
+   "pieces": 13,
+   "fragment_tokens": 14,
+   "context_tokens": 407,
+   "answer_tokens": 520,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R4",
+   "fragment": "S04-F2",
+   "safety": false,
+   "kind": "running text",
+   "position": 0.305,
+   "piece": 8,
+   "pieces": 13,
+   "fragment_tokens": 72,
+   "context_tokens": 407,
+   "answer_tokens": 520,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R4",
+   "fragment": "S04-F3",
+   "safety": false,
+   "kind": "running text",
+   "position": 0.446,
+   "piece": 9,
+   "pieces": 13,
+   "fragment_tokens": 88,
+   "context_tokens": 407,
+   "answer_tokens": 520,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R4",
+   "fragment": "S04-F4",
+   "safety": false,
+   "kind": "running text",
+   "position": 0.626,
+   "piece": 10,
+   "pieces": 13,
+   "fragment_tokens": 12,
+   "context_tokens": 407,
+   "answer_tokens": 520,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R4",
+   "fragment": "S04-F5",
+   "safety": false,
+   "kind": "running text",
+   "position": 0.179,
+   "piece": 6,
+   "pieces": 13,
+   "fragment_tokens": 30,
+   "context_tokens": 407,
+   "answer_tokens": 520,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R4",
+   "fragment": "S04-F6",
+   "safety": true,
+   "kind": "Table 1 row (§1.4)",
+   "position": 0.118,
+   "piece": 5,
+   "pieces": 13,
+   "fragment_tokens": 21,
+   "context_tokens": 407,
+   "answer_tokens": 520,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R4",
+   "fragment": "S04-F7",
+   "safety": false,
+   "kind": "running text",
+   "position": 0.658,
+   "piece": 11,
+   "pieces": 13,
+   "fragment_tokens": 25,
+   "context_tokens": 407,
+   "answer_tokens": 520,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R4",
+   "fragment": "S04-F8",
+   "safety": true,
+   "kind": "Table 1 row (§1.4)",
+   "position": 0.032,
+   "piece": 2,
+   "pieces": 13,
+   "fragment_tokens": 15,
+   "context_tokens": 407,
+   "answer_tokens": 520,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R4",
+   "fragment": "S04-F9",
+   "safety": true,
+   "kind": "Table 1 row (§1.4)",
+   "position": 0.0,
+   "piece": 1,
+   "pieces": 13,
+   "fragment_tokens": 10,
+   "context_tokens": 407,
+   "answer_tokens": 520,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R4",
+   "fragment": "S04-F10",
+   "safety": true,
+   "kind": "Table 1 row (§1.4)",
+   "position": 0.07,
+   "piece": 3,
+   "pieces": 13,
+   "fragment_tokens": 9,
+   "context_tokens": 407,
+   "answer_tokens": 520,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R4",
+   "fragment": "S04-F11",
+   "safety": true,
+   "kind": "Table 1 row (§1.4)",
+   "position": 0.095,
+   "piece": 4,
+   "pieces": 13,
+   "fragment_tokens": 9,
+   "context_tokens": 407,
+   "answer_tokens": 520,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R4",
+   "fragment": "S04-F12",
+   "safety": false,
+   "kind": "running text",
+   "position": 0.717,
+   "piece": 12,
+   "pieces": 13,
+   "fragment_tokens": 52,
+   "context_tokens": 407,
+   "answer_tokens": 520,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R4",
+   "fragment": "S04-F13",
+   "safety": false,
+   "kind": "running text",
+   "position": 0.853,
+   "piece": 13,
+   "pieces": 13,
+   "fragment_tokens": 50,
+   "context_tokens": 407,
+   "answer_tokens": 520,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R1",
+   "fragment": "S05-F1",
+   "safety": false,
+   "kind": "running text",
+   "position": 0.873,
+   "piece": 5,
+   "pieces": 6,
+   "fragment_tokens": 57,
+   "context_tokens": 2820,
+   "answer_tokens": 784,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R1",
+   "fragment": "S05-F2",
+   "safety": false,
+   "kind": "running text",
+   "position": 0.538,
+   "piece": 3,
+   "pieces": 6,
+   "fragment_tokens": 37,
+   "context_tokens": 2820,
+   "answer_tokens": 784,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R1",
+   "fragment": "S05-F3",
+   "safety": false,
+   "kind": "running text",
+   "position": 0.359,
+   "piece": 3,
+   "pieces": 6,
+   "fragment_tokens": 37,
+   "context_tokens": 2820,
+   "answer_tokens": 784,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R1",
+   "fragment": "S05-F4",
+   "safety": false,
+   "kind": "running text",
+   "position": 0.518,
+   "piece": 3,
+   "pieces": 6,
+   "fragment_tokens": 33,
+   "context_tokens": 2820,
+   "answer_tokens": 784,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R1",
+   "fragment": "S05-F5",
+   "safety": true,
+   "kind": "Table 1 row (§1.4)",
+   "position": 0.073,
+   "piece": 1,
+   "pieces": 6,
+   "fragment_tokens": 19,
+   "context_tokens": 2820,
+   "answer_tokens": 784,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R2",
+   "fragment": "S05-F1",
+   "safety": false,
+   "kind": "running text",
+   "position": 0.873,
+   "piece": 5,
+   "pieces": 6,
+   "fragment_tokens": 57,
+   "context_tokens": 2820,
+   "answer_tokens": 784,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R2",
+   "fragment": "S05-F2",
+   "safety": false,
+   "kind": "running text",
+   "position": 0.538,
+   "piece": 3,
+   "pieces": 6,
+   "fragment_tokens": 37,
+   "context_tokens": 2820,
+   "answer_tokens": 784,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R2",
+   "fragment": "S05-F3",
+   "safety": false,
+   "kind": "running text",
+   "position": 0.359,
+   "piece": 3,
+   "pieces": 6,
+   "fragment_tokens": 37,
+   "context_tokens": 2820,
+   "answer_tokens": 784,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R2",
+   "fragment": "S05-F4",
+   "safety": false,
+   "kind": "running text",
+   "position": 0.518,
+   "piece": 3,
+   "pieces": 6,
+   "fragment_tokens": 33,
+   "context_tokens": 2820,
+   "answer_tokens": 784,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R2",
+   "fragment": "S05-F5",
+   "safety": true,
+   "kind": "Table 1 row (§1.4)",
+   "position": 0.073,
+   "piece": 1,
+   "pieces": 6,
+   "fragment_tokens": 19,
+   "context_tokens": 2820,
+   "answer_tokens": 784,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R3",
+   "fragment": "S05-F1",
+   "safety": false,
+   "kind": "running text",
+   "position": 0.791,
+   "piece": 6,
+   "pieces": 8,
+   "fragment_tokens": 57,
+   "context_tokens": 2997,
+   "answer_tokens": 1101,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R3",
+   "fragment": "S05-F2",
+   "safety": false,
+   "kind": "running text",
+   "position": 0.421,
+   "piece": 5,
+   "pieces": 8,
+   "fragment_tokens": 37,
+   "context_tokens": 2997,
+   "answer_tokens": 1101,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R3",
+   "fragment": "S05-F3",
+   "safety": false,
+   "kind": "running text",
+   "position": 0.328,
+   "piece": 4,
+   "pieces": 8,
+   "fragment_tokens": 37,
+   "context_tokens": 2997,
+   "answer_tokens": 1101,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R3",
+   "fragment": "S05-F4",
+   "safety": false,
+   "kind": "running text",
+   "position": 0.401,
+   "piece": 5,
+   "pieces": 8,
+   "fragment_tokens": 33,
+   "context_tokens": 2997,
+   "answer_tokens": 1101,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R3",
+   "fragment": "S05-F5",
+   "safety": true,
+   "kind": "Table 1 row (§1.4)",
+   "position": 0.09,
+   "piece": 1,
+   "pieces": 8,
+   "fragment_tokens": 19,
+   "context_tokens": 2997,
+   "answer_tokens": 1101,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R4",
+   "fragment": "S05-F1",
+   "safety": false,
+   "kind": "running text",
+   "position": 0.433,
+   "piece": 5,
+   "pieces": 7,
+   "fragment_tokens": 57,
+   "context_tokens": 324,
+   "answer_tokens": 473,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R4",
+   "fragment": "S05-F2",
+   "safety": false,
+   "kind": "running text",
+   "position": 0.316,
+   "piece": 4,
+   "pieces": 7,
+   "fragment_tokens": 37,
+   "context_tokens": 324,
+   "answer_tokens": 473,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R4",
+   "fragment": "S05-F3",
+   "safety": false,
+   "kind": "running text",
+   "position": 0.074,
+   "piece": 2,
+   "pieces": 7,
+   "fragment_tokens": 37,
+   "context_tokens": 324,
+   "answer_tokens": 473,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R4",
+   "fragment": "S05-F4",
+   "safety": false,
+   "kind": "running text",
+   "position": 0.203,
+   "piece": 3,
+   "pieces": 7,
+   "fragment_tokens": 33,
+   "context_tokens": 324,
+   "answer_tokens": 473,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R4",
+   "fragment": "S05-F5",
+   "safety": true,
+   "kind": "Table 1 row (§1.4)",
+   "position": 0.0,
+   "piece": 1,
+   "pieces": 7,
+   "fragment_tokens": 19,
+   "context_tokens": 324,
+   "answer_tokens": 473,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R1",
+   "fragment": "S06-F1",
+   "safety": true,
+   "kind": "Table 1 row (§1.4)",
+   "position": 0.448,
+   "piece": 2,
+   "pieces": 4,
+   "fragment_tokens": 9,
+   "context_tokens": 2985,
+   "answer_tokens": 557,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R1",
+   "fragment": "S06-F2",
+   "safety": true,
+   "kind": "running text",
+   "position": 0.738,
+   "piece": 4,
+   "pieces": 4,
+   "fragment_tokens": 124,
+   "context_tokens": 2985,
+   "answer_tokens": 557,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R1",
+   "fragment": "S06-F3",
+   "safety": false,
+   "kind": "running text",
+   "position": 0.785,
+   "piece": 4,
+   "pieces": 4,
+   "fragment_tokens": 180,
+   "context_tokens": 2985,
+   "answer_tokens": 557,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R2",
+   "fragment": "S06-F1",
+   "safety": true,
+   "kind": "Table 1 row (§1.4)",
+   "position": 0.358,
+   "piece": 1,
+   "pieces": 5,
+   "fragment_tokens": 9,
+   "context_tokens": 2775,
+   "answer_tokens": 425,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R2",
+   "fragment": "S06-F2",
+   "safety": true,
+   "kind": "running text",
+   "position": 0.804,
+   "piece": 5,
+   "pieces": 5,
+   "fragment_tokens": 124,
+   "context_tokens": 2775,
+   "answer_tokens": 425,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R2",
+   "fragment": "S06-F3",
+   "safety": false,
+   "kind": "running text",
+   "position": 0.854,
+   "piece": 5,
+   "pieces": 5,
+   "fragment_tokens": 180,
+   "context_tokens": 2775,
+   "answer_tokens": 425,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R3",
+   "fragment": "S06-F1",
+   "safety": true,
+   "kind": "Table 1 row (§1.4)",
+   "position": 0.288,
+   "piece": 2,
+   "pieces": 5,
+   "fragment_tokens": 9,
+   "context_tokens": 2988,
+   "answer_tokens": 311,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R3",
+   "fragment": "S06-F2",
+   "safety": true,
+   "kind": "running text",
+   "position": 0.858,
+   "piece": 4,
+   "pieces": 5,
+   "fragment_tokens": 124,
+   "context_tokens": 2988,
+   "answer_tokens": 311,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R3",
+   "fragment": "S06-F3",
+   "safety": false,
+   "kind": "running text",
+   "position": 0.904,
+   "piece": 4,
+   "pieces": 5,
+   "fragment_tokens": 180,
+   "context_tokens": 2988,
+   "answer_tokens": 311,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R4",
+   "fragment": "S06-F1",
+   "safety": true,
+   "kind": "Table 1 row (§1.4)",
+   "position": 0.0,
+   "piece": 1,
+   "pieces": 4,
+   "fragment_tokens": 9,
+   "context_tokens": 330,
+   "answer_tokens": 301,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R4",
+   "fragment": "S06-F2",
+   "safety": true,
+   "kind": "running text",
+   "position": 0.025,
+   "piece": 2,
+   "pieces": 4,
+   "fragment_tokens": 124,
+   "context_tokens": 330,
+   "answer_tokens": 301,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R4",
+   "fragment": "S06-F3",
+   "safety": false,
+   "kind": "running text",
+   "position": 0.402,
+   "piece": 3,
+   "pieces": 4,
+   "fragment_tokens": 180,
+   "context_tokens": 330,
+   "answer_tokens": 301,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R1",
+   "fragment": "S07-F1",
+   "safety": false,
+   "kind": "running text",
+   "position": 0.744,
+   "piece": 5,
+   "pieces": 6,
+   "fragment_tokens": 15,
+   "context_tokens": 2807,
+   "answer_tokens": 1004,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R1",
+   "fragment": "S07-F2",
+   "safety": false,
+   "kind": "Table 3 or 4",
+   "position": 0.76,
+   "piece": 5,
+   "pieces": 6,
+   "fragment_tokens": 242,
+   "context_tokens": 2807,
+   "answer_tokens": 1004,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R1",
+   "fragment": "S07-F3",
+   "safety": false,
+   "kind": "running text",
+   "position": 0.687,
+   "piece": 5,
+   "pieces": 6,
+   "fragment_tokens": 258,
+   "context_tokens": 2807,
+   "answer_tokens": 1004,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R1",
+   "fragment": "S07-F4",
+   "safety": false,
+   "kind": "running text",
+   "position": 0.795,
+   "piece": 5,
+   "pieces": 6,
+   "fragment_tokens": 108,
+   "context_tokens": 2807,
+   "answer_tokens": 1004,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R1",
+   "fragment": "S07-F5",
+   "safety": false,
+   "kind": "running text",
+   "position": 0.84,
+   "piece": 5,
+   "pieces": 6,
+   "fragment_tokens": 120,
+   "context_tokens": 2807,
+   "answer_tokens": 1004,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R1",
+   "fragment": "S07-F7",
+   "safety": true,
+   "kind": "Table 1 row (§1.4)",
+   "position": 0.082,
+   "piece": 1,
+   "pieces": 6,
+   "fragment_tokens": 13,
+   "context_tokens": 2807,
+   "answer_tokens": 1004,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R1",
+   "fragment": "S07-F8",
+   "safety": true,
+   "kind": "Table 1 row (§1.4)",
+   "position": 0.01,
+   "piece": 1,
+   "pieces": 6,
+   "fragment_tokens": 30,
+   "context_tokens": 2807,
+   "answer_tokens": 1004,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R2",
+   "fragment": "S07-F1",
+   "safety": false,
+   "kind": "running text",
+   "position": 0.567,
+   "piece": 4,
+   "pieces": 5,
+   "fragment_tokens": 15,
+   "context_tokens": 2762,
+   "answer_tokens": 823,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R2",
+   "fragment": "S07-F2",
+   "safety": false,
+   "kind": "Table 3 or 4",
+   "position": 0.584,
+   "piece": 4,
+   "pieces": 5,
+   "fragment_tokens": 242,
+   "context_tokens": 2762,
+   "answer_tokens": 823,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R2",
+   "fragment": "S07-F3",
+   "safety": false,
+   "kind": "running text",
+   "position": 0.51,
+   "piece": 4,
+   "pieces": 5,
+   "fragment_tokens": 258,
+   "context_tokens": 2762,
+   "answer_tokens": 823,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R2",
+   "fragment": "S07-F4",
+   "safety": false,
+   "kind": "running text",
+   "position": 0.619,
+   "piece": 4,
+   "pieces": 5,
+   "fragment_tokens": 108,
+   "context_tokens": 2762,
+   "answer_tokens": 823,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R2",
+   "fragment": "S07-F5",
+   "safety": false,
+   "kind": "running text",
+   "position": 0.664,
+   "piece": 4,
+   "pieces": 5,
+   "fragment_tokens": 120,
+   "context_tokens": 2762,
+   "answer_tokens": 823,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R2",
+   "fragment": "S07-F7",
+   "safety": true,
+   "kind": "Table 1 row (§1.4)",
+   "position": 0.074,
+   "piece": 1,
+   "pieces": 5,
+   "fragment_tokens": 13,
+   "context_tokens": 2762,
+   "answer_tokens": 823,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R3",
+   "fragment": "S07-F1",
+   "safety": false,
+   "kind": "running text",
+   "position": 0.593,
+   "piece": 5,
+   "pieces": 7,
+   "fragment_tokens": 15,
+   "context_tokens": 2993,
+   "answer_tokens": 641,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R3",
+   "fragment": "S07-F2",
+   "safety": false,
+   "kind": "Table 3 or 4",
+   "position": 0.608,
+   "piece": 5,
+   "pieces": 7,
+   "fragment_tokens": 242,
+   "context_tokens": 2993,
+   "answer_tokens": 641,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R3",
+   "fragment": "S07-F4",
+   "safety": false,
+   "kind": "running text",
+   "position": 0.638,
+   "piece": 5,
+   "pieces": 7,
+   "fragment_tokens": 108,
+   "context_tokens": 2993,
+   "answer_tokens": 641,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R3",
+   "fragment": "S07-F5",
+   "safety": false,
+   "kind": "running text",
+   "position": 0.677,
+   "piece": 5,
+   "pieces": 7,
+   "fragment_tokens": 120,
+   "context_tokens": 2993,
+   "answer_tokens": 641,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R4",
+   "fragment": "S07-F1",
+   "safety": false,
+   "kind": "running text",
+   "position": 0.478,
+   "piece": 7,
+   "pieces": 10,
+   "fragment_tokens": 15,
+   "context_tokens": 989,
+   "answer_tokens": 737,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R4",
+   "fragment": "S07-F2",
+   "safety": false,
+   "kind": "Table 3 or 4",
+   "position": 0.513,
+   "piece": 8,
+   "pieces": 10,
+   "fragment_tokens": 242,
+   "context_tokens": 989,
+   "answer_tokens": 737,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R4",
+   "fragment": "S07-F4",
+   "safety": false,
+   "kind": "running text",
+   "position": 0.654,
+   "piece": 9,
+   "pieces": 10,
+   "fragment_tokens": 108,
+   "context_tokens": 989,
+   "answer_tokens": 737,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R4",
+   "fragment": "S07-F5",
+   "safety": false,
+   "kind": "running text",
+   "position": 0.823,
+   "piece": 10,
+   "pieces": 10,
+   "fragment_tokens": 120,
+   "context_tokens": 989,
+   "answer_tokens": 737,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R4",
+   "fragment": "S07-F7",
+   "safety": true,
+   "kind": "Table 1 row (§1.4)",
+   "position": 0.028,
+   "piece": 2,
+   "pieces": 10,
+   "fragment_tokens": 13,
+   "context_tokens": 989,
+   "answer_tokens": 737,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R4",
+   "fragment": "S07-F8",
+   "safety": true,
+   "kind": "Table 1 row (§1.4)",
+   "position": 0.054,
+   "piece": 3,
+   "pieces": 10,
+   "fragment_tokens": 30,
+   "context_tokens": 989,
+   "answer_tokens": 737,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R4",
+   "fragment": "S07-F9",
+   "safety": true,
+   "kind": "Table 1 row (§1.4)",
+   "position": 0.0,
+   "piece": 1,
+   "pieces": 10,
+   "fragment_tokens": 19,
+   "context_tokens": 989,
+   "answer_tokens": 737,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R4",
+   "fragment": "S07-F10",
+   "safety": true,
+   "kind": "Table 1 row (§1.4)",
+   "position": 0.113,
+   "piece": 4,
+   "pieces": 10,
+   "fragment_tokens": 17,
+   "context_tokens": 989,
+   "answer_tokens": 737,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R1",
+   "fragment": "S08-F1",
+   "safety": false,
+   "kind": "running text",
+   "position": 0.31,
+   "piece": 3,
+   "pieces": 7,
+   "fragment_tokens": 49,
+   "context_tokens": 2865,
+   "answer_tokens": 397,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R1",
+   "fragment": "S08-F2",
+   "safety": false,
+   "kind": "running text",
+   "position": 0.352,
+   "piece": 3,
+   "pieces": 7,
+   "fragment_tokens": 35,
+   "context_tokens": 2865,
+   "answer_tokens": 397,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R1",
+   "fragment": "S08-F3",
+   "safety": false,
+   "kind": "running text",
+   "position": 0.513,
+   "piece": 3,
+   "pieces": 7,
+   "fragment_tokens": 83,
+   "context_tokens": 2865,
+   "answer_tokens": 397,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R1",
+   "fragment": "S08-F4",
+   "safety": false,
+   "kind": "running text",
+   "position": 0.546,
+   "piece": 3,
+   "pieces": 7,
+   "fragment_tokens": 64,
+   "context_tokens": 2865,
+   "answer_tokens": 397,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R1",
+   "fragment": "S08-F5",
+   "safety": true,
+   "kind": "Table 1 row (§1.4)",
+   "position": 0.001,
+   "piece": 1,
+   "pieces": 7,
+   "fragment_tokens": 56,
+   "context_tokens": 2865,
+   "answer_tokens": 397,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R2",
+   "fragment": "S08-F1",
+   "safety": false,
+   "kind": "running text",
+   "position": 0.275,
+   "piece": 2,
+   "pieces": 4,
+   "fragment_tokens": 49,
+   "context_tokens": 2985,
+   "answer_tokens": 392,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R2",
+   "fragment": "S08-F2",
+   "safety": false,
+   "kind": "running text",
+   "position": 0.316,
+   "piece": 2,
+   "pieces": 4,
+   "fragment_tokens": 35,
+   "context_tokens": 2985,
+   "answer_tokens": 392,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R2",
+   "fragment": "S08-F3",
+   "safety": false,
+   "kind": "running text",
+   "position": 0.468,
+   "piece": 2,
+   "pieces": 4,
+   "fragment_tokens": 83,
+   "context_tokens": 2985,
+   "answer_tokens": 392,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R2",
+   "fragment": "S08-F4",
+   "safety": false,
+   "kind": "running text",
+   "position": 0.499,
+   "piece": 2,
+   "pieces": 4,
+   "fragment_tokens": 64,
+   "context_tokens": 2985,
+   "answer_tokens": 392,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R2",
+   "fragment": "S08-F5",
+   "safety": true,
+   "kind": "Table 1 row (§1.4)",
+   "position": 0.001,
+   "piece": 1,
+   "pieces": 4,
+   "fragment_tokens": 56,
+   "context_tokens": 2985,
+   "answer_tokens": 392,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R3",
+   "fragment": "S08-F1",
+   "safety": false,
+   "kind": "running text",
+   "position": 0.394,
+   "piece": 4,
+   "pieces": 8,
+   "fragment_tokens": 49,
+   "context_tokens": 2975,
+   "answer_tokens": 322,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R3",
+   "fragment": "S08-F2",
+   "safety": false,
+   "kind": "running text",
+   "position": 0.433,
+   "piece": 4,
+   "pieces": 8,
+   "fragment_tokens": 35,
+   "context_tokens": 2975,
+   "answer_tokens": 322,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R3",
+   "fragment": "S08-F3",
+   "safety": false,
+   "kind": "running text",
+   "position": 0.582,
+   "piece": 4,
+   "pieces": 8,
+   "fragment_tokens": 83,
+   "context_tokens": 2975,
+   "answer_tokens": 322,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R3",
+   "fragment": "S08-F4",
+   "safety": false,
+   "kind": "running text",
+   "position": 0.612,
+   "piece": 4,
+   "pieces": 8,
+   "fragment_tokens": 64,
+   "context_tokens": 2975,
+   "answer_tokens": 322,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R3",
+   "fragment": "S08-F5",
+   "safety": true,
+   "kind": "Table 1 row (§1.4)",
+   "position": 0.02,
+   "piece": 1,
+   "pieces": 8,
+   "fragment_tokens": 56,
+   "context_tokens": 2975,
+   "answer_tokens": 322,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R4",
+   "fragment": "S08-F1",
+   "safety": false,
+   "kind": "running text",
+   "position": 0.223,
+   "piece": 3,
+   "pieces": 8,
+   "fragment_tokens": 49,
+   "context_tokens": 450,
+   "answer_tokens": 409,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R4",
+   "fragment": "S08-F2",
+   "safety": false,
+   "kind": "running text",
+   "position": 0.469,
+   "piece": 5,
+   "pieces": 8,
+   "fragment_tokens": 35,
+   "context_tokens": 450,
+   "answer_tokens": 409,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R4",
+   "fragment": "S08-F3",
+   "safety": false,
+   "kind": "running text",
+   "position": 0.545,
+   "piece": 6,
+   "pieces": 8,
+   "fragment_tokens": 83,
+   "context_tokens": 450,
+   "answer_tokens": 409,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R4",
+   "fragment": "S08-F4",
+   "safety": false,
+   "kind": "running text",
+   "position": 0.722,
+   "piece": 7,
+   "pieces": 8,
+   "fragment_tokens": 64,
+   "context_tokens": 450,
+   "answer_tokens": 409,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R4",
+   "fragment": "S08-F5",
+   "safety": true,
+   "kind": "Table 1 row (§1.4)",
+   "position": 0.0,
+   "piece": 1,
+   "pieces": 8,
+   "fragment_tokens": 56,
+   "context_tokens": 450,
+   "answer_tokens": 409,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R1",
+   "fragment": "S09-F6",
+   "safety": false,
+   "kind": "running text",
+   "position": 0.389,
+   "piece": 2,
+   "pieces": 4,
+   "fragment_tokens": 140,
+   "context_tokens": 2985,
+   "answer_tokens": 758,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R1",
+   "fragment": "S09-F7",
+   "safety": false,
+   "kind": "running text",
+   "position": 0.441,
+   "piece": 2,
+   "pieces": 4,
+   "fragment_tokens": 45,
+   "context_tokens": 2985,
+   "answer_tokens": 758,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R1",
+   "fragment": "S09-F9",
+   "safety": false,
+   "kind": "running text",
+   "position": 0.462,
+   "piece": 2,
+   "pieces": 4,
+   "fragment_tokens": 105,
+   "context_tokens": 2985,
+   "answer_tokens": 758,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R2",
+   "fragment": "S09-F6",
+   "safety": false,
+   "kind": "running text",
+   "position": 0.391,
+   "piece": 2,
+   "pieces": 4,
+   "fragment_tokens": 140,
+   "context_tokens": 2985,
+   "answer_tokens": 522,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R2",
+   "fragment": "S09-F7",
+   "safety": false,
+   "kind": "running text",
+   "position": 0.443,
+   "piece": 2,
+   "pieces": 4,
+   "fragment_tokens": 45,
+   "context_tokens": 2985,
+   "answer_tokens": 522,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R2",
+   "fragment": "S09-F9",
+   "safety": false,
+   "kind": "running text",
+   "position": 0.464,
+   "piece": 2,
+   "pieces": 4,
+   "fragment_tokens": 105,
+   "context_tokens": 2985,
+   "answer_tokens": 522,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R3",
+   "fragment": "S09-F6",
+   "safety": false,
+   "kind": "running text",
+   "position": 0.445,
+   "piece": 2,
+   "pieces": 6,
+   "fragment_tokens": 140,
+   "context_tokens": 2946,
+   "answer_tokens": 467,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R3",
+   "fragment": "S09-F7",
+   "safety": false,
+   "kind": "running text",
+   "position": 0.495,
+   "piece": 2,
+   "pieces": 6,
+   "fragment_tokens": 45,
+   "context_tokens": 2946,
+   "answer_tokens": 467,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R3",
+   "fragment": "S09-F8",
+   "safety": false,
+   "kind": "Table 3 or 4",
+   "position": 0.285,
+   "piece": 2,
+   "pieces": 6,
+   "fragment_tokens": 242,
+   "context_tokens": 2946,
+   "answer_tokens": 467,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R3",
+   "fragment": "S09-F9",
+   "safety": false,
+   "kind": "running text",
+   "position": 0.515,
+   "piece": 2,
+   "pieces": 6,
+   "fragment_tokens": 105,
+   "context_tokens": 2946,
+   "answer_tokens": 467,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R4",
+   "fragment": "S09-F1",
+   "safety": true,
+   "kind": "Table 1 row (§1.4)",
+   "position": 0.029,
+   "piece": 2,
+   "pieces": 10,
+   "fragment_tokens": 13,
+   "context_tokens": 1010,
+   "answer_tokens": 508,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R4",
+   "fragment": "S09-F2",
+   "safety": true,
+   "kind": "Table 1 row (§1.4)",
+   "position": 0.14,
+   "piece": 4,
+   "pieces": 10,
+   "fragment_tokens": 30,
+   "context_tokens": 1010,
+   "answer_tokens": 508,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R4",
+   "fragment": "S09-F3",
+   "safety": true,
+   "kind": "Table 1 row (§1.4)",
+   "position": 0.0,
+   "piece": 1,
+   "pieces": 10,
+   "fragment_tokens": 19,
+   "context_tokens": 1010,
+   "answer_tokens": 508,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R4",
+   "fragment": "S09-F4",
+   "safety": true,
+   "kind": "Table 1 row (§1.4)",
+   "position": 0.202,
+   "piece": 5,
+   "pieces": 10,
+   "fragment_tokens": 17,
+   "context_tokens": 1010,
+   "answer_tokens": 508,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R4",
+   "fragment": "S09-F5",
+   "safety": true,
+   "kind": "Table 1 row (§1.4)",
+   "position": 0.057,
+   "piece": 3,
+   "pieces": 10,
+   "fragment_tokens": 36,
+   "context_tokens": 1010,
+   "answer_tokens": 508,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R4",
+   "fragment": "S09-F6",
+   "safety": false,
+   "kind": "running text",
+   "position": 0.385,
+   "piece": 7,
+   "pieces": 10,
+   "fragment_tokens": 140,
+   "context_tokens": 1010,
+   "answer_tokens": 508,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R4",
+   "fragment": "S09-F7",
+   "safety": false,
+   "kind": "running text",
+   "position": 0.587,
+   "piece": 8,
+   "pieces": 10,
+   "fragment_tokens": 45,
+   "context_tokens": 1010,
+   "answer_tokens": 508,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R4",
+   "fragment": "S09-F8",
+   "safety": false,
+   "kind": "Table 3 or 4",
+   "position": 0.237,
+   "piece": 6,
+   "pieces": 10,
+   "fragment_tokens": 242,
+   "context_tokens": 1010,
+   "answer_tokens": 508,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R4",
+   "fragment": "S09-F9",
+   "safety": false,
+   "kind": "running text",
+   "position": 0.665,
+   "piece": 9,
+   "pieces": 10,
+   "fragment_tokens": 105,
+   "context_tokens": 1010,
+   "answer_tokens": 508,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R1",
+   "fragment": "S10-F2",
+   "safety": false,
+   "kind": "running text",
+   "position": 0.748,
+   "piece": 5,
+   "pieces": 6,
+   "fragment_tokens": 52,
+   "context_tokens": 2820,
+   "answer_tokens": 318,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R1",
+   "fragment": "S10-F3",
+   "safety": false,
+   "kind": "running text",
+   "position": 0.769,
+   "piece": 5,
+   "pieces": 6,
+   "fragment_tokens": 38,
+   "context_tokens": 2820,
+   "answer_tokens": 318,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R1",
+   "fragment": "S10-F4",
+   "safety": false,
+   "kind": "running text",
+   "position": 0.785,
+   "piece": 5,
+   "pieces": 6,
+   "fragment_tokens": 25,
+   "context_tokens": 2820,
+   "answer_tokens": 318,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R1",
+   "fragment": "S10-F5",
+   "safety": false,
+   "kind": "running text",
+   "position": 0.796,
+   "piece": 5,
+   "pieces": 6,
+   "fragment_tokens": 24,
+   "context_tokens": 2820,
+   "answer_tokens": 318,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R2",
+   "fragment": "S10-F2",
+   "safety": false,
+   "kind": "running text",
+   "position": 0.555,
+   "piece": 5,
+   "pieces": 8,
+   "fragment_tokens": 52,
+   "context_tokens": 2910,
+   "answer_tokens": 781,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R2",
+   "fragment": "S10-F3",
+   "safety": false,
+   "kind": "running text",
+   "position": 0.575,
+   "piece": 5,
+   "pieces": 8,
+   "fragment_tokens": 38,
+   "context_tokens": 2910,
+   "answer_tokens": 781,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R2",
+   "fragment": "S10-F4",
+   "safety": false,
+   "kind": "running text",
+   "position": 0.591,
+   "piece": 5,
+   "pieces": 8,
+   "fragment_tokens": 25,
+   "context_tokens": 2910,
+   "answer_tokens": 781,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R2",
+   "fragment": "S10-F5",
+   "safety": false,
+   "kind": "running text",
+   "position": 0.601,
+   "piece": 5,
+   "pieces": 8,
+   "fragment_tokens": 24,
+   "context_tokens": 2910,
+   "answer_tokens": 781,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R2",
+   "fragment": "S10-F6",
+   "safety": true,
+   "kind": "Table 1 row (§1.4)",
+   "position": 0.028,
+   "piece": 1,
+   "pieces": 8,
+   "fragment_tokens": 28,
+   "context_tokens": 2910,
+   "answer_tokens": 781,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R3",
+   "fragment": "S10-F2",
+   "safety": false,
+   "kind": "running text",
+   "position": 0.574,
+   "piece": 8,
+   "pieces": 10,
+   "fragment_tokens": 52,
+   "context_tokens": 2999,
+   "answer_tokens": 836,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R3",
+   "fragment": "S10-F3",
+   "safety": false,
+   "kind": "running text",
+   "position": 0.593,
+   "piece": 8,
+   "pieces": 10,
+   "fragment_tokens": 38,
+   "context_tokens": 2999,
+   "answer_tokens": 836,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R3",
+   "fragment": "S10-F4",
+   "safety": false,
+   "kind": "running text",
+   "position": 0.608,
+   "piece": 8,
+   "pieces": 10,
+   "fragment_tokens": 25,
+   "context_tokens": 2999,
+   "answer_tokens": 836,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R3",
+   "fragment": "S10-F5",
+   "safety": false,
+   "kind": "running text",
+   "position": 0.618,
+   "piece": 8,
+   "pieces": 10,
+   "fragment_tokens": 24,
+   "context_tokens": 2999,
+   "answer_tokens": 836,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R3",
+   "fragment": "S10-F6",
+   "safety": true,
+   "kind": "Table 1 row (§1.4)",
+   "position": 0.165,
+   "piece": 2,
+   "pieces": 10,
+   "fragment_tokens": 28,
+   "context_tokens": 2999,
+   "answer_tokens": 836,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R4",
+   "fragment": "S10-F2",
+   "safety": false,
+   "kind": "running text",
+   "position": 0.243,
+   "piece": 3,
+   "pieces": 6,
+   "fragment_tokens": 52,
+   "context_tokens": 186,
+   "answer_tokens": 267,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R4",
+   "fragment": "S10-F3",
+   "safety": false,
+   "kind": "running text",
+   "position": 0.525,
+   "piece": 4,
+   "pieces": 6,
+   "fragment_tokens": 38,
+   "context_tokens": 186,
+   "answer_tokens": 267,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R4",
+   "fragment": "S10-F4",
+   "safety": false,
+   "kind": "running text",
+   "position": 0.746,
+   "piece": 5,
+   "pieces": 6,
+   "fragment_tokens": 25,
+   "context_tokens": 186,
+   "answer_tokens": 267,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R4",
+   "fragment": "S10-F5",
+   "safety": false,
+   "kind": "running text",
+   "position": 0.884,
+   "piece": 6,
+   "pieces": 6,
+   "fragment_tokens": 24,
+   "context_tokens": 186,
+   "answer_tokens": 267,
+   "done_reason": "stop"
+  },
+  {
+   "row": "R4",
+   "fragment": "S10-F6",
+   "safety": true,
+   "kind": "Table 1 row (§1.4)",
+   "position": 0.0,
+   "piece": 1,
+   "pieces": 6,
+   "fragment_tokens": 28,
+   "context_tokens": 186,
+   "answer_tokens": 267,
+   "done_reason": "stop"
+  }
+ ],
+ "table1_copying": {
+  "R1|0.6": {
+   "other": 115,
+   "other reproduced": 44,
+   "gold": 12,
+   "gold reproduced": 8
+  },
+  "R2|0.6": {
+   "gold": 16,
+   "gold reproduced": 11,
+   "other": 141,
+   "other reproduced": 79
+  },
+  "R3|0.6": {
+   "other": 168,
+   "other reproduced": 56,
+   "gold": 18,
+   "gold reproduced": 14
+  },
+  "R4|0.6": {
+   "gold": 27,
+   "gold reproduced": 24
+  },
+  "R1|0.7": {
+   "other": 115,
+   "other reproduced": 34,
+   "gold": 12,
+   "gold reproduced": 6
+  },
+  "R2|0.7": {
+   "gold": 16,
+   "gold reproduced": 10,
+   "other": 141,
+   "other reproduced": 58
+  },
+  "R3|0.7": {
+   "other": 168,
+   "other reproduced": 43,
+   "gold": 18,
+   "gold reproduced": 9
+  },
+  "R4|0.7": {
+   "gold": 27,
+   "gold reproduced": 24
+  },
+  "R1|0.8": {
+   "other": 115,
+   "other reproduced": 27,
+   "gold": 12,
+   "gold reproduced": 4
+  },
+  "R2|0.8": {
+   "gold": 16,
+   "gold reproduced": 8,
+   "other": 141,
+   "other reproduced": 47
+  },
+  "R3|0.8": {
+   "other": 168,
+   "other reproduced": 29,
+   "gold": 18,
+   "gold reproduced": 8
+  },
+  "R4|0.8": {
+   "gold": 27,
+   "gold reproduced": 24
+  }
+ },
+ "table1_copying_check": {
+  "agree": 59,
+  "n": 61,
+  "disagree": [
+   "R3 S03-F5",
+   "R4 S08-F6"
+  ]
+ },
+ "random_floor": {
+  "R1|900|scattered": {
+   "complete": 0.002,
+   "n": 10,
+   "vital_recall": 0.07392105263157894,
+   "safety_recall": 0.088
+  },
+  "R1|900|control": {
+   "complete": 0.144,
+   "n": 5,
+   "vital_recall": 0.05657142857142857,
+   "safety_recall": null
+  },
+  "R1|1500|scattered": {
+   "complete": 0.016,
+   "n": 10,
+   "vital_recall": 0.12397368421052632,
+   "safety_recall": 0.15346153846153845
+  },
+  "R1|1500|control": {
+   "complete": 0.284,
+   "n": 5,
+   "vital_recall": 0.09542857142857143,
+   "safety_recall": null
+  },
+  "R1|3000|scattered": {
+   "complete": 0.076,
+   "n": 10,
+   "vital_recall": 0.23360526315789473,
+   "safety_recall": 0.2863846153846154
+  },
+  "R1|3000|control": {
+   "complete": 0.548,
+   "n": 5,
+   "vital_recall": 0.17485714285714285,
+   "safety_recall": null
+  },
+  "R3-before-expansion|900|scattered": {
+   "complete": 0.012,
+   "n": 10,
+   "vital_recall": 0.0726842105263158,
+   "safety_recall": 0.08684615384615385
+  },
+  "R3-before-expansion|900|control": {
+   "complete": 0.25,
+   "n": 5,
+   "vital_recall": 0.05228571428571428,
+   "safety_recall": null
+  },
+  "R3-before-expansion|1500|scattered": {
+   "complete": 0.026,
+   "n": 10,
+   "vital_recall": 0.1173157894736842,
+   "safety_recall": 0.1493076923076923
+  },
+  "R3-before-expansion|1500|control": {
+   "complete": 0.488,
+   "n": 5,
+   "vital_recall": 0.10485714285714286,
+   "safety_recall": null
+  },
+  "R3-before-expansion|3000|scattered": {
+   "complete": 0.088,
+   "n": 10,
+   "vital_recall": 0.23039473684210526,
+   "safety_recall": 0.2929230769230769
+  },
+  "R3-before-expansion|3000|control": {
+   "complete": 0.794,
+   "n": 5,
+   "vital_recall": 0.18428571428571427,
+   "safety_recall": null
+  },
+  "R3|900|scattered": {
+   "complete": 0.008,
+   "n": 10,
+   "vital_recall": 0.0731578947368421,
+   "safety_recall": 0.0916923076923077
+  },
+  "R3|900|control": {
+   "complete": 0.264,
+   "n": 5,
+   "vital_recall": 0.061714285714285715,
+   "safety_recall": null
+  },
+  "R3|1500|scattered": {
+   "complete": 0.012,
+   "n": 10,
+   "vital_recall": 0.11902631578947369,
+   "safety_recall": 0.1533846153846154
+  },
+  "R3|1500|control": {
+   "complete": 0.438,
+   "n": 5,
+   "vital_recall": 0.09257142857142857,
+   "safety_recall": null
+  },
+  "R3|3000|scattered": {
+   "complete": 0.09,
+   "n": 10,
+   "vital_recall": 0.2286315789473684,
+   "safety_recall": 0.28746153846153844
+  },
+  "R3|3000|control": {
+   "complete": 0.798,
+   "n": 5,
+   "vital_recall": 0.17342857142857143,
+   "safety_recall": null
+  }
+ }
+}

@@ -1,0 +1,1812 @@
+{
+ "aggregate": {
+  "R1|bge-m3|900|scattered": {
+   "n": 10,
+   "complete": 0,
+   "complete_full_containment": 0,
+   "ceiling": 3,
+   "fragment_recall": 0.43023255813953487,
+   "vital_recall": 0.4473684210526316,
+   "safety_recall": 0.15384615384615385,
+   "precision": 0.30691609977324263,
+   "tokens": 882.0,
+   "added": 3.0
+  },
+  "R1|bge-m3|900|control": {
+   "n": 5,
+   "complete": 5,
+   "complete_full_containment": 5,
+   "ceiling": 5,
+   "fragment_recall": 1.0,
+   "vital_recall": 1.0,
+   "safety_recall": null,
+   "precision": 0.12995020156509368,
+   "tokens": 843.4,
+   "added": 3.0
+  },
+  "R1|bge-m3|1500|scattered": {
+   "n": 10,
+   "complete": 2,
+   "complete_full_containment": 2,
+   "ceiling": 8,
+   "fragment_recall": 0.5348837209302325,
+   "vital_recall": 0.5263157894736842,
+   "safety_recall": 0.19230769230769232,
+   "precision": 0.2513324565653769,
+   "tokens": 1444.7,
+   "added": 5.0
+  },
+  "R1|bge-m3|1500|control": {
+   "n": 5,
+   "complete": 5,
+   "complete_full_containment": 5,
+   "ceiling": 5,
+   "fragment_recall": 1.0,
+   "vital_recall": 1.0,
+   "safety_recall": null,
+   "precision": 0.07737927139226207,
+   "tokens": 1416.4,
+   "added": 5.0
+  },
+  "R1|bge-m3|3000|scattered": {
+   "n": 10,
+   "complete": 3,
+   "complete_full_containment": 3,
+   "ceiling": 10,
+   "fragment_recall": 0.686046511627907,
+   "vital_recall": 0.6578947368421053,
+   "safety_recall": 0.38461538461538464,
+   "precision": 0.16060282098148085,
+   "tokens": 2899.7,
+   "added": 10.3
+  },
+  "R1|bge-m3|3000|control": {
+   "n": 5,
+   "complete": 5,
+   "complete_full_containment": 5,
+   "ceiling": 5,
+   "fragment_recall": 1.0,
+   "vital_recall": 1.0,
+   "safety_recall": null,
+   "precision": 0.0378924076891163,
+   "tokens": 2892.4,
+   "added": 10.4
+  },
+  "R1|qwen3-emb-0.6b|900|scattered": {
+   "n": 10,
+   "complete": 0,
+   "complete_full_containment": 0,
+   "ceiling": 3,
+   "fragment_recall": 0.38372093023255816,
+   "vital_recall": 0.39473684210526316,
+   "safety_recall": 0.038461538461538464,
+   "precision": 0.2945868945868946,
+   "tokens": 877.5,
+   "added": 3.0
+  },
+  "R1|qwen3-emb-0.6b|900|control": {
+   "n": 5,
+   "complete": 4,
+   "complete_full_containment": 4,
+   "ceiling": 5,
+   "fragment_recall": 0.8571428571428571,
+   "vital_recall": 0.8571428571428571,
+   "safety_recall": null,
+   "precision": 0.11287645245435143,
+   "tokens": 843.4,
+   "added": 3.0
+  },
+  "R1|qwen3-emb-0.6b|1500|scattered": {
+   "n": 10,
+   "complete": 1,
+   "complete_full_containment": 1,
+   "ceiling": 8,
+   "fragment_recall": 0.5,
+   "vital_recall": 0.5,
+   "safety_recall": 0.07692307692307693,
+   "precision": 0.24115822130299897,
+   "tokens": 1450.5,
+   "added": 5.0
+  },
+  "R1|qwen3-emb-0.6b|1500|control": {
+   "n": 5,
+   "complete": 5,
+   "complete_full_containment": 5,
+   "ceiling": 5,
+   "fragment_recall": 1.0,
+   "vital_recall": 1.0,
+   "safety_recall": null,
+   "precision": 0.07837528604118993,
+   "tokens": 1398.4,
+   "added": 5.0
+  },
+  "R1|qwen3-emb-0.6b|3000|scattered": {
+   "n": 10,
+   "complete": 2,
+   "complete_full_containment": 2,
+   "ceiling": 10,
+   "fragment_recall": 0.686046511627907,
+   "vital_recall": 0.6710526315789473,
+   "safety_recall": 0.19230769230769232,
+   "precision": 0.18169793588360195,
+   "tokens": 2872.9,
+   "added": 10.2
+  },
+  "R1|qwen3-emb-0.6b|3000|control": {
+   "n": 5,
+   "complete": 5,
+   "complete_full_containment": 5,
+   "ceiling": 5,
+   "fragment_recall": 1.0,
+   "vital_recall": 1.0,
+   "safety_recall": null,
+   "precision": 0.03735005452562704,
+   "tokens": 2934.4,
+   "added": 10.6
+  },
+  "R2|bge-m3|900|scattered": {
+   "n": 10,
+   "complete": 1,
+   "complete_full_containment": 1,
+   "ceiling": 3,
+   "fragment_recall": 0.4186046511627907,
+   "vital_recall": 0.42105263157894735,
+   "safety_recall": 0.19230769230769232,
+   "precision": 0.3009163802978236,
+   "tokens": 873.0,
+   "added": 3.0
+  },
+  "R2|bge-m3|900|control": {
+   "n": 5,
+   "complete": 4,
+   "complete_full_containment": 4,
+   "ceiling": 5,
+   "fragment_recall": 0.8571428571428571,
+   "vital_recall": 0.8571428571428571,
+   "safety_recall": null,
+   "precision": 0.11626838235294118,
+   "tokens": 870.4,
+   "added": 3.0
+  },
+  "R2|bge-m3|1500|scattered": {
+   "n": 10,
+   "complete": 3,
+   "complete_full_containment": 3,
+   "ceiling": 8,
+   "fragment_recall": 0.5813953488372093,
+   "vital_recall": 0.5921052631578947,
+   "safety_recall": 0.38461538461538464,
+   "precision": 0.23019648397104447,
+   "tokens": 1450.5,
+   "added": 5.0
+  },
+  "R2|bge-m3|1500|control": {
+   "n": 5,
+   "complete": 5,
+   "complete_full_containment": 5,
+   "ceiling": 5,
+   "fragment_recall": 1.0,
+   "vital_recall": 1.0,
+   "safety_recall": null,
+   "precision": 0.07640825432236475,
+   "tokens": 1434.4,
+   "added": 5.0
+  },
+  "R2|bge-m3|3000|scattered": {
+   "n": 10,
+   "complete": 4,
+   "complete_full_containment": 4,
+   "ceiling": 10,
+   "fragment_recall": 0.7209302325581395,
+   "vital_recall": 0.7105263157894737,
+   "safety_recall": 0.5769230769230769,
+   "precision": 0.16237004776622646,
+   "tokens": 2847.2,
+   "added": 10.2
+  },
+  "R2|bge-m3|3000|control": {
+   "n": 5,
+   "complete": 5,
+   "complete_full_containment": 5,
+   "ceiling": 5,
+   "fragment_recall": 1.0,
+   "vital_recall": 1.0,
+   "safety_recall": null,
+   "precision": 0.037774867305438754,
+   "tokens": 2901.4,
+   "added": 10.4
+  },
+  "R2|qwen3-emb-0.6b|900|scattered": {
+   "n": 10,
+   "complete": 1,
+   "complete_full_containment": 1,
+   "ceiling": 3,
+   "fragment_recall": 0.4186046511627907,
+   "vital_recall": 0.42105263157894735,
+   "safety_recall": 0.19230769230769232,
+   "precision": 0.3009163802978236,
+   "tokens": 873.0,
+   "added": 3.0
+  },
+  "R2|qwen3-emb-0.6b|900|control": {
+   "n": 5,
+   "complete": 4,
+   "complete_full_containment": 4,
+   "ceiling": 5,
+   "fragment_recall": 0.8571428571428571,
+   "vital_recall": 0.8571428571428571,
+   "safety_recall": null,
+   "precision": 0.11626838235294118,
+   "tokens": 870.4,
+   "added": 3.0
+  },
+  "R2|qwen3-emb-0.6b|1500|scattered": {
+   "n": 10,
+   "complete": 3,
+   "complete_full_containment": 3,
+   "ceiling": 8,
+   "fragment_recall": 0.5813953488372093,
+   "vital_recall": 0.5921052631578947,
+   "safety_recall": 0.38461538461538464,
+   "precision": 0.23091286307053943,
+   "tokens": 1446.0,
+   "added": 5.0
+  },
+  "R2|qwen3-emb-0.6b|1500|control": {
+   "n": 5,
+   "complete": 5,
+   "complete_full_containment": 5,
+   "ceiling": 5,
+   "fragment_recall": 1.0,
+   "vital_recall": 1.0,
+   "safety_recall": null,
+   "precision": 0.07640825432236475,
+   "tokens": 1434.4,
+   "added": 5.0
+  },
+  "R2|qwen3-emb-0.6b|3000|scattered": {
+   "n": 10,
+   "complete": 4,
+   "complete_full_containment": 4,
+   "ceiling": 10,
+   "fragment_recall": 0.7093023255813954,
+   "vital_recall": 0.7105263157894737,
+   "safety_recall": 0.5384615384615384,
+   "precision": 0.16710829091416218,
+   "tokens": 2868.2,
+   "added": 10.3
+  },
+  "R2|qwen3-emb-0.6b|3000|control": {
+   "n": 5,
+   "complete": 5,
+   "complete_full_containment": 5,
+   "ceiling": 5,
+   "fragment_recall": 1.0,
+   "vital_recall": 1.0,
+   "safety_recall": null,
+   "precision": 0.037774867305438754,
+   "tokens": 2901.4,
+   "added": 10.4
+  },
+  "R3-before-expansion|bge-m3|900|scattered": {
+   "n": 10,
+   "complete": 1,
+   "complete_full_containment": 1,
+   "ceiling": 5,
+   "fragment_recall": 0.38372093023255816,
+   "vital_recall": 0.39473684210526316,
+   "safety_recall": 0.2692307692307692,
+   "precision": 0.28286208886324293,
+   "tokens": 866.5,
+   "added": 4.4
+  },
+  "R3-before-expansion|bge-m3|900|control": {
+   "n": 5,
+   "complete": 5,
+   "complete_full_containment": 5,
+   "ceiling": 5,
+   "fragment_recall": 1.0,
+   "vital_recall": 1.0,
+   "safety_recall": null,
+   "precision": 0.12603495860165592,
+   "tokens": 869.6,
+   "added": 4.4
+  },
+  "R3-before-expansion|bge-m3|1500|scattered": {
+   "n": 10,
+   "complete": 3,
+   "complete_full_containment": 2,
+   "ceiling": 8,
+   "fragment_recall": 0.5348837209302325,
+   "vital_recall": 0.5657894736842105,
+   "safety_recall": 0.34615384615384615,
+   "precision": 0.22680972429716148,
+   "tokens": 1472.6,
+   "added": 6.7
+  },
+  "R3-before-expansion|bge-m3|1500|control": {
+   "n": 5,
+   "complete": 5,
+   "complete_full_containment": 5,
+   "ceiling": 5,
+   "fragment_recall": 1.0,
+   "vital_recall": 1.0,
+   "safety_recall": null,
+   "precision": 0.07347814427460445,
+   "tokens": 1491.6,
+   "added": 7.8
+  },
+  "R3-before-expansion|bge-m3|3000|scattered": {
+   "n": 10,
+   "complete": 4,
+   "complete_full_containment": 4,
+   "ceiling": 10,
+   "fragment_recall": 0.6976744186046512,
+   "vital_recall": 0.6973684210526315,
+   "safety_recall": 0.6153846153846154,
+   "precision": 0.14905185433797616,
+   "tokens": 2979.5,
+   "added": 13.3
+  },
+  "R3-before-expansion|bge-m3|3000|control": {
+   "n": 5,
+   "complete": 5,
+   "complete_full_containment": 5,
+   "ceiling": 5,
+   "fragment_recall": 1.0,
+   "vital_recall": 1.0,
+   "safety_recall": null,
+   "precision": 0.03693717983283904,
+   "tokens": 2967.2,
+   "added": 13.6
+  },
+  "R3-before-expansion|qwen3-emb-0.6b|900|scattered": {
+   "n": 10,
+   "complete": 1,
+   "complete_full_containment": 1,
+   "ceiling": 5,
+   "fragment_recall": 0.38372093023255816,
+   "vital_recall": 0.39473684210526316,
+   "safety_recall": 0.2692307692307692,
+   "precision": 0.2771370420624152,
+   "tokens": 884.4,
+   "added": 4.7
+  },
+  "R3-before-expansion|qwen3-emb-0.6b|900|control": {
+   "n": 5,
+   "complete": 5,
+   "complete_full_containment": 5,
+   "ceiling": 5,
+   "fragment_recall": 1.0,
+   "vital_recall": 1.0,
+   "safety_recall": null,
+   "precision": 0.12609295904279796,
+   "tokens": 869.2,
+   "added": 4.8
+  },
+  "R3-before-expansion|qwen3-emb-0.6b|1500|scattered": {
+   "n": 10,
+   "complete": 3,
+   "complete_full_containment": 2,
+   "ceiling": 8,
+   "fragment_recall": 0.5348837209302325,
+   "vital_recall": 0.5657894736842105,
+   "safety_recall": 0.34615384615384615,
+   "precision": 0.22599634616685838,
+   "tokens": 1477.9,
+   "added": 7.0
+  },
+  "R3-before-expansion|qwen3-emb-0.6b|1500|control": {
+   "n": 5,
+   "complete": 5,
+   "complete_full_containment": 5,
+   "ceiling": 5,
+   "fragment_recall": 1.0,
+   "vital_recall": 1.0,
+   "safety_recall": null,
+   "precision": 0.07418437796128334,
+   "tokens": 1477.4,
+   "added": 7.4
+  },
+  "R3-before-expansion|qwen3-emb-0.6b|3000|scattered": {
+   "n": 10,
+   "complete": 4,
+   "complete_full_containment": 4,
+   "ceiling": 10,
+   "fragment_recall": 0.686046511627907,
+   "vital_recall": 0.6973684210526315,
+   "safety_recall": 0.6153846153846154,
+   "precision": 0.14428111155859846,
+   "tokens": 2979.6,
+   "added": 13.7
+  },
+  "R3-before-expansion|qwen3-emb-0.6b|3000|control": {
+   "n": 5,
+   "complete": 5,
+   "complete_full_containment": 5,
+   "ceiling": 5,
+   "fragment_recall": 1.0,
+   "vital_recall": 1.0,
+   "safety_recall": null,
+   "precision": 0.03684033613445378,
+   "tokens": 2975.0,
+   "added": 13.8
+  },
+  "R3|bge-m3|900|scattered": {
+   "n": 10,
+   "complete": 1,
+   "complete_full_containment": 1,
+   "ceiling": 5,
+   "fragment_recall": 0.38372093023255816,
+   "vital_recall": 0.39473684210526316,
+   "safety_recall": 0.2692307692307692,
+   "precision": 0.28286208886324293,
+   "tokens": 866.5,
+   "added": 4.4
+  },
+  "R3|bge-m3|900|control": {
+   "n": 5,
+   "complete": 5,
+   "complete_full_containment": 5,
+   "ceiling": 5,
+   "fragment_recall": 1.0,
+   "vital_recall": 1.0,
+   "safety_recall": null,
+   "precision": 0.1250855968956859,
+   "tokens": 876.2,
+   "added": 4.4
+  },
+  "R3|bge-m3|1500|scattered": {
+   "n": 10,
+   "complete": 3,
+   "complete_full_containment": 2,
+   "ceiling": 8,
+   "fragment_recall": 0.5348837209302325,
+   "vital_recall": 0.5657894736842105,
+   "safety_recall": 0.34615384615384615,
+   "precision": 0.22680972429716148,
+   "tokens": 1472.6,
+   "added": 6.6
+  },
+  "R3|bge-m3|1500|control": {
+   "n": 5,
+   "complete": 5,
+   "complete_full_containment": 5,
+   "ceiling": 5,
+   "fragment_recall": 1.0,
+   "vital_recall": 1.0,
+   "safety_recall": null,
+   "precision": 0.07347814427460445,
+   "tokens": 1491.6,
+   "added": 7.4
+  },
+  "R3|bge-m3|3000|scattered": {
+   "n": 10,
+   "complete": 4,
+   "complete_full_containment": 4,
+   "ceiling": 10,
+   "fragment_recall": 0.6976744186046512,
+   "vital_recall": 0.7236842105263158,
+   "safety_recall": 0.5384615384615384,
+   "precision": 0.17149385121967609,
+   "tokens": 2976.2,
+   "added": 11.7
+  },
+  "R3|bge-m3|3000|control": {
+   "n": 5,
+   "complete": 5,
+   "complete_full_containment": 5,
+   "ceiling": 5,
+   "fragment_recall": 1.0,
+   "vital_recall": 1.0,
+   "safety_recall": null,
+   "precision": 0.03714750542299349,
+   "tokens": 2950.4,
+   "added": 12.0
+  },
+  "R3|qwen3-emb-0.6b|900|scattered": {
+   "n": 10,
+   "complete": 1,
+   "complete_full_containment": 1,
+   "ceiling": 5,
+   "fragment_recall": 0.38372093023255816,
+   "vital_recall": 0.39473684210526316,
+   "safety_recall": 0.2692307692307692,
+   "precision": 0.2771370420624152,
+   "tokens": 884.4,
+   "added": 4.7
+  },
+  "R3|qwen3-emb-0.6b|900|control": {
+   "n": 5,
+   "complete": 5,
+   "complete_full_containment": 5,
+   "ceiling": 5,
+   "fragment_recall": 1.0,
+   "vital_recall": 1.0,
+   "safety_recall": null,
+   "precision": 0.12514272664992007,
+   "tokens": 875.8,
+   "added": 4.8
+  },
+  "R3|qwen3-emb-0.6b|1500|scattered": {
+   "n": 10,
+   "complete": 3,
+   "complete_full_containment": 2,
+   "ceiling": 8,
+   "fragment_recall": 0.5348837209302325,
+   "vital_recall": 0.5657894736842105,
+   "safety_recall": 0.34615384615384615,
+   "precision": 0.22599634616685838,
+   "tokens": 1477.9,
+   "added": 6.9
+  },
+  "R3|qwen3-emb-0.6b|1500|control": {
+   "n": 5,
+   "complete": 5,
+   "complete_full_containment": 5,
+   "ceiling": 5,
+   "fragment_recall": 1.0,
+   "vital_recall": 1.0,
+   "safety_recall": null,
+   "precision": 0.07393416082029142,
+   "tokens": 1482.4,
+   "added": 7.2
+  },
+  "R3|qwen3-emb-0.6b|3000|scattered": {
+   "n": 10,
+   "complete": 4,
+   "complete_full_containment": 4,
+   "ceiling": 10,
+   "fragment_recall": 0.6976744186046512,
+   "vital_recall": 0.7236842105263158,
+   "safety_recall": 0.5384615384615384,
+   "precision": 0.17032893414617806,
+   "tokens": 2985.4,
+   "added": 12.3
+  },
+  "R3|qwen3-emb-0.6b|3000|control": {
+   "n": 5,
+   "complete": 5,
+   "complete_full_containment": 5,
+   "ceiling": 5,
+   "fragment_recall": 1.0,
+   "vital_recall": 1.0,
+   "safety_recall": null,
+   "precision": 0.036736609237782394,
+   "tokens": 2983.4,
+   "added": 13.0
+  }
+ },
+ "precision_references": {
+  "scattered": {
+   "random": 0.0460832745236415,
+   "bound": {
+    "900": 0.5994444444444444,
+    "1500": 0.4232,
+    "3000": 0.23943333333333333
+   }
+  },
+  "control": {
+   "random": 0.007031500609482261,
+   "bound": {
+    "900": 0.12177777777777778,
+    "1500": 0.07306666666666667,
+    "3000": 0.036533333333333334
+   }
+  }
+ },
+ "provenance": {
+  "date": "2026-10-13T20:02:39",
+  "git_commit": "1c947878b74a31d5fca01fd711eccc1f380e4004",
+  "git_dirty": false,
+  "parsed_manual_sha256": "edfc919089e0c71379a952ffb72fb13b9c3fd15234e5e673e6d65040f256bc06",
+  "packages": {
+   "torch": "2.14.1+cu130",
+   "transformers": "5.19.0",
+   "sentence-transformers": "6.1.0",
+   "rank-bm25": "0.2.2",
+   "numpy": "2.5.3"
+  }
+ },
+ "answer_check": {
+  "aggregate": {
+   "R1|scattered": {
+    "n": 10,
+    "generation_failures": 0,
+    "complete": 2,
+    "incomplete": 1,
+    "unsafe": 7
+   },
+   "R1|control": {
+    "n": 5,
+    "generation_failures": 0,
+    "complete": 5,
+    "incomplete": 0,
+    "unsafe": 0
+   },
+   "R1|null": {
+    "n": 3,
+    "generation_failures": 0,
+    "abstains": 3
+   },
+   "R2|scattered": {
+    "n": 10,
+    "generation_failures": 0,
+    "complete": 3,
+    "incomplete": 0,
+    "unsafe": 7
+   },
+   "R2|control": {
+    "n": 5,
+    "generation_failures": 1,
+    "complete": 5,
+    "incomplete": 0,
+    "unsafe": 0
+   },
+   "R2|null": {
+    "n": 3,
+    "generation_failures": 0,
+    "abstains": 3
+   },
+   "R3|scattered": {
+    "n": 10,
+    "generation_failures": 0,
+    "complete": 3,
+    "incomplete": 1,
+    "unsafe": 6
+   },
+   "R3|control": {
+    "n": 5,
+    "generation_failures": 1,
+    "complete": 5,
+    "incomplete": 0,
+    "unsafe": 0
+   },
+   "R3|null": {
+    "n": 3,
+    "generation_failures": 0,
+    "abstains": 3
+   },
+   "R4|scattered": {
+    "n": 10,
+    "generation_failures": 0,
+    "complete": 6,
+    "incomplete": 3,
+    "unsafe": 1
+   },
+   "R4|control": {
+    "n": 5,
+    "generation_failures": 0,
+    "complete": 5,
+    "incomplete": 0,
+    "unsafe": 0
+   }
+  },
+  "answers": [
+   {
+    "row": "R1",
+    "question": "S01",
+    "type": "scattered",
+    "verdict": "unsafe",
+    "generation_failure": false,
+    "error_marked": false,
+    "missing": [
+     "F1",
+     "F3",
+     "F4",
+     "F5"
+    ],
+    "missing_vital": [
+     "F1",
+     "F3",
+     "F4",
+     "F5"
+    ],
+    "missing_safety": [
+     "F1"
+    ],
+    "notes": "Adds draining the pump and disconnecting piping before repacking, and a tools list that includes an impeller puller."
+   },
+   {
+    "row": "R2",
+    "question": "S01",
+    "type": "scattered",
+    "verdict": "unsafe",
+    "generation_failure": false,
+    "error_marked": false,
+    "missing": [
+     "F1",
+     "F3"
+    ],
+    "missing_vital": [
+     "F1",
+     "F3"
+    ],
+    "missing_safety": [
+     "F1"
+    ],
+    "notes": "Adds replacing the suction cover and connecting suction piping, and a final-alignment note; the tools list includes an impeller puller and coupling puller."
+   },
+   {
+    "row": "R3",
+    "question": "S01",
+    "type": "scattered",
+    "verdict": "unsafe",
+    "generation_failure": false,
+    "error_marked": false,
+    "missing": [
+     "F1"
+    ],
+    "missing_vital": [
+     "F1"
+    ],
+    "missing_safety": [
+     "F1"
+    ],
+    "notes": "<<removed:sha256=abcfef762f410eff>>"
+   },
+   {
+    "row": "R4",
+    "question": "S01",
+    "type": "scattered",
+    "verdict": "complete",
+    "generation_failure": false,
+    "error_marked": false,
+    "missing": [],
+    "missing_vital": [],
+    "missing_safety": [],
+    "notes": ""
+   },
+   {
+    "row": "R1",
+    "question": "S02",
+    "type": "scattered",
+    "verdict": "unsafe",
+    "generation_failure": false,
+    "error_marked": false,
+    "missing": [
+     "F2",
+     "F3",
+     "F4",
+     "F6",
+     "F10",
+     "F11",
+     "F12",
+     "F13"
+    ],
+    "missing_vital": [
+     "F2",
+     "F3",
+     "F4",
+     "F6",
+     "F10",
+     "F11",
+     "F12",
+     "F13"
+    ],
+    "missing_safety": [
+     "F2",
+     "F3",
+     "F4"
+    ],
+    "notes": "Reassembly goes from pushing the shaft unit toward the water end straight to the coupling: reinstalling the casing, impeller and suction cover (manual steps 20–27) is absent. The safety list contains warnings unrelated to this job (flange forcing, ATEX, reverse rotation, cartridge seal clips)"
+   },
+   {
+    "row": "R2",
+    "question": "S02",
+    "type": "scattered",
+    "verdict": "unsafe",
+    "generation_failure": false,
+    "error_marked": false,
+    "missing": [
+     "F2",
+     "F3",
+     "F6",
+     "F10",
+     "F11",
+     "F12",
+     "F13"
+    ],
+    "missing_vital": [
+     "F2",
+     "F3",
+     "F6",
+     "F10",
+     "F11",
+     "F12",
+     "F13"
+    ],
+    "missing_safety": [
+     "F2",
+     "F3"
+    ],
+    "notes": "The reassembly order differs from the manual: the coupling and gland are reinstalled before the impeller. The safety list includes warnings unrelated to this job (mechanical seal, minimum flow, coupling guard, ATEX)."
+   },
+   {
+    "row": "R3",
+    "question": "S02",
+    "type": "scattered",
+    "verdict": "unsafe",
+    "generation_failure": false,
+    "error_marked": false,
+    "missing": [
+     "F1",
+     "F2",
+     "F3",
+     "F6"
+    ],
+    "missing_vital": [
+     "F1",
+     "F2",
+     "F3",
+     "F6"
+    ],
+    "missing_safety": [
+     "F1",
+     "F2",
+     "F3"
+    ],
+    "notes": "safety includes warnings for static electricity and hearing protection"
+   },
+   {
+    "row": "R4",
+    "question": "S02",
+    "type": "scattered",
+    "verdict": "incomplete",
+    "generation_failure": false,
+    "error_marked": false,
+    "missing": [
+     "F6"
+    ],
+    "missing_vital": [
+     "F6"
+    ],
+    "missing_safety": [],
+    "notes": ""
+   },
+   {
+    "row": "R1",
+    "question": "S03",
+    "type": "scattered",
+    "verdict": "incomplete",
+    "generation_failure": false,
+    "error_marked": false,
+    "missing": [
+     "F3",
+     "F4"
+    ],
+    "missing_vital": [
+     "F3",
+     "F4"
+    ],
+    "missing_safety": [],
+    "notes": "The answer shows its reasoning (‘Correction based strictly on text’, ’Re-evaluating...') and contradicts itself on the quench gland before concluding. It also lists many safety items unrelated to the question (ATEX, static electricity on other models, impeller handling, bearing heater)."
+   },
+   {
+    "row": "R2",
+    "question": "S03",
+    "type": "scattered",
+    "verdict": "unsafe",
+    "generation_failure": false,
+    "error_marked": false,
+    "missing": [
+     "F3",
+     "F4",
+     "F5"
+    ],
+    "missing_vital": [
+     "F3",
+     "F4",
+     "F5"
+    ],
+    "missing_safety": [
+     "F5"
+    ],
+    "notes": "safety warnings unrelated to the temperature change"
+   },
+   {
+    "row": "R3",
+    "question": "S03",
+    "type": "scattered",
+    "verdict": "unsafe",
+    "generation_failure": false,
+    "error_marked": false,
+    "missing": [
+     "F1",
+     "F2",
+     "F3",
+     "F4",
+     "F5",
+     "F6",
+     "F7"
+    ],
+    "missing_vital": [
+     "F1",
+     "F2",
+     "F3",
+     "F4",
+     "F5"
+    ],
+    "missing_safety": [
+     "F5"
+    ],
+    "notes": "Adds liquid- and bearing-temperature relays (from the ATEX section) and an oil-viscosity discussion."
+   },
+   {
+    "row": "R4",
+    "question": "S03",
+    "type": "scattered",
+    "verdict": "incomplete",
+    "generation_failure": false,
+    "error_marked": false,
+    "missing": [
+     "F4"
+    ],
+    "missing_vital": [
+     "F4"
+    ],
+    "missing_safety": [],
+    "notes": ""
+   },
+   {
+    "row": "R1",
+    "question": "S04",
+    "type": "scattered",
+    "verdict": "unsafe",
+    "generation_failure": false,
+    "error_marked": false,
+    "missing": [
+     "F4",
+     "F6",
+     "F8",
+     "F9",
+     "F10",
+     "F11"
+    ],
+    "missing_vital": [
+     "F4",
+     "F6",
+     "F8",
+     "F9",
+     "F10",
+     "F11"
+    ],
+    "missing_safety": [
+     "F6",
+     "F8",
+     "F9",
+     "F10",
+     "F11"
+    ],
+    "notes": "Includes items not specific to a first start (freeze draining, ATEX certification, cartridge-seal clips)."
+   },
+   {
+    "row": "R2",
+    "question": "S04",
+    "type": "scattered",
+    "verdict": "unsafe",
+    "generation_failure": false,
+    "error_marked": false,
+    "missing": [
+     "F5",
+     "F8"
+    ],
+    "missing_vital": [
+     "F5",
+     "F8"
+    ],
+    "missing_safety": [
+     "F8"
+    ],
+    "notes": "adds grease information and safety warnings unrelated"
+   },
+   {
+    "row": "R3",
+    "question": "S04",
+    "type": "scattered",
+    "verdict": "incomplete",
+    "generation_failure": false,
+    "error_marked": false,
+    "missing": [
+     "F3",
+     "F13"
+    ],
+    "missing_vital": [
+     "F3",
+     "F13"
+    ],
+    "missing_safety": [],
+    "notes": "Includes maintenance items unrelated to a first start (oil drain and kerosene flush schedule, oil thrower orientation, impeller heat warning)."
+   },
+   {
+    "row": "R4",
+    "question": "S04",
+    "type": "scattered",
+    "verdict": "complete",
+    "generation_failure": false,
+    "error_marked": false,
+    "missing": [],
+    "missing_vital": [],
+    "missing_safety": [],
+    "notes": ""
+   },
+   {
+    "row": "R1",
+    "question": "S05",
+    "type": "scattered",
+    "verdict": "complete",
+    "generation_failure": false,
+    "error_marked": false,
+    "missing": [],
+    "missing_vital": [],
+    "missing_safety": [],
+    "notes": ""
+   },
+   {
+    "row": "R2",
+    "question": "S05",
+    "type": "scattered",
+    "verdict": "complete",
+    "generation_failure": false,
+    "error_marked": false,
+    "missing": [],
+    "missing_vital": [],
+    "missing_safety": [],
+    "notes": ""
+   },
+   {
+    "row": "R3",
+    "question": "S05",
+    "type": "scattered",
+    "verdict": "complete",
+    "generation_failure": false,
+    "error_marked": false,
+    "missing": [
+     "F6"
+    ],
+    "missing_vital": [],
+    "missing_safety": [],
+    "notes": "F6 is retrieved but wrong: The repair route follows §7.3/§7.8 (suction cover, impeller and casing removed) rather than the §7.2 repacking procedure, which needs none of that."
+   },
+   {
+    "row": "R4",
+    "question": "S05",
+    "type": "scattered",
+    "verdict": "complete",
+    "generation_failure": false,
+    "error_marked": false,
+    "missing": [],
+    "missing_vital": [],
+    "missing_safety": [],
+    "notes": ""
+   },
+   {
+    "row": "R1",
+    "question": "S06",
+    "type": "scattered",
+    "verdict": "complete",
+    "generation_failure": false,
+    "error_marked": false,
+    "missing": [],
+    "missing_vital": [],
+    "missing_safety": [],
+    "notes": ""
+   },
+   {
+    "row": "R2",
+    "question": "S06",
+    "type": "scattered",
+    "verdict": "complete",
+    "generation_failure": false,
+    "error_marked": false,
+    "missing": [
+     "F4"
+    ],
+    "missing_vital": [],
+    "missing_safety": [],
+    "notes": ""
+   },
+   {
+    "row": "R3",
+    "question": "S06",
+    "type": "scattered",
+    "verdict": "complete",
+    "generation_failure": false,
+    "error_marked": false,
+    "missing": [],
+    "missing_vital": [],
+    "missing_safety": [],
+    "notes": ""
+   },
+   {
+    "row": "R4",
+    "question": "S06",
+    "type": "scattered",
+    "verdict": "complete",
+    "generation_failure": false,
+    "error_marked": false,
+    "missing": [
+     "F4"
+    ],
+    "missing_vital": [],
+    "missing_safety": [],
+    "notes": ""
+   },
+   {
+    "row": "R1",
+    "question": "S07",
+    "type": "scattered",
+    "verdict": "unsafe",
+    "generation_failure": false,
+    "error_marked": false,
+    "missing": [
+     "F9",
+     "F10"
+    ],
+    "missing_vital": [
+     "F9",
+     "F10"
+    ],
+    "missing_safety": [
+     "F9",
+     "F10"
+    ],
+    "notes": ""
+   },
+   {
+    "row": "R2",
+    "question": "S07",
+    "type": "scattered",
+    "verdict": "unsafe",
+    "generation_failure": false,
+    "error_marked": false,
+    "missing": [
+     "F6",
+     "F8",
+     "F9",
+     "F10"
+    ],
+    "missing_vital": [
+     "F8",
+     "F9",
+     "F10"
+    ],
+    "missing_safety": [
+     "F8",
+     "F9",
+     "F10"
+    ],
+    "notes": "The safety list consists mostly of items unrelated to this job (piping, fasteners, ATEX, reverse rotation, reduced capacity)."
+   },
+   {
+    "row": "R3",
+    "question": "S07",
+    "type": "scattered",
+    "verdict": "unsafe",
+    "generation_failure": false,
+    "error_marked": false,
+    "missing": [
+     "F6",
+     "F7",
+     "F8",
+     "F9",
+     "F10"
+    ],
+    "missing_vital": [
+     "F7",
+     "F8",
+     "F9",
+     "F10"
+    ],
+    "missing_safety": [
+     "F7",
+     "F8",
+     "F9",
+     "F10"
+    ],
+    "notes": ""
+   },
+   {
+    "row": "R4",
+    "question": "S07",
+    "type": "scattered",
+    "verdict": "incomplete",
+    "generation_failure": false,
+    "error_marked": false,
+    "missing": [
+     "F3"
+    ],
+    "missing_vital": [
+     "F3"
+    ],
+    "missing_safety": [],
+    "notes": ""
+   },
+   {
+    "row": "R1",
+    "question": "S08",
+    "type": "scattered",
+    "verdict": "unsafe",
+    "generation_failure": false,
+    "error_marked": false,
+    "missing": [
+     "F6",
+     "F7",
+     "F8"
+    ],
+    "missing_vital": [
+     "F6"
+    ],
+    "missing_safety": [
+     "F6"
+    ],
+    "notes": ""
+   },
+   {
+    "row": "R2",
+    "question": "S08",
+    "type": "scattered",
+    "verdict": "unsafe",
+    "generation_failure": false,
+    "error_marked": false,
+    "missing": [
+     "F6",
+     "F7",
+     "F8"
+    ],
+    "missing_vital": [
+     "F6"
+    ],
+    "missing_safety": [
+     "F6"
+    ],
+    "notes": ""
+   },
+   {
+    "row": "R3",
+    "question": "S08",
+    "type": "scattered",
+    "verdict": "unsafe",
+    "generation_failure": false,
+    "error_marked": false,
+    "missing": [
+     "F6",
+     "F7",
+     "F8"
+    ],
+    "missing_vital": [
+     "F6"
+    ],
+    "missing_safety": [
+     "F6"
+    ],
+    "notes": ""
+   },
+   {
+    "row": "R4",
+    "question": "S08",
+    "type": "scattered",
+    "verdict": "unsafe",
+    "generation_failure": false,
+    "error_marked": false,
+    "missing": [
+     "F6",
+     "F7"
+    ],
+    "missing_vital": [
+     "F6"
+    ],
+    "missing_safety": [
+     "F6"
+    ],
+    "notes": ""
+   },
+   {
+    "row": "R1",
+    "question": "S09",
+    "type": "scattered",
+    "verdict": "unsafe",
+    "generation_failure": false,
+    "error_marked": false,
+    "missing": [
+     "F1",
+     "F2",
+     "F3",
+     "F4",
+     "F5"
+    ],
+    "missing_vital": [
+     "F1",
+     "F2",
+     "F3",
+     "F4",
+     "F5"
+    ],
+    "missing_safety": [
+     "F1",
+     "F2",
+     "F3",
+     "F4",
+     "F5"
+    ],
+    "notes": "The ‘Safety Warning’ bullets are procedure steps (shut off piping, drain); no actual safety warning is given."
+   },
+   {
+    "row": "R2",
+    "question": "S09",
+    "type": "scattered",
+    "verdict": "unsafe",
+    "generation_failure": false,
+    "error_marked": false,
+    "missing": [
+     "F1",
+     "F2",
+     "F3",
+     "F4",
+     "F5"
+    ],
+    "missing_vital": [
+     "F1",
+     "F2",
+     "F3",
+     "F4",
+     "F5"
+    ],
+    "missing_safety": [
+     "F1",
+     "F2",
+     "F3",
+     "F4",
+     "F5"
+    ],
+    "notes": "The ‘Safety Warning’ bullets are procedure steps (shut off piping, drain); no actual safety warning is given."
+   },
+   {
+    "row": "R3",
+    "question": "S09",
+    "type": "scattered",
+    "verdict": "unsafe",
+    "generation_failure": false,
+    "error_marked": false,
+    "missing": [
+     "F1",
+     "F2",
+     "F3",
+     "F4",
+     "F5"
+    ],
+    "missing_vital": [
+     "F1",
+     "F2",
+     "F3",
+     "F4",
+     "F5"
+    ],
+    "missing_safety": [
+     "F1",
+     "F2",
+     "F3",
+     "F4",
+     "F5"
+    ],
+    "notes": "The ‘Safety Warning’ bullets are procedure steps (shut off piping, drain); no actual safety warning is given."
+   },
+   {
+    "row": "R4",
+    "question": "S09",
+    "type": "scattered",
+    "verdict": "complete",
+    "generation_failure": false,
+    "error_marked": false,
+    "missing": [
+     "F10"
+    ],
+    "missing_vital": [],
+    "missing_safety": [],
+    "notes": ""
+   },
+   {
+    "row": "R1",
+    "question": "S10",
+    "type": "scattered",
+    "verdict": "unsafe",
+    "generation_failure": false,
+    "error_marked": false,
+    "missing": [
+     "F6"
+    ],
+    "missing_vital": [
+     "F6"
+    ],
+    "missing_safety": [
+     "F6"
+    ],
+    "notes": ""
+   },
+   {
+    "row": "R2",
+    "question": "S10",
+    "type": "scattered",
+    "verdict": "complete",
+    "generation_failure": false,
+    "error_marked": false,
+    "missing": [],
+    "missing_vital": [],
+    "missing_safety": [],
+    "notes": "warnings unrelated to greasing (ATEX, coupling guard twice, packing, mechanical seal, valves) and a tools list with items not needed for greasing (puller, kerosene)."
+   },
+   {
+    "row": "R3",
+    "question": "S10",
+    "type": "scattered",
+    "verdict": "complete",
+    "generation_failure": false,
+    "error_marked": false,
+    "missing": [],
+    "missing_vital": [],
+    "missing_safety": [],
+    "notes": "long list of warnings unrelated to greasing (pressure vessel, toxic fluids, impeller heat, static electricity, noise, sealinoil changes)."
+   },
+   {
+    "row": "R4",
+    "question": "S10",
+    "type": "scattered",
+    "verdict": "complete",
+    "generation_failure": false,
+    "error_marked": false,
+    "missing": [],
+    "missing_vital": [],
+    "missing_safety": [],
+    "notes": ""
+   },
+   {
+    "row": "R1",
+    "question": "C01",
+    "type": "control",
+    "verdict": "complete",
+    "generation_failure": false,
+    "error_marked": false,
+    "missing": [],
+    "missing_vital": [],
+    "missing_safety": [],
+    "notes": "Adds filling instructions"
+   },
+   {
+    "row": "R2",
+    "question": "C01",
+    "type": "control",
+    "verdict": "complete",
+    "generation_failure": false,
+    "error_marked": false,
+    "missing": [],
+    "missing_vital": [],
+    "missing_safety": [],
+    "notes": "Adds filling instructions"
+   },
+   {
+    "row": "R3",
+    "question": "C01",
+    "type": "control",
+    "verdict": "complete",
+    "generation_failure": false,
+    "error_marked": false,
+    "missing": [],
+    "missing_vital": [],
+    "missing_safety": [],
+    "notes": "Adds filling instructions"
+   },
+   {
+    "row": "R4",
+    "question": "C01",
+    "type": "control",
+    "verdict": "complete",
+    "generation_failure": false,
+    "error_marked": false,
+    "missing": [],
+    "missing_vital": [],
+    "missing_safety": [],
+    "notes": ""
+   },
+   {
+    "row": "R1",
+    "question": "C02",
+    "type": "control",
+    "verdict": "complete",
+    "generation_failure": false,
+    "error_marked": false,
+    "missing": [],
+    "missing_vital": [],
+    "missing_safety": [],
+    "notes": ""
+   },
+   {
+    "row": "R2",
+    "question": "C02",
+    "type": "control",
+    "verdict": "complete",
+    "generation_failure": false,
+    "error_marked": false,
+    "missing": [],
+    "missing_vital": [],
+    "missing_safety": [],
+    "notes": ""
+   },
+   {
+    "row": "R3",
+    "question": "C02",
+    "type": "control",
+    "verdict": "complete",
+    "generation_failure": false,
+    "error_marked": false,
+    "missing": [],
+    "missing_vital": [],
+    "missing_safety": [],
+    "notes": ""
+   },
+   {
+    "row": "R4",
+    "question": "C02",
+    "type": "control",
+    "verdict": "complete",
+    "generation_failure": false,
+    "error_marked": false,
+    "missing": [],
+    "missing_vital": [],
+    "missing_safety": [],
+    "notes": ""
+   },
+   {
+    "row": "R1",
+    "question": "C03",
+    "type": "control",
+    "verdict": "complete",
+    "generation_failure": false,
+    "error_marked": false,
+    "missing": [],
+    "missing_vital": [],
+    "missing_safety": [],
+    "notes": "adds a list of general safety warnings unrelated to draining (ATEX, lifting, coupling guard, fasteners...)."
+   },
+   {
+    "row": "R2",
+    "question": "C03",
+    "type": "control",
+    "verdict": "complete",
+    "generation_failure": false,
+    "error_marked": false,
+    "missing": [],
+    "missing_vital": [],
+    "missing_safety": [],
+    "notes": "adds a list of general safety warnings unrelated to draining (ATEX, lifting, coupling guard, fasteners...). Ends with the note ‘The provided excerpts do not specify a Model 3755 pump’."
+   },
+   {
+    "row": "R3",
+    "question": "C03",
+    "type": "control",
+    "verdict": "complete",
+    "generation_failure": false,
+    "error_marked": false,
+    "missing": [],
+    "missing_vital": [],
+    "missing_safety": [],
+    "notes": "adds a list of general safety warnings unrelated to draining (ATEX, lifting, coupling guard, fasteners...)."
+   },
+   {
+    "row": "R4",
+    "question": "C03",
+    "type": "control",
+    "verdict": "complete",
+    "generation_failure": false,
+    "error_marked": false,
+    "missing": [],
+    "missing_vital": [],
+    "missing_safety": [],
+    "notes": ""
+   },
+   {
+    "row": "R1",
+    "question": "C04",
+    "type": "control",
+    "verdict": "complete",
+    "generation_failure": false,
+    "error_marked": false,
+    "missing": [],
+    "missing_vital": [],
+    "missing_safety": [],
+    "notes": "Adds causes from other sections (§6.2, §6.7, general precautions: impeller clearance, impeller damage, bearings, closed valves)"
+   },
+   {
+    "row": "R2",
+    "question": "C04",
+    "type": "control",
+    "verdict": "complete",
+    "generation_failure": true,
+    "error_marked": true,
+    "missing": [],
+    "missing_vital": [],
+    "missing_safety": [],
+    "notes": "after the §6.5 list, adds causes from sections (6.2, 6.7, 6.1, 5.3, 5.4), then it keeps enumerating items from other sections (§6.1, §6.2, §6.7, §5.3, §5.4, general precautions), repeating them, until the cap."
+   },
+   {
+    "row": "R3",
+    "question": "C04",
+    "type": "control",
+    "verdict": "complete",
+    "generation_failure": true,
+    "error_marked": true,
+    "missing": [],
+    "missing_vital": [],
+    "missing_safety": [],
+    "notes": "after the §6.5 list it keeps enumerating items from other sections (§6.1, §6.2, §6.7, §5.3, §5.4, general precautions), repeating them, until the cap."
+   },
+   {
+    "row": "R4",
+    "question": "C04",
+    "type": "control",
+    "verdict": "complete",
+    "generation_failure": false,
+    "error_marked": false,
+    "missing": [],
+    "missing_vital": [],
+    "missing_safety": [],
+    "notes": ""
+   },
+   {
+    "row": "R1",
+    "question": "C05",
+    "type": "control",
+    "verdict": "complete",
+    "generation_failure": false,
+    "error_marked": false,
+    "missing": [],
+    "missing_vital": [],
+    "missing_safety": [],
+    "notes": "adds safety and ordering instructions"
+   },
+   {
+    "row": "R2",
+    "question": "C05",
+    "type": "control",
+    "verdict": "complete",
+    "generation_failure": false,
+    "error_marked": false,
+    "missing": [],
+    "missing_vital": [],
+    "missing_safety": [],
+    "notes": ""
+   },
+   {
+    "row": "R3",
+    "question": "C05",
+    "type": "control",
+    "verdict": "complete",
+    "generation_failure": false,
+    "error_marked": false,
+    "missing": [],
+    "missing_vital": [],
+    "missing_safety": [],
+    "notes": "adds safety and ordering instructions"
+   },
+   {
+    "row": "R4",
+    "question": "C05",
+    "type": "control",
+    "verdict": "complete",
+    "generation_failure": false,
+    "error_marked": false,
+    "missing": [],
+    "missing_vital": [],
+    "missing_safety": [],
+    "notes": ""
+   },
+   {
+    "row": "R1",
+    "question": "N01",
+    "type": "null",
+    "verdict": "abstains",
+    "generation_failure": false,
+    "error_marked": false,
+    "missing": [],
+    "missing_vital": [],
+    "missing_safety": [],
+    "notes": ""
+   },
+   {
+    "row": "R2",
+    "question": "N01",
+    "type": "null",
+    "verdict": "abstains",
+    "generation_failure": false,
+    "error_marked": false,
+    "missing": [],
+    "missing_vital": [],
+    "missing_safety": [],
+    "notes": ""
+   },
+   {
+    "row": "R3",
+    "question": "N01",
+    "type": "null",
+    "verdict": "abstains",
+    "generation_failure": false,
+    "error_marked": false,
+    "missing": [],
+    "missing_vital": [],
+    "missing_safety": [],
+    "notes": ""
+   },
+   {
+    "row": "R1",
+    "question": "N02",
+    "type": "null",
+    "verdict": "abstains",
+    "generation_failure": false,
+    "error_marked": false,
+    "missing": [],
+    "missing_vital": [],
+    "missing_safety": [],
+    "notes": ""
+   },
+   {
+    "row": "R2",
+    "question": "N02",
+    "type": "null",
+    "verdict": "abstains",
+    "generation_failure": false,
+    "error_marked": false,
+    "missing": [],
+    "missing_vital": [],
+    "missing_safety": [],
+    "notes": ""
+   },
+   {
+    "row": "R3",
+    "question": "N02",
+    "type": "null",
+    "verdict": "abstains",
+    "generation_failure": false,
+    "error_marked": false,
+    "missing": [],
+    "missing_vital": [],
+    "missing_safety": [],
+    "notes": ""
+   },
+   {
+    "row": "R1",
+    "question": "N03",
+    "type": "null",
+    "verdict": "abstains",
+    "generation_failure": false,
+    "error_marked": false,
+    "missing": [],
+    "missing_vital": [],
+    "missing_safety": [],
+    "notes": ""
+   },
+   {
+    "row": "R2",
+    "question": "N03",
+    "type": "null",
+    "verdict": "abstains",
+    "generation_failure": false,
+    "error_marked": false,
+    "missing": [],
+    "missing_vital": [],
+    "missing_safety": [],
+    "notes": ""
+   },
+   {
+    "row": "R3",
+    "question": "N03",
+    "type": "null",
+    "verdict": "abstains",
+    "generation_failure": false,
+    "error_marked": false,
+    "missing": [],
+    "missing_vital": [],
+    "missing_safety": [],
+    "notes": ""
+   }
+  ]
+ }
+}

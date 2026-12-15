@@ -1,0 +1,54 @@
+{
+ "row": "R2",
+ "wording": "technician",
+ "chunks": "flat",
+ "n_chunks": 61,
+ "chunk_tokens": 300,
+ "overlap": 45,
+ "retrieval": "hybrid",
+ "budgets": [
+  900,
+  1500,
+  3000,
+  4500,
+  6000,
+  9000
+ ],
+ "embedding_model": {
+  "repo": "BAAI/bge-m3",
+  "revision": "9a0624b896d81da7492a910ffa53731274b6cf3d",
+  "query_prompt": null,
+  "max_seq_length": 8192,
+  "longest_chunk": 385
+ },
+ "bm25": "rank_bm25.BM25Okapi, lowercase \\w+ tokens",
+ "rrf_k": 60,
+ "candidates": 30,
+ "tail": "after the reranked candidates, the rest in fused (RRF) order",
+ "reranker": {
+  "repo": "BAAI/bge-reranker-v2-m3",
+  "revision": "953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e",
+  "max_length": 8192,
+  "longest_pair": 437
+ },
+ "token_ruler": {
+  "repo": "Qwen/Qwen3.5-9B",
+  "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a"
+ },
+ "timing": {
+  "torch_peak_gib": 2.47
+ },
+ "date": "2026-11-08T16:09:21",
+ "provenance": {
+  "git_commit": "dcc99efee016250d58c46f9cd423a4f8249ac9db",
+  "git_dirty": true,
+  "parsed_manual_sha256": "edfc919089e0c71379a952ffb72fb13b9c3fd15234e5e673e6d65040f256bc06",
+  "packages": {
+   "torch": "2.14.1+cu130",
+   "transformers": "5.19.0",
+   "sentence-transformers": "6.1.0",
+   "rank-bm25": "0.2.2",
+   "numpy": "2.5.3"
+  }
+ }
+}

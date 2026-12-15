@@ -1,0 +1,50 @@
+{
+ "set": "test",
+ "wording": "technician",
+ "retrieval_only": false,
+ "row": "R4",
+ "questions": [
+  "T01",
+  "T02",
+  "T03",
+  "T04"
+ ],
+ "generator": {
+  "model": "qwen3.5:9b",
+  "think": false,
+  "options": {
+   "temperature": 0.0,
+   "top_k": 1,
+   "top_p": 1.0,
+   "presence_penalty": 0.0,
+   "seed": 42,
+   "num_ctx": 16384,
+   "num_predict": 4096
+  },
+  "keep_alive": "10m"
+ },
+ "digest": "6488c96fa5faab64bb65cbd30d4289e20e6130ef535a93ef9a49f42eda893ea7",
+ "prompt_template": "You are assisting a maintenance technician working on a Goulds Model 3755 pump.\nAnswer using only the manual excerpts below. Include every safety warning, required tool,\nspecification and step that the excerpts give for this task. If the excerpts do not contain\nthe answer, say so instead of guessing.\n\nManual excerpts:\n{context}\n\nQuestion: {question}\n\nAnswer:",
+ "retrieval_seconds": 0.0,
+ "peak_vram_mib": {
+  "retrieval": 9663,
+  "generation": 9714
+ },
+ "generation_failures": 0,
+ "frozen_settings_sha256": "3fb2bb6ab72cde1ed3a1fd26cc3d326bb454e5385d06a40cf936ab20de33912e",
+ "kernel": "7.0.0-43-generic",
+ "ollama_client": "0.6.3",
+ "date": "2026-11-15T16:44:08",
+ "provenance": {
+  "git_commit": "732ec48d55cb59a4219d7d3fba3ee44e2820d271",
+  "git_dirty": false,
+  "parsed_manual_sha256": "edfc919089e0c71379a952ffb72fb13b9c3fd15234e5e673e6d65040f256bc06",
+  "packages": {
+   "torch": "2.14.1+cu130",
+   "transformers": "5.19.0",
+   "sentence-transformers": "6.1.0",
+   "rank-bm25": "0.2.2",
+   "numpy": "2.5.3"
+  }
+ }
+}

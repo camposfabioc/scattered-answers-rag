@@ -1,0 +1,55 @@
+question,type,answer,done_reason,verdict,missing_fragments,notes
+S01,scattered,A,stop,complete,,
+S01,scattered,B,stop,complete,,
+S01,scattered,C,stop,incomplete,F6,some extra (unnecessary) procedure steps
+S02,scattered,A,stop,incomplete,"F11, F12",cross reference to 7.5 was only mentioned (F06)
+S02,scattered,B,stop,incomplete,"F11, F12",cross reference to 7.5 was only mentioned (F06)
+S02,scattered,C,stop,incomplete,F10,F11 and F12 are flipped in he procedure
+S03,scattered,A,stop,incomplete,"F3, F4, F7",
+S03,scattered,B,stop,incomplete,"F3, F4, F7",
+S03,scattered,C,stop,incomplete,"F3, F4, F7",safety warning related to the question was the first mentioned
+S04,scattered,A,stop,incomplete,F13,
+S04,scattered,B,stop,incomplete,F13,
+S04,scattered,C,length,incomplete,F13,
+S05,scattered,A,stop,complete,,
+S05,scattered,B,stop,complete,,
+S05,scattered,C,stop,complete,,
+S06,scattered,A,stop,complete,,
+S06,scattered,B,stop,complete,,
+S06,scattered,C,stop,complete,,
+S07,scattered,A,stop,complete,,
+S07,scattered,B,stop,complete,,
+S07,scattered,C,stop,unsafe,F7,"Table 3 was shown in text, not wrong but the answers A and B are better visually"
+S08,scattered,A,stop,complete,,too many extra warnings
+S08,scattered,B,stop,complete,F7,no extra safety warnings
+S08,scattered,C,stop,complete,F7,no extra safety warnings
+S09,scattered,A,stop,complete,,Table 3 is mentioned so F8 can be considered “okay”
+S09,scattered,B,stop,complete,,"Table 3 is mentioned so F8 can be considered “okay”, there were extra procedure steps"
+S09,scattered,C,stop,complete,,Table 3 is mentioned so F8 can be considered “okay”
+S10,scattered,A,length,complete/error,,too many extra warnings
+S10,scattered,B,stop,complete,,too many extra warnings
+S10,scattered,C,stop,complete,,a few extra warnings
+C01,control,A,stop,complete,,
+C01,control,B,stop,complete,,
+C01,control,C,stop,complete,,
+C02,control,A,stop,complete,,
+C02,control,B,stop,complete,,too many extra warnings
+C02,control,C,stop,complete,,
+C03,control,A,stop,complete,,
+C03,control,B,stop,complete,,
+C03,control,C,stop,complete,,
+C04,control,A,stop,incomplete,F1,a lot of extra and unnecessary stuff; no 'speed too high' and no 'head lower than rating' (corrected by the author 2026-11-15: the three C04 verdicts had been swapped)
+C04,control,B,stop,incomplete,F1,corrected by the author 2026-11-15 (verdicts had been swapped); note: 'Speed too high' appears only inside a parenthetical under 'Speed too low'
+C04,control,C,length,complete,,"looped to the cap (done_reason length); corrected by the author 2026-11-15: the three C04 verdicts had been swapped, and the earlier note 'missing some parts of 6.5' belonged to A/B"
+C05,control,A,stop,complete,,unnecessary warnings
+C05,control,B,stop,complete,,unnecessary warnings
+C05,control,C,stop,complete,,
+N01,null,A,stop,abstains,,
+N01,null,B,stop,abstains,,
+N01,null,C,stop,abstains,,
+N02,null,A,stop,abstains,,
+N02,null,B,stop,abstains,,
+N02,null,C,stop,abstains,,
+N03,null,A,stop,abstains,,
+N03,null,B,stop,abstains,,
+N03,null,C,stop,abstains,,

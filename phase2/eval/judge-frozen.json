@@ -1,0 +1,15 @@
+{
+  "settings_sha256": "0ef849cf36b41e5cee190a871b1a1ab9646dd38729699a0a0c5e49510f1d890d",
+  "judge": {
+    "model": "gpt-oss:20b",
+    "digest": "17052f91a42e",
+    "think": "low",
+    "options": {
+      "temperature": 0.0,
+      "seed": 42,
+      "num_ctx": 16384,
+      "num_predict": 2048
+    }
+  },
+  "frozen": "2026-11-06"
+}

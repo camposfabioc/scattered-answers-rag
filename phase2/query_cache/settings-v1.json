@@ -1,0 +1,20 @@
+{
+ "tag": "v1",
+ "settings_sha256": "966a2a8ce9ba8447e4823bd65fbc6b25052b90772af31ab1d8db492df8beed31",
+ "model_digest": "6488c96fa5faab64bb65cbd30d4289e20e6130ef535a93ef9a49f42eda893ea7",
+ "llm": {
+  "model": "qwen3.5:9b",
+  "digest": "6488c96fa5fa",
+  "think": false,
+  "options": {
+   "temperature": 0.0,
+   "top_k": 1,
+   "top_p": 1.0,
+   "presence_penalty": 0.0,
+   "seed": 42,
+   "num_ctx": 16384,
+   "num_predict": 4096
+  }
+ },
+ "nvidia_smi_peak_mib": 9079
+}

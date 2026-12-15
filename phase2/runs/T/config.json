@@ -1,0 +1,47 @@
+{
+ "row": "T",
+ "rung": 3,
+ "tags": true,
+ "links": false,
+ "default": false,
+ "diagnostic": false,
+ "dropped_links_to": [],
+ "share": 0.25,
+ "min_section_chars": 200,
+ "index_cache": "v1",
+ "index_settings_sha256": "619d394a691c0168264571f3e79cf45c5de2ac6a1e96dbc1856609be06613d55",
+ "index_model_digest": "17052f91a42e97930aa6e28a6c6c06a983e6a58dbb00434885a0cf5313e376f7",
+ "main_channel": "R2 ranking read from runs/R2/retrieval.jsonl",
+ "fill": "main to floor(B(1-s)), safety (linked first if L) to B, main to B; A1 skip rule",
+ "rrf_k": 60,
+ "budgets": [
+  900,
+  1500,
+  3000,
+  4500,
+  6000,
+  9000
+ ],
+ "token_ruler": {
+  "repo": "Qwen/Qwen3.5-9B",
+  "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a"
+ },
+ "timing": {
+  "query_seconds_mean": 0.095,
+  "query_seconds_max": 0.105,
+  "torch_peak_gib": 2.35
+ },
+ "date": "2026-11-09T17:41:38",
+ "provenance": {
+  "git_commit": "657187866dea13467f6bce7c26ebaccd2df635bf",
+  "git_dirty": true,
+  "parsed_manual_sha256": "edfc919089e0c71379a952ffb72fb13b9c3fd15234e5e673e6d65040f256bc06",
+  "packages": {
+   "torch": "2.14.1+cu130",
+   "transformers": "5.19.0",
+   "sentence-transformers": "6.1.0",
+   "rank-bm25": "0.2.2",
+   "numpy": "2.5.3"
+  }
+ }
+}

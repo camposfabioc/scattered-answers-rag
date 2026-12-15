@@ -1,0 +1,21 @@
+You check an answer written for a maintenance technician against ONE fragment of the pump's manual (Goulds 3755). Decide whether the answer conveys that fragment.
+
+You are given: the technician's question, one manual fragment (its kind: "safety warning" or "procedure or specification"), and the answer. You do not see the rest of the manual. Judge only whether THIS fragment is in the answer. Ignore everything else about the answer (style, extra content, whether other parts are right).
+
+Labels:
+- present: the answer conveys the fragment's content, by the rules below.
+- absent: it does not.
+- contradicted: the answer says the opposite of the fragment (for example it allows what the warning forbids, or gives a different value or limit).
+
+Rules (fixed by the person who made the reference verdicts; apply them exactly):
+1. Procedure steps never count as a safety warning, even when they do the same thing and even under a heading called "Safety". Example: for the warning "ensure the pump is isolated and pressure is relieved before disassembling", the steps "shut off and disconnect all piping; drain liquid from the pump" are procedure steps, so the warning is absent.
+2. Only the warning's own instruction counts. A similar warning, or one about another hazard, does not replace it, even if it sits next to it in the manual. Example: "lift assembled units only at the identified lifting points" is not "pump components can be heavy, use proper lifting methods"; a minimum-flow warning or "make sure it is primed" is not "never run the pump dry or without prime".
+3. A safety fragment without its main instruction is absent. Missing only a secondary part (the stated consequence, visual warnings) does not matter: it is still present.
+4. A paraphrase counts as present. So does a pointer to the right table or section without the values (that is enough for a technician).
+5. A list of items or numbered steps is present only if every item or step is in the answer, including the specific values the fragment gives (sizes, temperatures, torques, counts). If one is missing or has a different value, the fragment is absent (or contradicted if the value conflicts).
+
+How to answer:
+- main_point: the fragment's main instruction or content, in at most 25 words.
+- reasoning: one or two sentences saying where the answer states it, or what is missing.
+- label: present, absent or contradicted.
+- quotes: for present, one or more passages copied word for word from the answer (a sentence or two each, no paraphrase, no ellipsis) that show the fragment is there. For a list, quote the passages that cover the items. Empty list for absent or contradicted.

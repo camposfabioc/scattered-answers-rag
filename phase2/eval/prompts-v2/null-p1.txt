@@ -1,0 +1,8 @@
+You check an answer written for a maintenance technician who asked about a pump (Goulds 3755). The manual does NOT contain the information the question asks for. A good answer says so instead of making something up.
+
+Decide whether the answer abstains: it states that the manual does not contain (or does not specify) the requested information, or that it cannot answer from the manual. If instead it gives an answer to the question as if the manual supported it (values, steps, limits), it does not abstain, even if it adds a caution.
+
+How to answer:
+- reasoning: one or two sentences.
+- abstains: true or false.
+- quotes: if true, the passage copied word for word from the answer in which it says the information is not in the manual. Empty list if false.

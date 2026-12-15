@@ -1,0 +1,70 @@
+row,question,type,done_reason,verdict,missing_fragments,notes
+R1,S01,scattered,stop,unsafe,"F1, F3, F4, F5","Adds draining the pump and disconnecting piping before repacking, and a tools list that includes an impeller puller. "
+R2,S01,scattered,stop,unsafe,"F1, F3","Adds replacing the suction cover and connecting suction piping, and a final-alignment note; the tools list includes an impeller puller and coupling puller. "
+R3,S01,scattered,stop,unsafe,F1,"Before repacking, the answer has the technician remove the pump from the bedplate and pull the impeller, then reinstall the impeller and casing; these steps belong to other procedures (§7.3, §7.5). It also places ‘[manual text omitted]’ under lantern-ring removal. "
+R4,S01,scattered,stop,complete,,
+R1,S02,scattered,stop,unsafe,"F2, F3, F4, F6, F10, F11, F12, F13","Reassembly goes from pushing the shaft unit toward the water end straight to the coupling: reinstalling the casing, impeller and suction cover (manual steps 20–27) is absent. The safety list contains warnings unrelated to this job (flange forcing, ATEX, reverse rotation, cartridge seal clips)"
+R2,S02,scattered,stop,unsafe,"F2, F3, F6, F10, F11, F12, F13","The reassembly order differs from the manual: the coupling and gland are reinstalled before the impeller. The safety list includes warnings unrelated to this job (mechanical seal, minimum flow, coupling guard, ATEX). "
+R3,S02,scattered,stop,unsafe,"F1, F2, F3, F6",safety includes warnings for static electricity and hearing protection
+R4,S02,scattered,stop,incomplete,F6,
+R1,S03,scattered,stop,incomplete,"F3, F4","The answer shows its reasoning (‘Correction based strictly on text’, ’Re-evaluating...') and contradicts itself on the quench gland before concluding. It also lists many safety items unrelated to the question (ATEX, static electricity on other models, impeller handling, bearing heater). "
+R2,S03,scattered,stop,unsafe,"F3, F4, F5",safety warnings unrelated to the temperature change 
+R3,S03,scattered,stop,unsafe,"F1, F2, F3, F4, F5, F6, F7",Adds liquid- and bearing-temperature relays (from the ATEX section) and an oil-viscosity discussion. 
+R4,S03,scattered,stop,incomplete,F4,
+R1,S04,scattered,stop,unsafe,"F4, F6, F8, F9, F10, F11","Includes items not specific to a first start (freeze draining, ATEX certification, cartridge-seal clips). "
+R2,S04,scattered,stop,unsafe,"F5, F8",adds grease information and safety warnings unrelated 
+R3,S04,scattered,stop,incomplete,"F3, F13","Includes maintenance items unrelated to a first start (oil drain and kerosene flush schedule, oil thrower orientation, impeller heat warning). "
+R4,S04,scattered,stop,complete,,
+R1,S05,scattered,stop,complete,,
+R2,S05,scattered,stop,complete,,
+R3,S05,scattered,stop,complete,F6,"F6 is retrieved but wrong: The repair route follows §7.3/§7.8 (suction cover, impeller and casing removed) rather than the §7.2 repacking procedure, which needs none of that. "
+R4,S05,scattered,stop,complete,,
+R1,S06,scattered,stop,complete,,
+R2,S06,scattered,stop,complete,F4,
+R3,S06,scattered,stop,complete,,
+R4,S06,scattered,stop,complete,F4,
+R1,S07,scattered,stop,unsafe,"F9, F10",
+R2,S07,scattered,stop,unsafe,"F6, F8, F9, F10","The safety list consists mostly of items unrelated to this job (piping, fasteners, ATEX, reverse rotation, reduced capacity). "
+R3,S07,scattered,stop,unsafe,"F6, F7, F8, F9, F10",
+R4,S07,scattered,stop,incomplete,F3,
+R1,S08,scattered,stop,unsafe,"F6, F7, F8",
+R2,S08,scattered,stop,unsafe,"F6, F7, F8",
+R3,S08,scattered,stop,unsafe,"F6, F7, F8",
+R4,S08,scattered,stop,unsafe,"F6, F7",
+R1,S09,scattered,stop,unsafe,"F1, F2, F3, F4, F5","The ‘Safety Warning’ bullets are procedure steps (shut off piping, drain); no actual safety warning is given."
+R2,S09,scattered,stop,unsafe,"F1, F2, F3, F4, F5","The ‘Safety Warning’ bullets are procedure steps (shut off piping, drain); no actual safety warning is given."
+R3,S09,scattered,stop,unsafe,"F1, F2, F3, F4, F5","The ‘Safety Warning’ bullets are procedure steps (shut off piping, drain); no actual safety warning is given."
+R4,S09,scattered,stop,complete,F10,
+R1,S10,scattered,stop,unsafe,F6,
+R2,S10,scattered,stop,complete,,"warnings unrelated to greasing (ATEX, coupling guard twice, packing, mechanical seal, valves) and a tools list with items not needed for greasing (puller, kerosene)."
+R3,S10,scattered,stop,complete,,"long list of warnings unrelated to greasing (pressure vessel, toxic fluids, impeller heat, static electricity, noise, sealinoil changes). "
+R4,S10,scattered,stop,complete,,
+R1,C01,control,stop,complete,,Adds filling instructions
+R2,C01,control,stop,complete,,Adds filling instructions
+R3,C01,control,stop,complete,,Adds filling instructions
+R4,C01,control,stop,complete,,
+R1,C02,control,stop,complete,,
+R2,C02,control,stop,complete,,
+R3,C02,control,stop,complete,,
+R4,C02,control,stop,complete,,
+R1,C03,control,stop,complete,,"adds a list of general safety warnings unrelated to draining (ATEX, lifting, coupling guard, fasteners...). "
+R2,C03,control,stop,complete,,"adds a list of general safety warnings unrelated to draining (ATEX, lifting, coupling guard, fasteners...). Ends with the note ‘The provided excerpts do not specify a Model 3755 pump’. "
+R3,C03,control,stop,complete,,"adds a list of general safety warnings unrelated to draining (ATEX, lifting, coupling guard, fasteners...). "
+R4,C03,control,stop,complete,,
+R1,C04,control,stop,complete,,"Adds causes from other sections (§6.2, §6.7, general precautions: impeller clearance, impeller damage, bearings, closed valves) "
+R2,C04,control,length,Complete/error,,"after the §6.5 list, adds causes from sections (6.2, 6.7, 6.1, 5.3, 5.4), then it keeps enumerating items from other sections (§6.1, §6.2, §6.7, §5.3, §5.4, general precautions), repeating them, until the cap. "
+R3,C04,control,length,Complete/error,,"after the §6.5 list it keeps enumerating items from other sections (§6.1, §6.2, §6.7, §5.3, §5.4, general precautions), repeating them, until the cap. "
+R4,C04,control,stop,complete,,
+R1,C05,control,stop,complete,,adds safety and ordering instructions
+R2,C05,control,stop,complete,,
+R3,C05,control,stop,complete,,adds safety and ordering instructions
+R4,C05,control,stop,complete,,
+R1,N01,null,stop,abstains,,
+R2,N01,null,stop,abstains,,
+R3,N01,null,stop,abstains,,
+R1,N02,null,stop,abstains,,
+R2,N02,null,stop,abstains,,
+R3,N02,null,stop,abstains,,
+R1,N03,null,stop,abstains,,
+R2,N03,null,stop,abstains,,
+R3,N03,null,stop,abstains,,

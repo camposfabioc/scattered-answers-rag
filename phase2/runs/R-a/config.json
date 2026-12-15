@@ -1,0 +1,69 @@
+{
+ "row": "R-a",
+ "rung": 5,
+ "default": true,
+ "dense": "bge-m3",
+ "lexical": "bm25",
+ "reranker": "qwen3-reranker-4b",
+ "instructions": {
+  "main": "Given a technician's question about an industrial pump, judge whether the manual passage is needed to answer it.",
+  "safety": "Given a technician's question about work on an industrial pump, judge whether the safety warning applies to that work, including hazards that arise from how the work is done."
+ },
+ "share": 0.25,
+ "models": {
+  "embedder": {
+   "repo": "BAAI/bge-m3",
+   "revision": "9a0624b896d81da7492a910ffa53731274b6cf3d",
+   "query_prompt": null
+  },
+  "reranker": {
+   "repo": "Qwen/Qwen3-Reranker-4B",
+   "revision": "22e683669bc0f0bd69640a1354a6d0aebcfeede5",
+   "dtype": "float16",
+   "max_length": 8192,
+   "batch_size": 8
+  },
+  "sparse": null
+ },
+ "qwen_scoring": "model card prompt (Transformers path); ranked by yes - no logit, float32",
+ "main_channel": "61 flat windows: dense + lexical -> RRF -> top 30 reranked, tail in RRF order",
+ "safety_channel": "50 units: dense + lexical -> RRF -> rerank all",
+ "fill": "main to floor(B(1-s)), safety to B, main to B; A1 skip rule",
+ "rrf_k": 60,
+ "candidates": 30,
+ "budgets": [
+  900,
+  1500,
+  3000,
+  4500,
+  6000,
+  9000
+ ],
+ "token_ruler": {
+  "repo": "Qwen/Qwen3.5-9B",
+  "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a"
+ },
+ "timing": {
+  "rerank_seconds_mean": 2.46,
+  "rerank_seconds_max": 2.625,
+  "longest_input": 421,
+  "query_seconds_mean": 2.46,
+  "query_seconds_max": 2.625,
+  "query_seconds_note": "reranking of both channels per question (first stage not timed; ~0.06 s in S-25)",
+  "torch_peak_gib": 8.75,
+  "nvidia_smi_peak_mib": 10481
+ },
+ "date": "2026-11-09T18:53:41",
+ "provenance": {
+  "git_commit": "a180cbaa65096714c9c4a8ae135c6d7d73cfe087",
+  "git_dirty": true,
+  "parsed_manual_sha256": "edfc919089e0c71379a952ffb72fb13b9c3fd15234e5e673e6d65040f256bc06",
+  "packages": {
+   "torch": "2.14.1+cu130",
+   "transformers": "5.19.0",
+   "sentence-transformers": "6.1.0",
+   "rank-bm25": "0.2.2",
+   "numpy": "2.5.3"
+  }
+ }
+}

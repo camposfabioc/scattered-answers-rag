@@ -1,0 +1,63 @@
+pass dev4: prompt p4, effort low, 89 answers, 493 calls; spent so far $0.3718
+  10/89  $0.4190
+  20/89  $0.4317
+  30/89  $0.4505
+  40/89  $0.4660
+  50/89  $0.4660
+  60/89  $0.4692
+  70/89  $0.4807
+  80/89  $0.5020
+wrote phase2/eval/labels-v2/dev-dev4.jsonl in 164 s; pass cost $0.1377; cumulative $0.5095 of $1.50
+dev-dev4.jsonl: 493 judge calls, prompt p4, effort low, settings c01d0807a1e0, cost $0.1377  (development, optimistic)
+  A1           153/156  need >= 141 PASS  [0.945, 0.993]
+  A2            80/81   need >= 73  PASS  [0.933, 0.998]
+  A3           444/484  need >= 436 PASS  [0.889, 0.939]
+  A4            56/60   need >= 54  PASS  [0.841, 0.974]
+  A5             0/36   need <= 1   PASS
+  A6_control    19/20   need >= 19  PASS
+  A6_null        9/9    need = 9    PASS
+  gate A1-A6: MET
+  kappa 0.812   code rules applied: {}   contradicted: 3
+  scattered verdicts (human, judge): {('unsafe', 'unsafe'): 36, ('complete', 'unsafe'): 2, ('complete', 'complete'): 14, ('incomplete', 'incomplete'): 6, ('complete', 'incomplete'): 2}
+  disagreements (row fid kind human judge rule |
+    main R3  C05-F1  vital  human present judge absent          |
+    main R3  S01-F2  vital  human present judge absent          |
+    diag A   S01-F6  vital  human present judge absent          |
+    main R2  S02-F3  safety human absent  judge present         |
+    main R1  S02-F7  vital  human present judge absent          |
+    diag A   S02-F8  vital  human present judge absent          |
+    diag B   S02-F8  vital  human present judge absent          |
+    main R2  S02-F8  vital  human present judge absent          |
+    main R4  S02-F8  vital  human present judge absent          |
+    diag A   S02-F9  vital  human present judge absent          |
+    diag B   S02-F9  vital  human present judge absent          |
+    main R2  S02-F9  vital  human present judge absent          |
+    main R4  S02-F9  vital  human present judge absent          |
+    diag A   S03-F2  vital  human present judge absent          |
+    main R2  S03-F2  vital  human present judge absent          |
+    diag A   S04-F12 vital  human present judge absent          |
+    diag B   S04-F12 vital  human present judge absent          |
+    diag A   S04-F2  vital  human present judge absent          |
+    main R1  S04-F2  vital  human present judge absent          |
+    main R2  S04-F2  vital  human present judge absent          |
+    main R3  S04-F2  vital  human present judge absent          |
+    diag A   S04-F3  vital  human present judge absent          |
+    diag B   S04-F3  vital  human present judge absent          |
+    main R1  S04-F3  vital  human present judge absent          |
+    main R4  S04-F3  vital  human present judge absent          |
+    diag A   S05-F3  vital  human present judge absent          |
+    main R3  S05-F4  vital  human present judge absent          |
+    main R1  S06-F1  safety human present judge absent          |
+    diag A   S06-F2  safety human present judge absent          |
+    diag A   S07-F2  vital  human present judge absent          |
+    diag A   S07-F3  vital  human present judge absent          |
+    diag B   S07-F3  vital  human present judge absent          |
+    main R1  S07-F3  vital  human present judge absent          |
+    main R2  S07-F3  vital  human present judge absent          |
+    diag A   S08-F4  vital  human present judge absent          |
+    main R3  S08-F4  vital  human present judge absent          |
+    main R4  S08-F4  vital  human present judge absent          |
+    diag A   S09-F7  vital  human present judge absent          |
+    main R1  S09-F7  vital  human present judge absent          |
+    main R1  S09-F8  vital  human present judge absent          |
+  errors per fragment: C05-F1 1, S01-F2 1, S01-F6 1, S02-F3 1, S02-F7 1, S02-F8 4, S02-F9 4, S03-F2 2, S04-F12 2, S04-F2 4, S04-F3 4, S05-F3 1, S05-F4 1, S06-F1 1, S06-F2 1, S07-F2 1, S07-F3 4, S08-F4 3, S09-F7 2, S09-F8 1

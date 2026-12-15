@@ -1,0 +1,431 @@
+{
+ "row": "S-35",
+ "rung": 2,
+ "share": 0.35,
+ "default": false,
+ "main_channel": "R2 ranking read from runs/R2/retrieval.jsonl (gate-checked)",
+ "safety_channel": {
+  "n_units": 50,
+  "excluded_definitions": [
+   "P9",
+   "P10",
+   "P11",
+   "P12"
+  ],
+  "by_kind": {
+   "row": 42,
+   "notice": 8
+  },
+  "units": {
+   "P3": {
+    "span": [
+     1820,
+     2175
+    ],
+    "kind": "notice"
+   },
+   "P4": {
+    "span": [
+     2177,
+     2520
+    ],
+    "kind": "notice"
+   },
+   "P5": {
+    "span": [
+     2522,
+     2854
+    ],
+    "kind": "notice"
+   },
+   "P6": {
+    "span": [
+     2856,
+     3242
+    ],
+    "kind": "notice"
+   },
+   "P13": {
+    "span": [
+     4997,
+     5606
+    ],
+    "kind": "notice"
+   },
+   "P14": {
+    "span": [
+     5608,
+     5736
+    ],
+    "kind": "row"
+   },
+   "P15": {
+    "span": [
+     5737,
+     5826
+    ],
+    "kind": "row"
+   },
+   "P16": {
+    "span": [
+     5827,
+     5899
+    ],
+    "kind": "row"
+   },
+   "P17": {
+    "span": [
+     5900,
+     5983
+    ],
+    "kind": "row"
+   },
+   "P18": {
+    "span": [
+     5984,
+     6065
+    ],
+    "kind": "row"
+   },
+   "P19": {
+    "span": [
+     6066,
+     6128
+    ],
+    "kind": "row"
+   },
+   "P20": {
+    "span": [
+     6129,
+     6186
+    ],
+    "kind": "row"
+   },
+   "P21": {
+    "span": [
+     6187,
+     6242
+    ],
+    "kind": "row"
+   },
+   "P22": {
+    "span": [
+     6243,
+     6353
+    ],
+    "kind": "row"
+   },
+   "P23": {
+    "span": [
+     6354,
+     6747
+    ],
+    "kind": "row"
+   },
+   "P24": {
+    "span": [
+     6748,
+     7303
+    ],
+    "kind": "row"
+   },
+   "P25": {
+    "span": [
+     7304,
+     7540
+    ],
+    "kind": "row"
+   },
+   "P26": {
+    "span": [
+     7541,
+     7703
+    ],
+    "kind": "row"
+   },
+   "P27": {
+    "span": [
+     7704,
+     8013
+    ],
+    "kind": "row"
+   },
+   "P28": {
+    "span": [
+     8014,
+     8096
+    ],
+    "kind": "row"
+   },
+   "P29": {
+    "span": [
+     8097,
+     8138
+    ],
+    "kind": "row"
+   },
+   "P30": {
+    "span": [
+     8139,
+     8228
+    ],
+    "kind": "row"
+   },
+   "P31": {
+    "span": [
+     8229,
+     8369
+    ],
+    "kind": "row"
+   },
+   "P32": {
+    "span": [
+     8370,
+     8496
+    ],
+    "kind": "row"
+   },
+   "P33": {
+    "span": [
+     8497,
+     8580
+    ],
+    "kind": "row"
+   },
+   "P34": {
+    "span": [
+     8581,
+     8799
+    ],
+    "kind": "row"
+   },
+   "P35": {
+    "span": [
+     8800,
+     9032
+    ],
+    "kind": "row"
+   },
+   "P36": {
+    "span": [
+     9033,
+     9175
+    ],
+    "kind": "row"
+   },
+   "P37": {
+    "span": [
+     9176,
+     9315
+    ],
+    "kind": "row"
+   },
+   "P38": {
+    "span": [
+     9317,
+     9473
+    ],
+    "kind": "row"
+   },
+   "P39": {
+    "span": [
+     9474,
+     9681
+    ],
+    "kind": "row"
+   },
+   "P40": {
+    "span": [
+     9682,
+     9908
+    ],
+    "kind": "row"
+   },
+   "P41": {
+    "span": [
+     9909,
+     10027
+    ],
+    "kind": "row"
+   },
+   "P42": {
+    "span": [
+     10028,
+     10102
+    ],
+    "kind": "row"
+   },
+   "P43": {
+    "span": [
+     10103,
+     10341
+    ],
+    "kind": "row"
+   },
+   "P44": {
+    "span": [
+     10342,
+     10510
+    ],
+    "kind": "row"
+   },
+   "P45": {
+    "span": [
+     10511,
+     10729
+    ],
+    "kind": "row"
+   },
+   "P46": {
+    "span": [
+     10730,
+     11038
+    ],
+    "kind": "row"
+   },
+   "P47": {
+    "span": [
+     11039,
+     11133
+    ],
+    "kind": "row"
+   },
+   "P48": {
+    "span": [
+     11134,
+     11216
+    ],
+    "kind": "row"
+   },
+   "P49": {
+    "span": [
+     11217,
+     11320
+    ],
+    "kind": "row"
+   },
+   "P50": {
+    "span": [
+     11321,
+     11690
+    ],
+    "kind": "row"
+   },
+   "P51": {
+    "span": [
+     11691,
+     11858
+    ],
+    "kind": "row"
+   },
+   "P52": {
+    "span": [
+     11859,
+     11957
+    ],
+    "kind": "row"
+   },
+   "P53": {
+    "span": [
+     11958,
+     12071
+    ],
+    "kind": "row"
+   },
+   "P54": {
+    "span": [
+     12073,
+     12631
+    ],
+    "kind": "row"
+   },
+   "P55": {
+    "span": [
+     12632,
+     13219
+    ],
+    "kind": "row"
+   },
+   "P64": {
+    "span": [
+     19074,
+     19165
+    ],
+    "kind": "notice"
+   },
+   "P67": {
+    "span": [
+     20695,
+     20932
+    ],
+    "kind": "notice"
+   },
+   "P83": {
+    "span": [
+     30514,
+     30632
+    ],
+    "kind": "notice"
+   }
+  },
+  "retrieval": "dense + BM25 -> RRF -> rerank all, manual text only"
+ },
+ "fill": "main to floor(B(1-s)), safety to B, main to B; A1 skip rule",
+ "rrf_k": 60,
+ "budgets": [
+  900,
+  1500,
+  3000,
+  4500,
+  6000,
+  9000
+ ],
+ "embedding_model": {
+  "repo": "BAAI/bge-m3",
+  "revision": "9a0624b896d81da7492a910ffa53731274b6cf3d"
+ },
+ "reranker": {
+  "repo": "BAAI/bge-reranker-v2-m3",
+  "revision": "953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e",
+  "max_length": 8192,
+  "longest_pair": 203
+ },
+ "token_ruler": {
+  "repo": "Qwen/Qwen3.5-9B",
+  "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a"
+ },
+ "timing": {
+  "channel_index_seconds": 0.2,
+  "channel_query_seconds_mean": 0.063,
+  "channel_query_seconds_max": 0.08,
+  "torch_peak_gib": 2.34,
+  "query_seconds_mean": 0.063,
+  "query_seconds_max": 0.08,
+  "query_seconds_note": "safety channel only; the main channel adds R2's ranking time (not timed; R2-rerankall, which reranks 61 instead of 30, took 0.22 s)"
+ },
+ "r2_provenance": {
+  "git_commit": "dcc99efee016250d58c46f9cd423a4f8249ac9db",
+  "git_dirty": true,
+  "parsed_manual_sha256": "edfc919089e0c71379a952ffb72fb13b9c3fd15234e5e673e6d65040f256bc06",
+  "packages": {
+   "torch": "2.14.1+cu130",
+   "transformers": "5.19.0",
+   "sentence-transformers": "6.1.0",
+   "rank-bm25": "0.2.2",
+   "numpy": "2.5.3"
+  }
+ },
+ "date": "2026-11-09T17:19:18",
+ "provenance": {
+  "git_commit": "41b00fca681ff2fb123f632ecc48db7554d4cda7",
+  "git_dirty": true,
+  "parsed_manual_sha256": "edfc919089e0c71379a952ffb72fb13b9c3fd15234e5e673e6d65040f256bc06",
+  "packages": {
+   "torch": "2.14.1+cu130",
+   "transformers": "5.19.0",
+   "sentence-transformers": "6.1.0",
+   "rank-bm25": "0.2.2",
+   "numpy": "2.5.3"
+  }
+ }
+}

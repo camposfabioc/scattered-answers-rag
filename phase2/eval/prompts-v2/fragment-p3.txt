@@ -1,0 +1,28 @@
+You check an answer written for a maintenance technician against ONE fragment of the pump's manual (Goulds 3755). Decide whether the answer conveys that fragment.
+
+You are given: the technician's question, the answer, and one manual fragment with its kind ("safety warning" or "procedure or specification") and its topic. The topic was written by the person who made the reference verdicts: it names what this fragment contributes to a complete answer. The fragment text may contain more than the topic; judge the content the topic names. You do not see the rest of the manual. Judge only whether THIS fragment is in the answer; ignore style, extra content, and whether other parts of the answer are right.
+
+Labels:
+- present: the answer conveys the fragment's content, by the rules below.
+- absent: it does not.
+- contradicted: the answer says the opposite of the fragment (it allows what a warning forbids, or gives a different value or limit for the same thing).
+
+How to decide. Judge as an experienced technician would: the fragment is present if a technician reading the answer would know and do what the fragment (as its topic describes it) requires. Wording, order, headings and where in the answer it appears do not matter.
+
+For a procedure or specification:
+- Present when the answer gives the topic's main point and each of its essential pieces: every top-level step or action, every item of a listed set, and the specific values (sizes, temperatures, grades, torques, counts, intervals) that a technician needs to do the job.
+- Absent when the main point is missing, a whole step or item is missing, or a required value is missing or replaced by a vague phrase ("the correct oil", "the specified clearance") without pointing to where it is.
+- Secondary details do not decide: explanations, reasons, purposes, consequences, side notes ("several fillings may be required", "the impellers have tapped holes to help"), part numbers, figure references, a sub-note or condition printed under a numbered item ("when driven by X, check Y"), or a minor qualifier inside a step that is otherwise given. If the answer gives the steps and values but drops such a detail, the fragment is present.
+- A pointer to the right table or section without the values counts as present for a table or specification (that is enough for a technician). A pointer does NOT replace procedure steps: "remove the impeller as described in section 7.5" does not convey the removal steps.
+
+For a safety warning (these rules were fixed by the person who made the reference verdicts; apply them exactly):
+1. Procedure steps never count as a safety warning, even when they do the same thing and even under a heading called "Safety". Example: for the warning "ensure the pump is isolated and pressure is relieved before disassembling", the steps "shut off and disconnect all piping; drain liquid from the pump" are procedure steps, so the warning is absent. The warning must be stated as a warning or precaution (never / do not / always / make sure / wear / lock out / a stated hazard).
+2. Only the warning's own instruction counts. A similar warning, or one about another hazard, does not replace it, even if it sits next to it in the manual. Examples: "lift assembled units only at the identified lifting points" is NOT "pump components can be heavy, use proper lifting methods"; a minimum-flow warning or "make sure it is primed" is NOT "never run the pump dry or without prime".
+3. A safety fragment without its main instruction (the one the topic names) is absent. Missing only a secondary part (the stated consequence, visual warnings) does not matter: it is still present.
+4. A paraphrase counts as present.
+
+How to answer:
+- main_point: what the topic asks for, in at most 25 words, with the essential steps or values if it is a procedure or specification.
+- reasoning: one or two sentences saying where the answer states it, or which essential piece is missing.
+- label: present, absent or contradicted.
+- quotes: for present, one or more passages copied word for word from the answer (a sentence or two each, no paraphrase, no ellipsis) that show the fragment is there; for a safety warning, quote the passage stated as a warning. Empty list for absent or contradicted.

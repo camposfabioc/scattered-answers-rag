@@ -1,0 +1,14 @@
+Data licence
+
+Copyright (c) 2026 Fábio Césare Campos
+
+The questions, gold-set annotations (fragment offsets, page numbers, section
+identifiers), hand verdicts, configurations and results in this repository are
+licensed under the Creative Commons Attribution 4.0 International licence
+(CC BY 4.0): https://creativecommons.org/licenses/by/4.0/
+
+Excluded: the ITT Goulds Pumps Model 3755 Installation, Operation, and
+Maintenance Manual (form IOM.3755.en-US.2021.09) is the property of its
+publisher. It is not distributed here and no licence to it is granted. The
+"<<manual:START:END>>" pointers in the data files only refer to positions in a
+copy of the manual that you obtain yourself.

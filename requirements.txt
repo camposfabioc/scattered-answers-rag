@@ -1,0 +1,20 @@
+# Direct dependencies, pinned to the versions of the thesis runs.
+# Full environment: requirements-lock.txt.
+#
+# Python 3.12; GPU build of PyTorch for CUDA 13.0:
+--extra-index-url https://download.pytorch.org/whl/cu130
+torch==2.14.1+cu130
+
+numpy==2.5.3
+scipy==1.18.1
+sentence-transformers==6.1.0   # pulls transformers 5.19.0
+transformers==5.19.0
+accelerate==1.15.0
+rank-bm25==0.2.2
+PyYAML==6.0.3
+pymupdf==1.28.2                # AGPL-3.0
+pymupdf4llm==1.28.2            # AGPL-3.0
+pymupdf-layout==1.28.2         # AGPL-3.0; CPU layout module used by pymupdf4llm
+ollama==0.6.3                  # Python client; server is Ollama 0.18.2
+openai==3.49.0                 # second judge only
+python-dotenv==1.2.4           # second judge only

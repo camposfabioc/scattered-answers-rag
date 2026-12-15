@@ -1,0 +1,35 @@
+{
+ "generator": {
+  "model": "qwen3.5:9b",
+  "think": false,
+  "options": {
+   "temperature": 0.0,
+   "top_k": 1,
+   "top_p": 1.0,
+   "presence_penalty": 0.0,
+   "seed": 42,
+   "num_ctx": 16384,
+   "num_predict": 4096
+  },
+  "keep_alive": "10m"
+ },
+ "digest": "6488c96fa5faab64bb65cbd30d4289e20e6130ef535a93ef9a49f42eda893ea7",
+ "prompt_template": "You are assisting a maintenance technician working on a Goulds Model 3755 pump.\nAnswer using only the manual excerpts below. Include every safety warning, required tool,\nspecification and step that the excerpts give for this task. If the excerpts do not contain\nthe answer, say so instead of guessing.\n\nManual excerpts:\n{context}\n\nQuestion: {question}\n\nAnswer:",
+ "budget": 3000,
+ "embedding_model": "bge-m3",
+ "provenance": {
+  "date": "2026-10-13T19:35:43",
+  "git_commit": "8afc14b8512e5724102def36651e5370d0df1763",
+  "git_dirty": false,
+  "parsed_manual_sha256": "edfc919089e0c71379a952ffb72fb13b9c3fd15234e5e673e6d65040f256bc06",
+  "packages": {
+   "torch": "2.14.1+cu130",
+   "transformers": "5.19.0",
+   "sentence-transformers": "6.1.0",
+   "rank-bm25": "0.2.2",
+   "numpy": "2.5.3"
+  }
+ },
+ "started": "2026-10-13T19:35:43",
+ "row": "R2"
+}
