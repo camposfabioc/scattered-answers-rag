@@ -151,7 +151,3 @@ this repository.
 - Questions, annotations, verdicts and results: CC BY 4.0, see [`LICENSE-DATA`](LICENSE-DATA).
 - The Goulds 3755 manual is not covered by either licence and is not distributed here.
 - Third-party packages keep their own licences (PyMuPDF and PyMuPDF4LLM are AGPL-3.0).
-
-## Citation
-
-See [`CITATION.cff`](CITATION.cff).
